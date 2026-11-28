@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-11-28T11:56:30.300Z",
+  "aggiornato": "2026-11-28T20:15:43.917Z",
   "fonti": [
     {
       "nome": "Nurse Times",
@@ -11,6 +11,27 @@
     }
   ],
   "voci": [
+    {
+      "titolo": "Infermieri, il futuro del SSN passa da stipendi e lavoro dignitosi",
+      "link": "https://nursetimes.org/infermieri-il-futuro-del-ssn-passa-da-stipendi-e-lavoro-dignitosi",
+      "data": "2026-11-28T17:45:41.000Z",
+      "sommario": "Il rapporto OCSE riapre il confronto sulle retribuzioni: servono scelte concrete per trattenere gli infermieri e garantire le cure. Il dato che dovrebbe orientare il dibattito sanitario di questa settimana riguarda il valore concreto…",
+      "fonte": "Nurse Times"
+    },
+    {
+      "titolo": "Triage in Pronto Soccorso: a Rimini il GFT progetta il futuro della cura",
+      "link": "https://nursetimes.org/triage-pronto-soccorso-gft-rimini-futuro",
+      "data": "2026-11-28T16:57:32.000Z",
+      "sommario": "Circa cento professionisti al Convegno di Consenso del Gruppo Formazione Triage. Confronto su formazione, intelligenza artificiale e relazione assistenziale: attesi documenti di consenso RIMINI, 28 novembre 2026 – Avviare un percorso per…",
+      "fonte": "Nurse Times"
+    },
+    {
+      "titolo": "Ringiovanimento cellulare: lo studio di Bonn e i limiti per l’uomo",
+      "link": "https://nursetimes.org/ringiovanimento-cellulare-studio-bonn",
+      "data": "2026-11-28T12:00:00.000Z",
+      "sommario": "Da precursori del sangue a staminali neurali: la ricerca su Aging Cell apre nuove prospettive per studiare l’invecchiamento Il ringiovanimento cellulare compie un passo avanti nella ricerca di laboratorio. All’Università e all’Ospedale…",
+      "fonte": "Nurse Times"
+    },
     {
       "titolo": "Terapie CAR-T, rischi sottovalutati online: cosa rivela un nuovo studio",
       "link": "https://nursetimes.org/terapie-car-t-rischi-sottovalutati-online",
@@ -58,27 +79,6 @@
       "link": "https://nursetimes.org/ecm-il-credito-non-basta",
       "data": "2026-11-27T16:00:00.000Z",
       "sommario": "Il corso finisce, il reparto continua. È nello spazio fra questi due momenti che dovrebbe essere valutata la formazione sanitaria. Il 20 novembre, a Roma, durante il bilancio della Commissione nazionale per la formazione continua, il…",
-      "fonte": "Nurse Times"
-    },
-    {
-      "titolo": "Concorso infermieri in Liguria: 600 posti, poi bisogna restare",
-      "link": "https://nursetimes.org/concorso-infermieri-in-liguria-600-posti-poi-bisogna-restare",
-      "data": "2026-11-27T15:00:00.000Z",
-      "sommario": "La Liguria annuncia un concorso unificato per infermieri. La verifica organizzativa comincia dal tempo necessario per entrare in servizio e continua con la permanenza nelle aziende. La Regione Liguria ha comunicato il 19 novembre…",
-      "fonte": "Nurse Times"
-    },
-    {
-      "titolo": "Pronto soccorso, chi lavora in triage sa cosa non funziona: a Torino le criticità raccontate dai professionisti",
-      "link": "https://nursetimes.org/pronto-soccorso-chi-lavora-in-triage-sa-cosa-non-funziona-a-torino-le-criticita-raccontate-dai-professionisti",
-      "data": "2026-11-27T14:00:00.000Z",
-      "sommario": "C’è un aspetto dei corsi di formazione che spesso viene sottovalutato. Non riguarda le lezioni, i crediti ECM o le competenze dei docenti, ma le persone che si ritrovano nella stessa aula e che, per qualche giorno, hanno la possibilità di…",
-      "fonte": "Nurse Times"
-    },
-    {
-      "titolo": "Il trasporto del paziente pediatrico in ECMO: competenze infermieristiche, sicurezza del circuito e gestione della ventilazione meccanica",
-      "link": "https://nursetimes.org/il-trasporto-del-paziente-pediatrico-in-ecmo-competenze-infermieristiche-sicurezza-del-circuito-e-gestione-della-ventilazione-meccanica",
-      "data": "2026-11-27T13:00:00.000Z",
-      "sommario": "L’ossigenazione extracorporea a membrana (ECMO) è una forma di supporto vitale temporaneo utilizzata in pazienti con insufficienza respiratoria e/o cardiocircolatoria grave, potenzialmente reversibile, quando le terapie convenzionali…",
       "fonte": "Nurse Times"
     }
   ]
