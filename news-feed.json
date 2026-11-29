@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-11-28T20:15:43.917Z",
+  "aggiornato": "2026-11-29T20:39:08.866Z",
   "fonti": [
     {
       "nome": "Nurse Times",
@@ -11,6 +11,27 @@
     }
   ],
   "voci": [
+    {
+      "titolo": "OPI Milano, Lodi, Monza e Brianza: la proposta di VALORE, gli impegni e le responsabilità",
+      "link": "https://nursetimes.org/opi-milano-lodi-monza-e-brianza-la-proposta-di-valore-gli-impegni-e-le-responsabilita",
+      "data": "2026-11-29T19:14:04.000Z",
+      "sommario": "Un Ordine vicino agli iscritti, decisioni comprensibili e risultati verificabili. Da questi impegni parte il nostro confronto con Noi Infermieri, non sulla narrativa che loro sono il “nuovo” perché non lo sono. A cura della Comunicazione…",
+      "fonte": "Nurse Times"
+    },
+    {
+      "titolo": "Insulino-resistenza, RF-409 imita l’insulina: i risultati dello studio",
+      "link": "https://nursetimes.org/insulino-resistenza-rf-409-proteina-ia",
+      "data": "2026-11-29T18:53:26.000Z",
+      "sommario": "La proteina progettata con l’IA riattiva un recettore difettoso: lo studio apre prospettive per rare malattie genetiche. Una proteina sperimentale, RF-409, ha ripristinato la regolazione della glicemia in topi portatori di una mutazione…",
+      "fonte": "Nurse Times"
+    },
+    {
+      "titolo": "Infermiere scolastico, FNOPI: bene l’ordine del giorno Latini",
+      "link": "https://nursetimes.org/infermiere-scolastico-fnopi-odg-latini",
+      "data": "2026-11-29T18:39:36.000Z",
+      "sommario": "Il Governo invitato a valorizzare l’infermiere di famiglia e comunità nelle scuole, raccordando assistenza e prevenzione La FNOPI accoglie positivamente l’ordine del giorno firmato da Giorgia Latini, vicepresidente della Commissione…",
+      "fonte": "Nurse Times"
+    },
     {
       "titolo": "Infermieri, il futuro del SSN passa da stipendi e lavoro dignitosi",
       "link": "https://nursetimes.org/infermieri-il-futuro-del-ssn-passa-da-stipendi-e-lavoro-dignitosi",
@@ -58,27 +79,6 @@
       "link": "https://nursetimes.org/inghilterra-le-cure-escono-dallospedale-ma-gli-infermieri-restano-dentro-il-kings-fund-in-sedici-anni-la-forza-lavoro-di-comunita-e-cresciuta-del-12",
       "data": "2026-11-28T08:54:15.000Z",
       "sommario": "Un’analisi del King’s Fund, anticipata dal Times e ripresa da Nursing Times, misura quanto il personale del NHS abbia seguito la promessa di spostare l’assistenza sul territorio. Il risultato è un divario di quasi quattro a uno. Il tema è…",
-      "fonte": "Nurse Times"
-    },
-    {
-      "titolo": "Titoli sanitari esteri, l’Europa vuole riconoscimenti più rapidi. La Camera dice sì, ma chiede controlli rigorosi",
-      "link": "https://nursetimes.org/titoli-sanitari-esteri-leuropa-vuole-riconoscimenti-piu-rapidi-la-camera-dice-si-ma-chiede-controlli-rigorosi",
-      "data": "2026-11-27T18:00:00.000Z",
-      "sommario": "La Commissione Politiche Ue della Camera ha giudicato conformi al principio di sussidiarietà tre proposte europee sul riconoscimento e la portabilità delle qualifiche, anche per i cittadini di Paesi terzi. Il via libera arriva con…",
-      "fonte": "Nurse Times"
-    },
-    {
-      "titolo": "Stati Uniti, stop alla corsia rapida per la Green Card degli infermieri. Washington: “La carenza non è più dimostrata”",
-      "link": "https://nursetimes.org/stati-uniti-stop-alla-corsia-rapida-per-la-green-card-degli-infermieri-washington-la-carenza-non-e-piu-dimostrata",
-      "data": "2026-11-27T17:00:00.000Z",
-      "sommario": "Il Dipartimento del Lavoro propone di eliminare la Schedule A, la procedura che da oltre trent’anni permette agli ospedali di sponsorizzare infermieri stranieri, senza dimostrare prima l’assenza di candidati americani. Ospedali e…",
-      "fonte": "Nurse Times"
-    },
-    {
-      "titolo": "ECM, il credito non basta",
-      "link": "https://nursetimes.org/ecm-il-credito-non-basta",
-      "data": "2026-11-27T16:00:00.000Z",
-      "sommario": "Il corso finisce, il reparto continua. È nello spazio fra questi due momenti che dovrebbe essere valutata la formazione sanitaria. Il 20 novembre, a Roma, durante il bilancio della Commissione nazionale per la formazione continua, il…",
       "fonte": "Nurse Times"
     }
   ]
