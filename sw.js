@@ -62,10 +62,10 @@
    · comitato editoriale senza pubblicazioni; titoli MSc, RN; Sigma e INKA (NANDA-I) per l'Executive Editor.
 
    v19 (12 novembre 2026)
-   · Associate Editor: Vincenzo Abbasciano (Area Wound Care); International Editorial Board: Enkeleda Gjini.
+   · Associate Editor: Vincenzo Abbasciano (Area Wound Care).
 
    v20 (12 novembre 2026)
-   · ORCID di Vincenzo Abbasciano ed Enkeleda Gjini.
+   · ORCID di Vincenzo Abbasciano.
 
    v21 (12 novembre 2026)
    · Stile sobrio in tutto il sito (come la pagina VIGIL): meno rosso, niente riquadri accesi.
@@ -77,7 +77,7 @@
 
    v22 (12 novembre 2026)
    · VIGIL: Methodological Editor (Papapicco), Language Editor (Loseto), Editorial Office Manager (Rizzo). */
-var VERSION = 'aniqrc-v35';
+var VERSION = 'aniqrc-v36';
 var CORE = [
   './', 'index.html',
   'osservatorio.html', 'toolkit.html', 'ricerca.html', 'eventi.html',
@@ -90,7 +90,7 @@ var CORE = [
   'icon-192.png', 'icon-512.png', 'icon-512-maskable.png', 'og-image.png',
   'og-journal.png', 'logo-vigil-512.png',
   'aniqrc-vigil.css', 'aniqrc-i18n.js', 'i18n-en.json', 'logo-aniqrc-bianco.svg', 'logo-aniqrc-mosaico.svg', 'logo-vigil.svg', 'vigil-texture.jpg',
-  'visione.html', 'visione-n1-copertina.jpg',
+  'visione.html', 'visione-n2-copertina.jpg', 'visione-n1-copertina.jpg',
   'inter-latin-400-normal.woff2', 'inter-latin-600-normal.woff2',
   'bricolage-grotesque-latin-700-normal.woff2', 'bricolage-grotesque-latin-800-normal.woff2'
 ];
