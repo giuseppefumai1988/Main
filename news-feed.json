@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-05T18:07:44.527Z",
+  "aggiornato": "2026-12-06T00:12:24.314Z",
   "fonti": [
     {
       "nome": "Nurse Times",
@@ -11,6 +11,20 @@
     }
   ],
   "voci": [
+    {
+      "titolo": "Sanità pubblica, 10mila in piazza a Roma: il Governo risponde",
+      "link": "https://nursetimes.org/manifestazione-sanita-pubblica-roma-10mila-governo",
+      "data": "2026-12-05T19:22:46.000Z",
+      "sommario": "Oltre 60 organizzazioni unite per difendere il SSN. Presenti Schlein, Conte e Giani. Schillaci respinge le accuse di privatizzazione. ROMA, 5 dicembre 2026 – Circa 10mila persone, secondo le stime degli organizzatori, hanno partecipato…",
+      "fonte": "Nurse Times"
+    },
+    {
+      "titolo": "Infermieri e cittadini in piazza: il SSN si difende cambiando il lavoro",
+      "link": "https://nursetimes.org/infermieri-e-cittadini-in-piazza-il-ssn-si-difende-cambiando-il-lavoro",
+      "data": "2026-12-05T18:34:48.000Z",
+      "sommario": "La mobilitazione del 5 dicembre lega diritto alla cura e condizioni professionali: servono impegni verificabili dopo il corteo. Oggi, 5 dicembre, a Roma si è tenuta la manifestazione nazionale in difesa della sanità pubblica, con partenza…",
+      "fonte": "Nurse Times"
+    },
     {
       "titolo": "USA: meno infermieri pronti a lasciare, burnout ancora al 45%. E i coordinatori vedono un reparto diverso",
       "link": "https://nursetimes.org/usa-meno-infermieri-pronti-a-lasciare-burnout-ancora-al-45-e-i-coordinatori-vedono-un-reparto-diverso",
@@ -65,20 +79,6 @@
       "link": "https://nursetimes.org/fad-ecm-20-crediti-gratuito-per-infermieri-programma-di-formazione-sul-trattamento-dei-dati-nellambito-del-progetto-dare-lifelong-prevention",
       "data": "2026-12-04T16:00:00.000Z",
       "sommario": "Sulla piattaforma ODEM Collage sarà attivo da domani, sabato 5 dicembre 2026, e fino al 4 dicembre 2027, il Programma di formazione sul trattamento dei dati nell’ambito del Progetto DARE – Lifelong Prevention, curato dallo Spoke 2…",
-      "fonte": "Nurse Times"
-    },
-    {
-      "titolo": "Azienda Zero (Regione Veneto): concorso per 792 posti da infermiere",
-      "link": "https://nursetimes.org/azienda-zero-regione-veneto-concorso-per-792-posti-da-infermiere",
-      "data": "2026-12-04T15:00:00.000Z",
-      "sommario": "Azienda Zero, ente per il governo della sanità della Regione Veneto, ha indetto un concorso pubblico in forma aggregata, per titoli ed esami, finalizzato alla copertura di 792 posti da infermiere a tempo pieno e indeterminato. Sono…",
-      "fonte": "Nurse Times"
-    },
-    {
-      "titolo": "Tumore al pancreas, arriva il via libera Aifa per daraxonrasib a carico del Ssn",
-      "link": "https://nursetimes.org/tumore-al-pancreas-arriva-il-via-libera-aifa-per-daraxonrasib-a-carico-del-ssn",
-      "data": "2026-12-04T14:00:00.000Z",
-      "sommario": "Si è perfezionato, con l’inserimento del daraxonrasib nell’elenco dei medicinali erogabili ai sensi della Legge 648/1996, il percorso di accesso precoce al farmaco innovativo per il trattamento del tumore al pancreas metastatico, al quale…",
       "fonte": "Nurse Times"
     }
   ]
