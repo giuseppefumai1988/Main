@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-06T17:57:48.614Z",
+  "aggiornato": "2026-12-07T00:20:32.381Z",
   "fonti": [
     {
       "nome": "Nurse Times",
@@ -11,6 +11,13 @@
     }
   ],
   "voci": [
+    {
+      "titolo": "Infermieristica, FNOPI: 4mila giovani esclusi dai corsi di laurea al Sud",
+      "link": "https://nursetimes.org/infermieristica-fnopi-4000-giovani-esclusi-sud",
+      "data": "2026-12-06T19:18:07.000Z",
+      "sommario": "Mangiacavalli chiede interventi normativi ed economici per ampliare l’accesso alla formazione e contrastare la carenza di infermieri La carenza di infermieri in Italia si scontra con un paradosso: quasi 4mila giovani del Mezzogiorno non…",
+      "fonte": "Nurse Times"
+    },
     {
       "titolo": "Turni scelti dagli infermieri: la revisione sistematica dice che funziona, ma non per tutti i parametri",
       "link": "https://nursetimes.org/turni-scelti-dagli-infermieri-la-revisione-sistematica-dice-che-funziona-ma-non-per-tutti-i-parametri",
@@ -72,13 +79,6 @@
       "link": "https://nursetimes.org/contratto-comparto-sanita-il-governo-dice-si-arretrati-a-gennaio-non-garantiti",
       "data": "2026-12-05T12:16:32.000Z",
       "sommario": "Il contratto della sanità pubblica ha superato un altro esame, ma non ancora l’ultimo. Il 3 dicembre il Consiglio dei ministri ha dato parere favorevole all’ipotesi di contratto 2025-2027 del comparto, quella firmata il 29 luglio…",
-      "fonte": "Nurse Times"
-    },
-    {
-      "titolo": "Ccnl Sanità, il Governo dice sì. Per arretrati e aumenti il calendario passa ora dalla Corte dei conti",
-      "link": "https://nursetimes.org/ccnl-sanita-il-governo-dice-si-per-arretrati-e-aumenti-il-calendario-passa-ora-dalla-corte-dei-conti",
-      "data": "2026-12-04T19:00:00.000Z",
-      "sommario": "Il Consiglio dei ministri del 3 dicembre ha autorizzato il parere favorevole sull’ipotesi di Ccnl 2025-2027 del comparto, a condizione che nella firma definitiva entrino le indicazioni del ministero dell’Economia. È un passo avanti atteso…",
       "fonte": "Nurse Times"
     }
   ]
