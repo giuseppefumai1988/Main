@@ -76,11 +76,15 @@
      (Governance sanità privata e Ostetricia).
 
    v22 (12 novembre 2026)
-   · VIGIL: Methodological Editor (Papapicco), Language Editor (Loseto), Editorial Office Manager (Rizzo). */
-var VERSION = 'aniqrc-v36';
+   · VIGIL: Methodological Editor (Papapicco), Language Editor (Loseto), Editorial Office Manager (Rizzo).
+
+   v37 (11 dicembre 2026)
+   · Nuova sezione NSO (nso.html): esiti sensibili alle cure infermieristiche, NANDA-I/NIC/NOC, PROMs e PREMs, Raccomandazioni ministeriali, con bibliografia.
+   · Home riorientata sul Quality Nurse Management; VISIONE con sfondo mensile a rotazione (aniqrc-sfondi.js); VIGIL con lo sfondo di dicembre. */
+var VERSION = 'aniqrc-v37';
 var CORE = [
   './', 'index.html',
-  'osservatorio.html', 'toolkit.html', 'ricerca.html', 'eventi.html',
+  'osservatorio.html', 'toolkit.html', 'nso.html', 'ricerca.html', 'eventi.html',
   'adesione.html', 'privacy.html', 'grazie.html', 'vigiljournal.html',
   'strumenti-campione.html', 'strumenti-kappa.html',
   'aniqrc-bg.js', 'aniqrc-app.js', 'qualita-fx.js',
@@ -89,7 +93,7 @@ var CORE = [
   'apple-touch-icon.png', 'apple-touch-icon-152.png', 'apple-touch-icon-167.png',
   'icon-192.png', 'icon-512.png', 'icon-512-maskable.png', 'og-image.png',
   'og-journal.png', 'logo-vigil-512.png',
-  'aniqrc-vigil.css', 'aniqrc-i18n.js', 'i18n-en.json', 'logo-aniqrc-bianco.svg', 'logo-aniqrc-mosaico.svg', 'logo-vigil.svg', 'vigil-texture.jpg',
+  'aniqrc-vigil.css', 'aniqrc-i18n.js', 'i18n-en.json', 'logo-aniqrc-bianco.svg', 'logo-aniqrc-mosaico.svg', 'logo-vigil.svg', 'vigil-texture.jpg', 'aniqrc-sfondi.js', 'visione-sfondo-2026-12.jpg', 'visione-sfondo-2026-12-m.jpg',
   'visione.html', 'visione-n2-copertina.jpg', 'visione-n1-copertina.jpg',
   'inter-latin-400-normal.woff2', 'inter-latin-600-normal.woff2',
   'bricolage-grotesque-latin-700-normal.woff2', 'bricolage-grotesque-latin-800-normal.woff2'

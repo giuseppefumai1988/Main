@@ -1,0 +1,570 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="ANIQRC">
+<meta name="mobile-web-app-capable" content="yes">
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+<title>NSO — Esiti sensibili alle cure infermieristiche | ANIQRC</title>
+<meta name="description" content="Gli esiti sensibili alle cure infermieristiche (NSO) e il Quality Nurse Management: NANDA-I, NIC, NOC, PROMs e PREMs collegati alle Raccomandazioni ministeriali per la sicurezza dei pazienti, con le citazioni della letteratura.">
+<meta name="theme-color" content="#12263A">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="manifest" href="site.webmanifest">
+<meta property="og:title" content="NSO — Esiti sensibili alle cure infermieristiche | ANIQRC">
+<meta property="og:description" content="NSO, NANDA-I, NIC, NOC, PROMs e PREMs: la qualità dell’assistenza infermieristica collegata alle Raccomandazioni ministeriali.">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://aniqrc.it/nso.html">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:url" content="https://aniqrc.it/nso.html">
+<meta property="og:site_name" content="ANIQRC">
+<meta property="og:locale" content="it_IT">
+<meta property="og:image" content="https://aniqrc.it/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="NSO — Esiti sensibili alle cure infermieristiche | ANIQRC">
+<meta name="twitter:description" content="NSO, NANDA-I, NIC, NOC, PROMs e PREMs: la qualità dell’assistenza infermieristica collegata alle Raccomandazioni ministeriali.">
+<meta name="twitter:image" content="https://aniqrc.it/og-image.png">
+<style>
+/* =========================================================
+   ANIQRC — Qualità & Rischio Clinico
+   Foglio di stile condiviso: osservatorio.html, nso.html,
+   strumenti-kappa.html, strumenti-campione.html
+   Coerente con index.html (Roboto)
+   ========================================================= */
+
+:root {
+  --bg: #FFFFFF;
+  --bg-warm: #EEF2F7;
+  --bg-card: #F7F9FC;
+  --ink: #12263A;
+  --ink-soft: #2B3645;
+  --ink-mute: #5A6573;
+  --accent: #E63946;
+  --accent-deep: #C0202E;
+  --rule: #D6D9DE;
+  --rule-soft: #E6EAF0;
+  --shadow: rgba(18,38,58, 0.08);
+  --good: #2F8F5B;
+  --good-soft: #5BA45B;
+  --warn: #C98A1E;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-text);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+body::before {
+  content: '';
+  position: fixed; inset: 0; pointer-events: none; z-index: 1; opacity: 0.03;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  mix-blend-mode: multiply;
+}
+
+::selection { background: var(--accent); color: var(--bg); }
+a { color: inherit; }
+
+.wrap { max-width: 1240px; margin: 0 auto; padding: 0 32px; }
+@media (max-width: 640px) { .wrap { padding: 0 22px; } }
+
+/* ============ NAV ============ */
+nav {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+  backdrop-filter: blur(14px); background: rgba(255,255,255, 0.82);
+  border-bottom: 1px solid transparent; transition: border-color 0.4s, background 0.4s;
+}
+nav.scrolled { border-bottom-color: var(--rule); }
+.nav-inner { max-width: 1240px; margin: 0 auto; padding: 14px 32px; display: flex; justify-content: space-between; align-items: center; }
+@media (max-width: 640px) { .nav-inner { padding: 12px 22px; } }
+.nav-logo { display: flex; align-items: center; gap: 12px; text-decoration: none; }
+.nav-logo .nm { width: 34px; height: 34px; }
+.nav-logo .nm svg { width: 100%; height: 100%; display: block; }
+.nav-logo .nt { font-family: var(--font-display); font-weight: 700; font-size: 20px; letter-spacing: -0.0165em; color: var(--ink); }
+.nav-logo .nt .q { color: var(--accent); }
+.nav-links { display: flex; gap: 32px; align-items: center; }
+.nav-links a { font-size: 13.5px; font-weight: 500; color: var(--ink-soft); text-decoration: none; letter-spacing: 0.01em; transition: color 0.25s; position: relative; }
+.nav-links a:not(.nav-cta)::after { content: ''; position: absolute; left: 0; bottom: -4px; width: 0; height: 1.5px; background: var(--accent); transition: width 0.3s cubic-bezier(0.16,1,0.3,1); }
+.nav-links a:not(.nav-cta):hover { color: var(--ink); }
+.nav-links a:not(.nav-cta):hover::after { width: 100%; }
+.nav-links a.active { color: var(--ink); }
+.nav-links a.active::after { width: 100%; }
+.nav-cta { background: var(--ink); color: var(--bg) !important; padding: 9px 20px; border-radius: 0; font-weight: 600 !important; transition: background 0.3s, transform 0.3s; }
+.nav-cta:hover { background: var(--accent); transform: translateY(-1px); }
+@media (max-width: 860px) { .nav-links a:not(.nav-cta) { display: none; } }
+
+/* ============ SECTION PRIMITIVES ============ */
+.sec-pad { padding: 92px 0; position: relative; z-index: 2; }
+@media (max-width: 640px) { .sec-pad { padding: 60px 0; } }
+.sec-label { font-family: var(--font-text); font-size: 12px; letter-spacing: 0.22em; text-transform: uppercase; color: var(--ink-mute); display: flex; align-items: center; margin-bottom: 20px; }
+.sec-label::before { content: ''; width: 26px; height: 1.5px; background: var(--accent); margin-right: 14px; display: inline-block; }
+.sec-title { font-family: var(--font-display); font-weight: 600; font-size: clamp(30px, 5vw, 54px); letter-spacing: -0.0165em; line-height: 1.04; color: var(--ink); }
+.sec-title .accent { color: var(--accent); }
+.sec-intro { font-size: clamp(15px, 2vw, 18px); color: var(--ink-soft); max-width: 760px; margin-top: 20px; line-height: 1.65; }
+
+/* ============ REVEAL ============ */
+.reveal { opacity: 0; transform: translateY(22px); transition: opacity 0.8s cubic-bezier(0.16,1,0.3,1), transform 0.8s cubic-bezier(0.16,1,0.3,1); }
+.reveal.in { opacity: 1; transform: none; }
+@keyframes fadeUp { from { opacity: 0; transform: translateY(20px);} to { opacity: 1; transform: none; } }
+
+/* ============ PAGE HERO ============ */
+.page-hero { position: relative; padding: 148px 0 56px; overflow: hidden; }
+.page-hero::after { content: ''; position: absolute; top: -12%; right: -6%; width: 560px; height: 560px; background: radial-gradient(circle, rgba(230,57,70,0.07) 0%, transparent 70%); pointer-events: none; z-index: 0; }
+.page-hero .wrap { position: relative; z-index: 2; }
+.crumb { font-family: var(--font-text); font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink-mute); margin-bottom: 24px; animation: fadeUp 0.7s cubic-bezier(0.16,1,0.3,1) both; }
+.crumb a { color: var(--ink-mute); text-decoration: none; transition: color 0.25s; }
+.crumb a:hover { color: var(--accent); }
+.crumb .sep { margin: 0 10px; color: var(--rule); }
+.page-title { font-family: var(--font-display); font-weight: 600; font-size: clamp(36px, 6.4vw, 76px); letter-spacing: -0.022em; line-height: 0.99; animation: fadeUp 0.85s cubic-bezier(0.16,1,0.3,1) 0.08s both; }
+.page-title .accent { color: var(--accent); }
+.page-lead { font-size: clamp(15.5px, 2.1vw, 19px); color: var(--ink-soft); max-width: 800px; margin-top: 26px; line-height: 1.62; animation: fadeUp 0.85s cubic-bezier(0.16,1,0.3,1) 0.16s both; }
+.page-lead b { color: var(--ink); font-weight: 600; }
+
+/* ============ DATA BANNER ============ */
+.databanner { display: flex; gap: 14px; align-items: flex-start; background: var(--bg-card); border: 1px solid var(--rule); border-left: 3px solid var(--accent); border-radius: 6px; padding: 18px 22px; font-size: 13.5px; color: var(--ink-soft); line-height: 1.55; margin-top: 34px; }
+.databanner .ic { width: 22px; height: 22px; flex-shrink: 0; border-radius: 50%; background: var(--accent); color: var(--bg); font-family: var(--font-text); font-weight: 700; font-size: 12px; display: flex; align-items: center; justify-content: center; margin-top: 1px; }
+.databanner b { color: var(--ink); font-weight: 600; }
+
+/* ============ KPI ============ */
+.kpi-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 4px; margin-top: 44px; border: 1px solid var(--rule); border-radius: 6px; overflow: hidden; }
+@media (max-width: 900px) { .kpi-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 480px) { .kpi-grid { grid-template-columns: 1fr; } }
+.kpi { background: var(--bg-card); padding: 28px 26px; position: relative; overflow: hidden; transition: background 0.4s; }
+.kpi::before { content: ''; position: absolute; left: 0; top: 0; width: 3px; height: 0; background: var(--accent); transition: height 0.5s cubic-bezier(0.16,1,0.3,1); }
+.kpi:hover { background: #fff; }
+.kpi:hover::before { height: 100%; }
+.kpi-tag { font-family: var(--font-text); font-size: 11px; letter-spacing: 0.04em; color: var(--ink-mute); line-height: 1.4; margin-bottom: 16px; min-height: 32px; }
+.kpi-val { font-family: var(--font-display); font-weight: 700; font-size: clamp(38px, 5vw, 52px); letter-spacing: -0.0165em; line-height: 1; color: var(--ink); }
+.kpi-val .u { font-size: 0.42em; color: var(--ink-mute); font-weight: 500; letter-spacing: 0; margin-left: 2px; }
+.kpi-desc { font-size: 12.5px; color: var(--ink-soft); margin-top: 12px; line-height: 1.5; }
+.kpi-trend { font-family: var(--font-text); font-size: 11.5px; margin-top: 14px; font-weight: 500; }
+.kpi-trend.up { color: var(--good); }
+.kpi-trend.down { color: var(--accent); }
+.kpi-trend.flat { color: var(--ink-mute); }
+
+/* ============ COLS / CHART CARDS ============ */
+.cols-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-top: 44px; }
+@media (max-width: 820px) { .cols-2 { grid-template-columns: 1fr; } }
+.chart-card { background: var(--bg-card); border: 1px solid var(--rule); border-radius: 8px; padding: 28px 28px 24px; transition: border-color 0.35s, box-shadow 0.35s; }
+.chart-card:hover { border-color: var(--rule); box-shadow: 0 12px 34px var(--shadow); }
+.chart-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 14px; margin-bottom: 18px; }
+.chart-title { font-family: var(--font-display); font-weight: 600; font-size: 18px; letter-spacing: -0.0083em; color: var(--ink); line-height: 1.25; }
+.chart-sub { font-size: 12.5px; color: var(--ink-mute); margin-top: 5px; line-height: 1.45; }
+.chart-box { position: relative; height: 300px; }
+.chart-src { font-family: var(--font-text); font-size: 10.5px; letter-spacing: 0.02em; color: var(--ink-mute); margin-top: 16px; line-height: 1.5; }
+.chart-src a { color: var(--accent); text-decoration: none; }
+.chart-src a:hover { text-decoration: underline; }
+/* a single full-width chart card inside a cols-2 */
+.cols-2 > .chart-card[style*="grid-column"] { grid-column: 1 / -1; }
+
+/* ============ CONTROLS / CHIPS ============ */
+.chart-controls { display: flex; flex-wrap: wrap; gap: 8px; }
+.chip { font-family: var(--font-text); font-size: 13px; font-weight: 600; padding: 8px 16px; border-radius: 0; border: 1.5px solid var(--rule); background: transparent; color: var(--ink-soft); cursor: pointer; transition: all 0.25s; }
+.chip:hover { border-color: var(--ink); }
+.chip.on { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+
+/* ============ TABLE CARD ============ */
+.table-card { background: var(--bg-card); border: 1px solid var(--rule); border-radius: 8px; overflow: hidden; margin-top: 22px; }
+.tbl-head { padding: 26px 28px 6px; }
+.dtable { width: 100%; border-collapse: collapse; font-size: 14px; }
+.dtable thead th { font-family: var(--font-text); font-size: 11px; font-weight: 500; letter-spacing: 0.05em; text-transform: uppercase; color: var(--ink-mute); text-align: left; padding: 16px 28px; border-bottom: 1px solid var(--rule); cursor: pointer; user-select: none; white-space: nowrap; transition: color 0.2s; }
+.dtable thead th:hover { color: var(--accent); }
+.dtable tbody td { padding: 14px 28px; border-bottom: 1px solid var(--rule-soft); color: var(--ink-soft); }
+.dtable tbody tr:last-child td { border-bottom: none; }
+.dtable tbody tr:hover { background: var(--bg); }
+.dtable td b { color: var(--ink); font-weight: 600; }
+.dtable .num { font-family: var(--font-text); text-align: center; color: var(--ink); }
+
+/* status pills inside table */
+.pill { display: inline-block; font-family: var(--font-text); font-size: 11px; font-weight: 500; letter-spacing: 0.03em; padding: 4px 12px; border-radius: 0; white-space: nowrap; }
+.pill.good { background: rgba(47,143,91,0.14); color: var(--good); }
+.pill.warn { background: rgba(201,138,30,0.16); color: var(--warn); }
+.pill.bad { background: rgba(230,57,70,0.12); color: var(--accent-deep); }
+
+/* ============ TOOLKIT — calculator launch cards ============ */
+.tool-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 44px; }
+@media (max-width: 820px) { .tool-grid { grid-template-columns: 1fr; } }
+.tool-card { background: var(--ink); color: var(--bg); border-radius: 10px; padding: 34px 30px; text-decoration: none; display: flex; flex-direction: column; position: relative; overflow: hidden; transition: transform 0.4s cubic-bezier(0.16,1,0.3,1), box-shadow 0.4s; }
+.tool-card::after { content: ''; position: absolute; bottom: -50%; right: -10%; width: 280px; height: 280px; background: radial-gradient(circle, rgba(230,57,70,0.16) 0%, transparent 70%); pointer-events: none; }
+.tool-card:hover { transform: translateY(-5px); box-shadow: 0 20px 50px var(--shadow); }
+.tool-num { font-family: var(--font-text); font-size: 12px; letter-spacing: 0.1em; color: var(--accent); margin-bottom: 18px; position: relative; z-index: 2; }
+.tool-h { font-family: var(--font-display); font-weight: 600; font-size: 25px; letter-spacing: -0.011em; margin-bottom: 10px; position: relative; z-index: 2; }
+.tool-p { font-size: 14px; color: rgba(255,255,255,0.7); line-height: 1.6; position: relative; z-index: 2; }
+.tool-card[style*="bg-card"] .tool-p { color: var(--ink-soft); }
+.tool-go { margin-top: 22px; font-family: var(--font-text); font-size: 12.5px; color: var(--accent); position: relative; z-index: 2; transition: transform 0.3s; }
+.tool-card:hover .tool-go { transform: translateX(4px); }
+.doc-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; margin-top: 52px; }
+@media (max-width: 940px) { .doc-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 560px) { .doc-grid { grid-template-columns: 1fr; } }
+.doc-card { background: var(--bg-card); border: 1px solid var(--rule); border-radius: 6px; padding: 28px 24px; text-decoration: none; display: flex; flex-direction: column; transition: transform 0.35s cubic-bezier(0.16,1,0.3,1), box-shadow 0.35s, border-color 0.35s; }
+.doc-card:hover { transform: translateY(-4px); box-shadow: 0 16px 40px var(--shadow); border-color: var(--accent); }
+.doc-ico { font-family: var(--font-text); font-size: 11px; font-weight: 500; letter-spacing: 0.1em; color: var(--bg); background: var(--accent); width: 44px; height: 44px; border-radius: 0; display: flex; align-items: center; justify-content: center; margin-bottom: 20px; }
+.doc-name { font-family: var(--font-display); font-weight: 600; font-size: 18px; line-height: 1.2; letter-spacing: -0.0083em; color: var(--ink); margin-bottom: 10px; }
+.doc-desc { font-size: 13.5px; color: var(--ink-soft); line-height: 1.55; margin-bottom: 20px; flex: 1; }
+.doc-link { font-family: var(--font-text); font-size: 12px; letter-spacing: 0.06em; color: var(--accent); margin-top: auto; }
+
+/* ============ LIBRARY (filterbar + instruments) ============ */
+.filterbar { margin-top: 44px; }
+.search-in { width: 100%; background: var(--bg-card); border: 1.5px solid var(--rule); border-radius: 0; padding: 14px 24px; font-family: var(--font-text); font-size: 15px; color: var(--ink); transition: border-color 0.3s; }
+.search-in:focus { outline: none; border-color: var(--accent); }
+.search-in::placeholder { color: var(--ink-mute); }
+
+.inst-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 26px; }
+@media (max-width: 980px) { .inst-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 640px) { .inst-grid { grid-template-columns: 1fr; } }
+.inst { background: var(--bg-card); border: 1px solid var(--rule); border-radius: 8px; padding: 22px 22px; display: flex; flex-direction: column; transition: transform 0.35s cubic-bezier(0.16,1,0.3,1), box-shadow 0.35s, border-color 0.35s; }
+.inst:hover { transform: translateY(-3px); box-shadow: 0 14px 36px var(--shadow); border-color: var(--accent); }
+.inst-top { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 14px; }
+.inst-type { font-family: var(--font-text); font-size: 10px; font-weight: 500; letter-spacing: 0.06em; text-transform: uppercase; padding: 4px 9px; border-radius: 0; }
+.inst-type.prom { background: rgba(230,57,70,0.12); color: var(--accent-deep); }
+.inst-type.prem { background: rgba(47,143,91,0.14); color: var(--good); }
+.inst-type.nurse { background: rgba(201,138,30,0.16); color: var(--warn); }
+.inst-type.method { background: var(--bg-warm); color: var(--ink-soft); }
+.inst-it { font-family: var(--font-text); font-size: 10.5px; color: var(--ink-mute); padding: 3px 8px; border-radius: 0; background: var(--bg-warm); }
+.inst-it.yes { background: rgba(47,143,91,0.14); color: var(--good); }
+.inst-acr { font-family: var(--font-display); font-weight: 700; font-size: 20px; letter-spacing: -0.011em; color: var(--ink); }
+.inst-name { font-size: 13px; color: var(--ink-soft); margin-top: 3px; line-height: 1.4; min-height: 36px; margin-bottom: 14px; }
+.inst-meta { display: flex; flex-direction: column; gap: 6px; font-size: 12.5px; color: var(--ink-mute); line-height: 1.45; }
+.inst-meta b { color: var(--ink-soft); font-weight: 600; }
+.inst-link { font-family: var(--font-text); font-size: 12px; color: var(--accent); text-decoration: none; margin-top: 16px; }
+.inst-link:hover { text-decoration: underline; }
+.empty { grid-column: 1 / -1; text-align: center; color: var(--ink-mute); padding: 50px 0; font-size: 14px; }
+
+/* ============ CALCULATORS ============ */
+.calc-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; margin-top: 36px; }
+@media (max-width: 860px) { .calc-grid { grid-template-columns: 1fr; } }
+.calc-panel { background: var(--bg-card); border: 1px solid var(--rule); border-radius: 8px; padding: 30px 30px; }
+@media (max-width: 560px) { .calc-panel { padding: 22px 20px; } }
+.calc-panel h3 { font-family: var(--font-display); font-weight: 600; font-size: 19px; letter-spacing: -0.0083em; color: var(--ink); margin-bottom: 22px; }
+.field { margin-bottom: 16px; }
+.field label { display: block; font-size: 13.5px; font-weight: 600; color: var(--ink-soft); margin-bottom: 7px; line-height: 1.4; }
+.field .hint { font-weight: 400; color: var(--ink-mute); font-size: 12px; }
+.field input, .field select, .field textarea { width: 100%; background: var(--bg); border: 1.5px solid var(--rule); border-radius: 8px; padding: 11px 14px; font-family: var(--font-text); font-size: 14px; color: var(--ink); transition: border-color 0.3s; }
+.field textarea { min-height: 150px; resize: vertical; line-height: 1.6; }
+.field input:focus, .field select:focus, .field textarea:focus { outline: none; border-color: var(--accent); }
+.btn-calc { display: inline-flex; align-items: center; gap: 10px; margin-top: 6px; padding: 13px 28px; border-radius: 0; border: none; cursor: pointer; font-family: var(--font-text); font-weight: 600; font-size: 15px; background: var(--accent); color: var(--bg); transition: background 0.3s, transform 0.25s; }
+.btn-calc:hover { background: var(--accent-deep); transform: translateY(-2px); }
+
+/* result panel (dark) */
+.result-box { background: var(--ink); color: var(--bg); border-radius: 8px; padding: 30px 28px; position: relative; overflow: hidden; }
+.result-box::after { content: ''; position: absolute; bottom: -50%; right: -8%; width: 320px; height: 320px; background: radial-gradient(circle, rgba(230,57,70,0.18) 0%, transparent 70%); pointer-events: none; }
+.result-lbl { font-family: var(--font-text); font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: rgba(255,255,255,0.55); position: relative; z-index: 2; }
+.result-big { font-family: var(--font-display); font-weight: 700; font-size: clamp(48px, 9vw, 72px); letter-spacing: -0.0165em; line-height: 1; margin-top: 8px; position: relative; z-index: 2; }
+.result-big .u { font-size: 0.3em; color: rgba(255,255,255,0.55); font-weight: 500; }
+.result-detail { margin-top: 22px; display: flex; flex-direction: column; position: relative; z-index: 2; }
+.result-detail .row { display: flex; justify-content: space-between; gap: 14px; font-size: 13px; padding: 9px 0; border-bottom: 1px solid rgba(255,255,255,0.12); }
+.result-detail .row span:first-child { color: rgba(255,255,255,0.65); }
+.result-detail .row span:last-child { font-family: var(--font-text); font-weight: 600; }
+.result-interp { margin-top: 20px; font-size: 14px; line-height: 1.6; color: rgba(255,255,255,0.85); position: relative; z-index: 2; }
+.result-interp b { color: var(--bg); }
+
+/* kappa scale */
+.kappa-scale { margin-top: 20px; display: flex; flex-direction: column; gap: 8px; }
+.kappa-row { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 9px 14px; border: 1px solid var(--rule); border-radius: 6px; background: var(--bg-card); font-size: 13px; color: var(--ink-soft); transition: all 0.3s; }
+.kappa-row.active { border-color: var(--accent); background: #fff; box-shadow: 0 8px 24px var(--shadow); transform: translateX(4px); }
+.kappa-row.active span, .kappa-row.active div { color: var(--ink); font-weight: 600; }
+.kr-range { font-family: var(--font-text); font-size: 12px; color: var(--ink-mute); min-width: 92px; }
+.kappa-row.active .kr-range { color: var(--accent); }
+.kbar { display: inline-block; height: 10px; border-radius: 100px; flex-shrink: 0; }
+
+/* ============ FOOTER ============ */
+footer { background: var(--ink); color: var(--bg); padding: 70px 0 36px; position: relative; z-index: 2; }
+.foot-grid { display: grid; grid-template-columns: 1.6fr 1fr 1fr; gap: 40px; padding-bottom: 40px; border-bottom: 1px solid rgba(255,255,255,0.14); }
+@media (max-width: 820px) { .foot-grid { grid-template-columns: 1fr 1fr; gap: 30px; } }
+@media (max-width: 520px) { .foot-grid { grid-template-columns: 1fr; } }
+.foot-brand p { font-size: 13.5px; color: rgba(255,255,255,0.6); margin-top: 18px; max-width: 340px; line-height: 1.55; }
+.fb-lockup { display: flex; align-items: center; gap: 14px; }
+.fb-mark { width: 50px; height: 50px; flex-shrink: 0; }
+.fb-mark svg { width: 100%; height: 100%; display: block; }
+.fb-acr { font-family: var(--font-display); font-weight: 700; font-size: 22px; letter-spacing: -0.0165em; }
+.fb-acr .q { color: var(--accent); }
+.fb-full { font-size: 11.5px; color: rgba(255,255,255,0.55); line-height: 1.35; margin-top: 2px; }
+.fb-full .q { color: var(--accent); }
+.foot-col h4 { font-family: var(--font-text); font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase; color: rgba(255,255,255,0.45); margin-bottom: 16px; }
+.foot-col a { display: block; font-size: 14px; color: rgba(255,255,255,0.82); text-decoration: none; margin-bottom: 10px; transition: color 0.25s; }
+.foot-col a:hover { color: var(--accent); }
+.foot-bottom { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; padding-top: 26px; font-size: 12px; color: rgba(255,255,255,0.5); }
+.foot-bottom a { color: inherit; }
+
+
+/* === EFFETTI (qualita-fx.js) === */
+.fx-progress{position:fixed;top:0;left:0;right:0;height:3px;z-index:200;transform:scaleX(0);transform-origin:0 50%;background:linear-gradient(90deg,var(--accent),var(--accent-deep));will-change:transform;}
+.fx-card{position:relative;}
+.fx-lens{position:absolute;inset:0;border-radius:inherit;pointer-events:none;z-index:3;opacity:0;transition:opacity .4s ease;background:radial-gradient(220px circle at var(--mx,50%) var(--my,50%),rgba(230,57,70,.10),rgba(230,57,70,.04) 35%,transparent 62%);}
+.fx-card:hover>.fx-lens{opacity:1;}
+.result-box .fx-lens{background:radial-gradient(240px circle at var(--mx,50%) var(--my,50%),rgba(230,57,70,.28),transparent 60%);}
+.fx-title.reveal{opacity:1 !important;transform:none !important;}
+.fx-w{display:inline-block;overflow:hidden;vertical-align:top;padding:.06em 0;margin:-.06em 0;}
+.fx-wi{display:inline-block;transform:translateY(110%);opacity:0;transition:transform .7s cubic-bezier(0.16,1,0.3,1),opacity .7s ease;}
+.fx-title.in .fx-wi{transform:none;opacity:1;}
+@media (prefers-reduced-motion: reduce){.fx-lens{display:none;}.fx-wi{transform:none !important;opacity:1 !important;}}
+
+/* === DEFINIZIONE FACILE === */
+.inst-facile{font-size:13px;color:var(--ink-soft);line-height:1.5;background:var(--bg-warm);border-radius:6px;padding:11px 13px;margin-bottom:14px;}
+
+
+/* === VIEW TRANSITIONS (transizioni tra pagine) === */
+@view-transition { navigation: auto; }
+.nav-logo .nm { view-transition-name: brandmark; }
+::view-transition-old(root){ animation: vtOut .35s cubic-bezier(0.4,0,0.2,1) both; }
+::view-transition-new(root){ animation: vtIn .5s cubic-bezier(0.16,1,0.3,1) both; }
+@keyframes vtOut { to { opacity:0; transform: translateX(-10%); } }
+@keyframes vtIn { from { opacity:0; transform: translateX(100%); } to { opacity:1; transform:none; } }
+@media (prefers-reduced-motion: reduce){ ::view-transition-old(root),::view-transition-new(root){ animation:none; } }
+
+
+/* === TAB (Toolkit) === */
+#tkTabs{scroll-margin-top:84px;}
+.tabs{display:flex;flex-wrap:wrap;gap:6px;border-bottom:1px solid var(--rule);margin:40px 0 0;}
+.tab{font-family: var(--font-text);font-size:14.5px;font-weight:600;padding:13px 20px;background:transparent;border:none;cursor:pointer;color:var(--ink-mute);position:relative;transition:color .25s;}
+.tab:hover{color:var(--ink);}
+.tab.on{color:var(--ink);}
+.tab.on::after{content:'';position:absolute;left:0;bottom:-1px;width:100%;height:2px;background:var(--accent);}
+.tab-wrap{position:relative;padding-top:30px;}
+.tab-panel{display:none;}
+.tab-panel.on{display:block;animation:tabIn .45s cubic-bezier(0.16,1,0.3,1);}
+@keyframes tabIn{from{opacity:0;transform:translateY(14px);}to{opacity:1;transform:none;}}
+@media(prefers-reduced-motion:reduce){.tab-panel.on{animation:none;}}
+
+
+/* === RACCOMANDAZIONI consultabili === */
+.racc-t{ color:var(--ink); font-weight:600; text-decoration:none; display:inline-block; line-height:1.4; transition:color .2s; }
+.racc-t:hover{ color:var(--accent-deep); text-decoration:underline; }
+.racc-ext{ color:var(--accent); font-size:0.9em; white-space:nowrap; }
+#raccTable td{ vertical-align:top; }
+
+.nav-links a{ white-space:nowrap; }
+
+/* === NSO (11 dicembre 2026) === */
+.cite{ color:var(--accent); text-decoration:underline; text-decoration-thickness:1px; text-underline-offset:3px; }
+.cite:hover{ text-decoration-thickness:2px; }
+.nso-3{ display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:18px; margin-top:44px; }
+.nso-2{ display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:18px; margin-top:44px; }
+@media (max-width:900px){ .nso-3,.nso-2{ grid-template-columns:1fr; } }
+.nso-card{ background:var(--bg-card); border:1px solid var(--rule); border-radius:6px; padding:28px 26px; }
+.nso-card .doc-desc{ margin-bottom:0; }
+.nso-card .nso-k{ font-family:var(--font-text); font-size:11px; letter-spacing:.14em; text-transform:uppercase; color:var(--accent); margin-bottom:12px; }
+.nso-card h3{ font-family:var(--font-display); font-weight:600; font-size:19px; line-height:1.2; color:var(--ink); margin:0 0 10px; }
+.nso-card p{ font-size:14px; color:var(--ink-soft); line-height:1.6; }
+.nso-card p + p{ margin-top:10px; }
+.nso-scroll{ overflow-x:auto; -webkit-overflow-scrolling:touch; }
+.nso-scroll .dtable{ min-width:760px; }
+.dtable th{ cursor:default !important; }
+.dtable td small{ display:block; color:var(--ink-mute); font-size:12px; margin-top:3px; }
+.nso-note{ font-size:13px; color:var(--ink-mute); max-width:820px; margin-top:16px; line-height:1.6; }
+.nso-steps{ counter-reset:s; list-style:none; margin:34px 0 0; padding:0; display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:14px; }
+@media (max-width:900px){ .nso-steps{ grid-template-columns:1fr 1fr; } }
+@media (max-width:560px){ .nso-steps{ grid-template-columns:1fr; } }
+.nso-steps li{ counter-increment:s; background:var(--bg-card); border:1px solid var(--rule); border-radius:6px; padding:22px 20px; font-size:14px; line-height:1.55; color:var(--ink-soft); }
+.nso-steps li::before{ content:counter(s,decimal-leading-zero); display:block; font-family:var(--font-display); font-weight:700; font-size:28px; color:var(--accent); margin-bottom:8px; }
+.nso-steps li b{ color:var(--ink); font-weight:600; }
+.refs{ list-style:none; counter-reset:r; margin:30px 0 0; padding:0; max-width:980px; }
+.refs li{ counter-increment:r; position:relative; padding:12px 0 12px 44px; border-bottom:1px solid var(--rule-soft); font-size:14px; line-height:1.6; color:var(--ink-soft); }
+.refs li::before{ content:counter(r) "."; position:absolute; left:0; top:12px; width:34px; text-align:right; font-family:var(--font-text); color:var(--ink-mute); }
+.refs a{ color:var(--accent); word-break:break-word; }
+.refs h3{ font-family:var(--font-display); font-weight:600; font-size:18px; color:var(--ink); margin:34px 0 0; }
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://aniqrc.it/nso.html#webpage",
+      "url": "https://aniqrc.it/nso.html",
+      "name": "Esiti sensibili alle cure infermieristiche (NSO)",
+      "inLanguage": "it-IT",
+      "isPartOf": { "@id": "https://aniqrc.it/#website" },
+      "about": { "@id": "https://aniqrc.it/#organization" },
+      "publisher": { "@id": "https://aniqrc.it/#organization" }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://aniqrc.it/nso.html#breadcrumb",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "ANIQRC", "item": "https://aniqrc.it/" },
+        { "@type": "ListItem", "position": 2, "name": "NSO" }
+      ]
+    }
+  ]
+}
+</script>
+<link rel="preload" href="/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/bricolage-grotesque-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="aniqrc-vigil.css?v=1">
+<script>try{var q=location.search;if(/[?&]lang=en/.test(q)||(localStorage.getItem('aniqrc-lang')==='en'&&!/[?&]lang=it/.test(q))){document.documentElement.classList.add('i18n-wait');setTimeout(function(){document.documentElement.classList.remove('i18n-wait')},2500);}}catch(e){}</script>
+<script src="aniqrc-i18n.js?v=1" defer></script>
+</head>
+<body>
+
+<nav id="nav">
+  <div class="nav-inner">
+    <a class="nav-logo" href="/">
+      <span class="nm">
+        <img src="favicon.svg?v=2" alt="" style="display:block;width:100%;height:100%">
+      </span>
+      <span class="nt">ANI<span class="q">Q</span>RC</span>
+    </a>
+    <div class="nav-links">
+      <a href="/#manifesto">Manifesto</a>
+      <a href="/#ambiti">Ambiti</a>
+      <a href="osservatorio.html">Osservatorio</a>
+      <a href="toolkit.html">Toolkit</a>
+      <a href="nso.html" class="active">NSO</a>
+      <a href="ricerca.html">La ricerca</a>
+      <a href="eventi.html">Eventi</a>
+      <a href="vigiljournal.html">Journal</a>
+      <a href="/#standard-iso">Standard ISO</a>
+      <a href="/#documenti">Documenti</a>
+      <a href="adesione.html" class="nav-cta">Associati</a>
+    </div>
+  </div>
+</nav>
+
+<header class="page-hero">
+  <div class="wrap">
+    <div class="crumb"><a href="/">ANIQRC</a><span class="sep">/</span>NSO</div>
+    <h1 class="page-title">Gli esiti sensibili alle <span class="accent">cure infermieristiche</span></h1>
+    <p class="page-lead">Che cosa cambia nei pazienti grazie a ciò che gli infermieri fanno, e come lo si misura. Una guida di Quality Nurse Management che collega diagnosi (NANDA-I), interventi (NIC), esiti (NOC), PROMs e PREMs alle Raccomandazioni ministeriali per la sicurezza dei pazienti, con le citazioni della letteratura.</p>
+  </div>
+</header>
+
+<section class="sec-pad" style="padding-top:24px;" id="definizione">
+  <div class="wrap">
+    <div class="sec-label reveal">01 — Definizione</div>
+    <h2 class="sec-title reveal">Che cos’è un <span class="accent">NSO</span>.</h2>
+    <p class="sec-intro reveal">Un esito sensibile alle cure infermieristiche (nursing-sensitive outcome, NSO) è una condizione o un risultato del paziente che dipende in modo rilevante da ciò che l’infermiere fa o non fa: valuta, previene, insegna, coordina. La nozione nasce nella classificazione degli esiti dell’Università dell’Iowa (<a class="cite" href="https://doi.org/10.1111/j.1547-5069.1996.tb00377.x" target="_blank" rel="noopener">Maas et al., Image J Nurs Sch 1996</a>) e si colloca nel modello di Donabedian, che legge la qualità su tre livelli: struttura, processo, esito (<a class="cite" href="https://pubmed.ncbi.nlm.nih.gov/5338568/" target="_blank" rel="noopener">Donabedian, Milbank Mem Fund Q 1966</a>).</p>
+    <div class="nso-3 reveal">
+      <div class="nso-card"><div class="nso-k">Struttura</div><h3>Risorse e organizzazione</h3><p>Numero e competenze degli infermieri, carico di lavoro, ambiente di lavoro, modello assistenziale. È il livello su cui il Nurse Manager può intervenire per primo.</p></div>
+      <div class="nso-card"><div class="nso-k">Processo</div><h3>Ciò che si fa</h3><p>Valutazione, diagnosi infermieristica, interventi, documentazione, vigilanza. Si descrive con un linguaggio standardizzato: NANDA-I per le diagnosi, NIC per gli interventi.</p></div>
+      <div class="nso-card"><div class="nso-k">Esito</div><h3>Ciò che cambia nel paziente</h3><p>Cadute, lesioni da pressione, infezioni, dolore, autonomia, esperienza di cura. Si descrive con NOC, indicatori, PROMs (esiti riferiti dal paziente) e PREMs (esperienza riferita dal paziente).</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec-pad" style="background:var(--bg-warm);" id="linguaggio">
+  <div class="wrap">
+    <div class="sec-label reveal">02 — Linguaggio</div>
+    <h2 class="sec-title reveal">Dalla diagnosi all’ <span class="accent">esito</span>, con lo stesso linguaggio.</h2>
+    <p class="sec-intro reveal">Le tre classificazioni standardizzate permettono di descrivere in modo confrontabile che cosa l’infermiere rileva (NANDA-I), che cosa fa (NIC) e che cosa ottiene (NOC). Una revisione sistematica ha rilevato che l’uso delle diagnosi infermieristiche migliora la qualità della documentazione e la coerenza tra diagnosi, interventi ed esiti (<a class="cite" href="https://doi.org/10.1111/j.1365-2648.2006.04012.x" target="_blank" rel="noopener">Müller-Staub et al., J Adv Nurs 2006</a>). In Italia l’integrazione di NANDA-I nelle procedure operative resta disomogenea, con un divario fra regioni del Nord e del Sud (<a class="cite" href="https://doi.org/10.7759/cureus.100014" target="_blank" rel="noopener">Fumai, Cureus 2025</a>).</p>
+    <div class="table-card reveal"><div class="nso-scroll"><table class="dtable">
+      <thead><tr><th>Problema</th><th>Diagnosi · NANDA-I</th><th>Intervento · NIC</th><th>Esito · NOC</th><th>Raccomandazione ministeriale</th></tr></thead>
+      <tbody><tr><td><b>Cadute</b></td><td>Rischio di cadute <small>00155</small></td><td>Prevenzione delle cadute <small>6490</small></td><td>Occorrenza di cadute <small>1912</small></td><td><a class="cite" href="https://www.salute.gov.it/new/it/tema/governo-clinico-e-sicurezza-delle-cure/raccomandazioni-del-ministero/" target="_blank" rel="noopener">n. 13</a> — Prevenzione e gestione della caduta del paziente</td></tr><tr><td><b>Lesioni da pressione</b></td><td>Rischio di lesione da pressione <small>00249</small></td><td>Prevenzione delle lesioni da pressione <small>3540</small></td><td>Integrità tissutale: cute e mucose <small>1101</small></td><td>Nessuna Raccomandazione dedicata: si misura come indicatore di esito</td></tr><tr><td><b>Dolore</b></td><td>Dolore acuto <small>00132</small></td><td>Gestione del dolore <small>1400</small></td><td>Livello del dolore <small>2102</small></td><td>Nessuna Raccomandazione dedicata: si misura come indicatore di esito</td></tr><tr><td><b>Infezioni</b></td><td>Rischio di infezione <small>00004</small></td><td>Controllo delle infezioni <small>6540</small></td><td>Controllo del rischio: processo infettivo <small>1924</small></td><td>Nessuna Raccomandazione dedicata: si misura come indicatore di esito</td></tr></tbody>
+    </table></div></div>
+    <p class="nso-note reveal">Esempi di collegamento. I codici seguono NANDA-I 2024–2026 (13ª ed.), NIC (7ª ed.) e NOC (6ª ed.); titoli e codici vanno sempre verificati sull’edizione e sulla traduzione in uso nella propria struttura.</p>
+  </div>
+</section>
+
+<section class="sec-pad" id="raccomandazioni-nso">
+  <div class="wrap">
+    <div class="sec-label reveal">03 — Raccomandazioni ministeriali</div>
+    <h2 class="sec-title reveal">Dalle Raccomandazioni alla <span class="accent">misura</span>.</h2>
+    <p class="sec-intro reveal">Le 19 Raccomandazioni del Ministero della Salute indicano che cosa fare per prevenire gli eventi avversi più gravi. Il Quality Nurse Management le rende verificabili: per ciascuna individua un esito o un indicatore di processo sensibile alle cure infermieristiche, lo collega al linguaggio NANDA-I, NIC, NOC e lo riporta nel ciclo di miglioramento. La cornice è la sicurezza delle cure come parte del diritto alla salute, sancita dalla Legge 24/2017; la finalità è apprendere e migliorare, non attribuire colpe.</p>
+    <div class="table-card reveal"><div class="nso-scroll"><table class="dtable">
+      <thead><tr><th>Area</th><th>Raccomandazioni</th><th>Esempi di misura</th><th>Strumento</th></tr></thead>
+      <tbody><tr><td><b>Terapia farmacologica</b></td><td><a class="cite" href="https://www.salute.gov.it/new/it/tema/governo-clinico-e-sicurezza-delle-cure/raccomandazioni-del-ministero/" target="_blank" rel="noopener">n. 1</a>, <a class="cite" href="https://www.salute.gov.it/new/it/tema/governo-clinico-e-sicurezza-delle-cure/raccomandazioni-del-ministero/" target="_blank" rel="noopener">n. 7</a>, <a class="cite" href="https://www.salute.gov.it/new/it/tema/governo-clinico-e-sicurezza-delle-cure/raccomandazioni-del-ministero/" target="_blank" rel="noopener">n. 12</a>, <a class="cite" href="https://www.salute.gov.it/new/it/tema/governo-clinico-e-sicurezza-delle-cure/raccomandazioni-del-ministero/" target="_blank" rel="noopener">n. 14</a>, <a class="cite" href="https://www.salute.gov.it/new/it/tema/governo-clinico-e-sicurezza-delle-cure/raccomandazioni-del-ministero/" target="_blank" rel="noopener">n. 17</a>, <a class="cite" href="https://www.salute.gov.it/new/it/tema/governo-clinico-e-sicurezza-delle-cure/raccomandazioni-del-ministero/" target="_blank" rel="noopener">n. 18</a>, <a class="cite" href="https://www.salute.gov.it/new/it/tema/governo-clinico-e-sicurezza-delle-cure/raccomandazioni-del-ministero/" target="_blank" rel="noopener">n. 19</a></td><td>Errori di somministrazione e quasi-errori segnalati; riconciliazione eseguita a ogni passaggio di cura</td><td>NIC «Gestione dei farmaci»; NOC «Risposta alla terapia farmacologica»</td></tr><tr><td><b>Cadute</b></td><td><a class="cite" href="https://www.salute.gov.it/new/it/tema/governo-clinico-e-sicurezza-delle-cure/raccomandazioni-del-ministero/" target="_blank" rel="noopener">n. 13</a></td><td>Cadute ogni 1.000 giornate di degenza; cadute con danno; rivalutazione del rischio documentata</td><td>NIC «Prevenzione delle cadute»; NOC «Occorrenza di cadute»</td></tr><tr><td><b>Identificazione e sicurezza procedurale</b></td><td><a class="cite" href="https://www.salute.gov.it/new/it/tema/governo-clinico-e-sicurezza-delle-cure/raccomandazioni-del-ministero/" target="_blank" rel="noopener">n. 2</a>, <a class="cite" href="https://www.salute.gov.it/new/it/tema/governo-clinico-e-sicurezza-delle-cure/raccomandazioni-del-ministero/" target="_blank" rel="noopener">n. 3</a>, <a class="cite" href="https://www.salute.gov.it/new/it/tema/governo-clinico-e-sicurezza-delle-cure/raccomandazioni-del-ministero/" target="_blank" rel="noopener">n. 5</a></td><td>Conformità alla checklist e all’identificazione attiva del paziente; quasi-errori di identificazione</td><td>Procedura operativa con audit di conformità</td></tr><tr><td><b>Vigilanza e rischi comportamentali</b></td><td><a class="cite" href="https://www.salute.gov.it/new/it/tema/governo-clinico-e-sicurezza-delle-cure/raccomandazioni-del-ministero/" target="_blank" rel="noopener">n. 4</a>, <a class="cite" href="https://www.salute.gov.it/new/it/tema/governo-clinico-e-sicurezza-delle-cure/raccomandazioni-del-ministero/" target="_blank" rel="noopener">n. 8</a></td><td>Valutazione del rischio documentata all’ingresso; segnalazioni di aggressione agli operatori</td><td>Procedura di vigilanza; segnalazione degli eventi</td></tr><tr><td><b>Triage e trasporto</b></td><td><a class="cite" href="https://www.salute.gov.it/new/it/tema/governo-clinico-e-sicurezza-delle-cure/raccomandazioni-del-ministero/" target="_blank" rel="noopener">n. 11</a>, <a class="cite" href="https://www.salute.gov.it/new/it/tema/governo-clinico-e-sicurezza-delle-cure/raccomandazioni-del-ministero/" target="_blank" rel="noopener">n. 15</a></td><td>Concordanza del codice triage in audit; eventi durante il trasporto del paziente critico</td><td>Audit del triage; analisi dei modi di guasto (FMEA) del trasporto</td></tr></tbody>
+    </table></div></div>
+    <p class="nso-note reveal">Gli esempi di misura sono proposte di lavoro dell’associazione, da adattare al contesto e da definire con gli indicatori già in uso; non sostituiscono i flussi informativi ufficiali. L’elenco completo e commentato delle 19 Raccomandazioni è nel <a class="cite" href="toolkit.html#raccomandazioni">Toolkit</a>.</p>
+  </div>
+</section>
+
+<section class="sec-pad" style="background:var(--bg-warm);" id="evidenze">
+  <div class="wrap">
+    <div class="sec-label reveal">04 — Evidenze</div>
+    <h2 class="sec-title reveal">Che cosa dice la <span class="accent">letteratura</span>.</h2>
+    <p class="sec-intro reveal">Ogni affermazione rimanda alla fonte: autore, rivista e anno sono collegati all’articolo. L’elenco completo, in stile Vancouver, è in fondo alla pagina.</p>
+    <div class="nso-2 reveal"><div class="nso-card"><div class="nso-k">Carico di lavoro</div><p>Ogni paziente in più per infermiere è stato associato a un aumento del 7% della probabilità di morire entro 30 giorni dal ricovero chirurgico (<a class="cite" href="https://doi.org/10.1001/jama.288.16.1987" target="_blank" rel="noopener">Aiken et al., JAMA 2002</a>). Una quota maggiore di ore di assistenza fornite da infermieri si associava a degenze più brevi e a minori infezioni urinarie, polmoniti e «failure to rescue» (<a class="cite" href="https://doi.org/10.1056/NEJMsa012247" target="_blank" rel="noopener">Needleman et al., N Engl J Med 2002</a>).</p></div><div class="nso-card"><div class="nso-k">Europa</div><p>Nello studio RN4CAST l’associazione tra carico di lavoro, formazione degli infermieri e mortalità ospedaliera è stata esaminata in nove paesi europei (<a class="cite" href="https://doi.org/10.1016/S0140-6736(13)62631-8" target="_blank" rel="noopener">Aiken et al., Lancet 2014</a>). In dodici paesi, migliori ambienti di lavoro si associavano a una qualità di cura percepita più alta e a una maggiore soddisfazione dei pazienti (<a class="cite" href="https://doi.org/10.1136/bmj.e1717" target="_blank" rel="noopener">Aiken et al., BMJ 2012</a>).</p></div><div class="nso-card"><div class="nso-k">Cure mancate</div><p>In 401 reparti inglesi l’86% degli infermieri ha riferito almeno un’attività lasciata incompiuta per mancanza di tempo nell’ultimo turno; il rapporto pazienti per infermiere era associato alla frequenza delle cure mancate (<a class="cite" href="https://doi.org/10.1136/bmjqs-2012-001767" target="_blank" rel="noopener">Ball et al., BMJ Qual Saf 2014</a>).</p></div><div class="nso-card"><div class="nso-k">Modello organizzativo</div><p>In ventidue unità del Québec, i modelli assistenziali professionali mostravano un rischio di eventi di sicurezza sensibili alle cure infermieristiche inferiore del 25–52% rispetto ai modelli funzionali (cadute, errori di somministrazione, infezioni, lesioni da pressione, contenzioni non giustificate) (<a class="cite" href="https://doi.org/10.1093/intqhc/mzt019" target="_blank" rel="noopener">Dubois et al., Int J Qual Health Care 2013</a>).</p></div><div class="nso-card"><div class="nso-k">Un limite da conoscere</div><p>Le evidenze sulla dotazione di personale sono coerenti con un rapporto di causa ed effetto, ma limiti metodologici (endogeneità, variabili omesse) possono distorcere la stima dell’entità dell’effetto (<a class="cite" href="https://doi.org/10.1016/j.ijnurstu.2016.03.012" target="_blank" rel="noopener">Griffiths et al., Int J Nurs Stud 2016</a>). Per questo gli NSO si usano per migliorare le proprie unità nel tempo, non per graduatorie o addebiti.</p></div><div class="nso-card"><div class="nso-k">Quali NSO misurare</div><p>Una scoping review nelle terapie intensive ha mappato 233 esiti sensibili raggruppati in 35 categorie (<a class="cite" href="https://doi.org/10.1016/j.ijnurstu.2019.103491" target="_blank" rel="noopener">Danielis et al., Int J Nurs Stud 2020</a>); in oncologia 151 esiti in 38 categorie, tra cui prevale la soddisfazione e percezione dell’assistenza ricevuta (<a class="cite" href="https://doi.org/10.3390/nursrep13030096" target="_blank" rel="noopener">Visintini & Palese, Nurs Rep 2023</a>).</p></div><div class="nso-card"><div class="nso-k">In Italia</div><p>Gli indicatori del Programma Nazionale Esiti non comprendono gli esiti dell’assistenza infermieristica; la Regione Veneto ha sviluppato una policy regionale per un pannello di indicatori e per la misura delle cure mancate (<a class="cite" href="https://pubmed.ncbi.nlm.nih.gov/31030213/" target="_blank" rel="noopener">Costa et al., Ig Sanita Pubbl 2018</a>). Sul versante organizzativo, la nostra scoping review sulla qualità in sanità mostra il passaggio da un modello centrato sulla conformità a un ecosistema integrato, con la ISO 7101 come possibile quadro unificante (<a class="cite" href="https://doi.org/10.7759/cureus.107579" target="_blank" rel="noopener">Fumai et al., Cureus 2026</a>).</p></div><div class="nso-card"><div class="nso-k">La voce del paziente</div><p>L’uso routinario dei PROMs può aiutare pazienti e clinici a decidere meglio e permette di confrontare le prestazioni dei servizi per stimolarne il miglioramento (<a class="cite" href="https://doi.org/10.1136/bmj.f167" target="_blank" rel="noopener">Black, BMJ 2013</a>). L’OCSE promuove indagini internazionali armonizzate su PROMs e PREMs (<a class="cite" href="https://health.ec.europa.eu/publications/measuring-what-matters-patient-reported-indicator-surveys_en" target="_blank" rel="noopener">OECD, PaRIS 2019</a>).</p></div></div>
+  </div>
+</section>
+
+<section class="sec-pad" id="proms-prems">
+  <div class="wrap">
+    <div class="sec-label reveal">05 — PROMs e PREMs</div>
+    <h2 class="sec-title reveal">Misurare con la voce del <span class="accent">paziente</span>.</h2>
+    <p class="sec-intro reveal">I PROMs (patient-reported outcome measures) misurano ciò che il paziente riferisce sul proprio stato di salute: sintomi, funzione, qualità di vita. I PREMs (patient-reported experience measures) misurano l’esperienza di cura: comunicazione, coinvolgimento, continuità. Gli strumenti validati e disponibili in italiano sono raccolti nella <a class="cite" href="toolkit.html#libreria">libreria del Toolkit</a>.</p>
+    <ol class="nso-steps reveal">
+      <li><b>Scegliere</b> gli NSO rilevanti per l’unità, a partire dai problemi più frequenti e dalle Raccomandazioni applicabili.</li>
+      <li><b>Collegare</b> ogni NSO a diagnosi NANDA-I, interventi NIC ed esiti NOC nella documentazione e nelle procedure.</li>
+      <li><b>Misurare</b> con indicatori di processo e di esito, aggiungendo PROMs e PREMs validati dove la voce del paziente cambia la lettura.</li>
+      <li><b>Migliorare</b> chiudendo il ciclo PDCA: verifica, azione correttiva, standardizzazione e nuova misura.</li>
+    </ol>
+  </div>
+</section>
+
+<section class="sec-pad" style="background:var(--bg-warm);" id="bibliografia">
+  <div class="wrap">
+    <div class="sec-label reveal">06 — Bibliografia</div>
+    <h2 class="sec-title reveal">Le <span class="accent">fonti</span>.</h2>
+    <p class="sec-intro reveal">Stile Vancouver, con DOI o PMID collegati alla fonte. Gli articoli sono stati controllati su PubMed l’11 dicembre 2026.</p>
+    <h3 class="refs-h reveal" style="font-family:var(--font-display);font-weight:600;font-size:18px;margin-top:34px;">Articoli scientifici</h3>
+    <ol class="refs reveal" style="margin-top:8px;"><li>Donabedian A. Evaluating the quality of medical care. Milbank Mem Fund Q. 1966;44(3 Suppl):166-206. <a href="https://pubmed.ncbi.nlm.nih.gov/5338568/" target="_blank" rel="noopener">PMID: 5338568</a>.</li><li>Maas ML, Johnson M, Moorhead S. Classifying nursing-sensitive patient outcomes. Image J Nurs Sch. 1996;28(4):295-301. <a href="https://doi.org/10.1111/j.1547-5069.1996.tb00377.x" target="_blank" rel="noopener">doi:10.1111/j.1547-5069.1996.tb00377.x</a>.</li><li>Needleman J, Buerhaus P, Mattke S, Stewart M, Zelevinsky K. Nurse-staffing levels and the quality of care in hospitals. N Engl J Med. 2002;346(22):1715-22. <a href="https://doi.org/10.1056/NEJMsa012247" target="_blank" rel="noopener">doi:10.1056/NEJMsa012247</a>.</li><li>Aiken LH, Clarke SP, Sloane DM, Sochalski J, Silber JH. Hospital nurse staffing and patient mortality, nurse burnout, and job dissatisfaction. JAMA. 2002;288(16):1987-93. <a href="https://doi.org/10.1001/jama.288.16.1987" target="_blank" rel="noopener">doi:10.1001/jama.288.16.1987</a>.</li><li>Aiken LH, Sermeus W, Van den Heede K, Sloane DM, Busse R, McKee M, et al. Patient safety, satisfaction, and quality of hospital care: cross sectional surveys of nurses and patients in 12 countries in Europe and the United States. BMJ. 2012;344:e1717. <a href="https://doi.org/10.1136/bmj.e1717" target="_blank" rel="noopener">doi:10.1136/bmj.e1717</a>.</li><li>Aiken LH, Sloane DM, Bruyneel L, Van den Heede K, Griffiths P, Busse R, et al. Nurse staffing and education and hospital mortality in nine European countries: a retrospective observational study. Lancet. 2014;383(9931):1824-30. <a href="https://doi.org/10.1016/S0140-6736(13)62631-8" target="_blank" rel="noopener">doi:10.1016/S0140-6736(13)62631-8</a>.</li><li>Ball JE, Murrells T, Rafferty AM, Morrow E, Griffiths P. ‘Care left undone’ during nursing shifts: associations with workload and perceived quality of care. BMJ Qual Saf. 2014;23(2):116-25. <a href="https://doi.org/10.1136/bmjqs-2012-001767" target="_blank" rel="noopener">doi:10.1136/bmjqs-2012-001767</a>.</li><li>Dubois CA, D’Amour D, Tchouaket E, Clarke S, Rivard M, Blais R. Associations of patient safety outcomes with models of nursing care organization at unit level in hospitals. Int J Qual Health Care. 2013;25(2):110-7. <a href="https://doi.org/10.1093/intqhc/mzt019" target="_blank" rel="noopener">doi:10.1093/intqhc/mzt019</a>.</li><li>Griffiths P, Ball J, Drennan J, Dall’Ora C, Jones J, Maruotti A, et al. Nurse staffing and patient outcomes: strengths and limitations of the evidence to inform policy and practice. A review and discussion paper based on evidence reviewed for the National Institute for Health and Care Excellence Safe Staffing guideline development. Int J Nurs Stud. 2016;63:213-25. <a href="https://doi.org/10.1016/j.ijnurstu.2016.03.012" target="_blank" rel="noopener">doi:10.1016/j.ijnurstu.2016.03.012</a>.</li><li>Müller-Staub M, Lavin MA, Needham I, van Achterberg T. Nursing diagnoses, interventions and outcomes – application and impact on nursing practice: systematic review. J Adv Nurs. 2006;56(5):514-31. <a href="https://doi.org/10.1111/j.1365-2648.2006.04012.x" target="_blank" rel="noopener">doi:10.1111/j.1365-2648.2006.04012.x</a>.</li><li>Black N. Patient reported outcome measures could help transform healthcare. BMJ. 2013;346:f167. <a href="https://doi.org/10.1136/bmj.f167" target="_blank" rel="noopener">doi:10.1136/bmj.f167</a>.</li><li>Danielis M, Palese A, Terzoni S, Destrebecq ALL. What nursing sensitive outcomes have been studied to-date among patients cared for in intensive care units? Findings from a scoping review. Int J Nurs Stud. 2020;102:103491. <a href="https://doi.org/10.1016/j.ijnurstu.2019.103491" target="_blank" rel="noopener">doi:10.1016/j.ijnurstu.2019.103491</a>.</li><li>Visintini C, Palese A. What nursing-sensitive outcomes have been investigated to date among patients with solid and hematological malignancies? A scoping review. Nurs Rep. 2023;13(3):1101-25. <a href="https://doi.org/10.3390/nursrep13030096" target="_blank" rel="noopener">doi:10.3390/nursrep13030096</a>.</li><li>Costa C, Fanton E, Roncoroni E, Stevanin S, Franco MG, Bonesso P, et al. [Measuring nursing sensitive outcomes in publicly funded hospitals in the Veneto Region, Italy: the development of a regional policy]. Ig Sanita Pubbl. 2018;74(6):547-64. Italian. <a href="https://pubmed.ncbi.nlm.nih.gov/31030213/" target="_blank" rel="noopener">PMID: 31030213</a>.</li><li>Fumai G. Integration of NANDA International nursing diagnoses into Italian operational procedures during the digital transition: a narrative review (2015-2024). Cureus. 2025;17(12):e100014. <a href="https://doi.org/10.7759/cureus.100014" target="_blank" rel="noopener">doi:10.7759/cureus.100014</a>.</li><li>Fumai G, Morelli C, Menolascina F, Fontana A, Laricchia G. Evolution of quality management in Italian healthcare (2016-2024) beyond mandatory accreditation through ISO, JCI, and the new ISO 7101 standard: a scoping review. Cureus. 2026;18(4):e107579. <a href="https://doi.org/10.7759/cureus.107579" target="_blank" rel="noopener">doi:10.7759/cureus.107579</a>.</li><li>OECD. Measuring what matters: the Patient-Reported Indicator Surveys. Paris: OECD Publishing; 2019. <a href="https://health.ec.europa.eu/publications/measuring-what-matters-patient-reported-indicator-surveys_en" target="_blank" rel="noopener">Scheda ufficiale</a>.</li></ol>
+    <h3 class="refs-h reveal" style="font-family:var(--font-display);font-weight:600;font-size:18px;margin-top:34px;">Classificazioni infermieristiche</h3>
+    <ol class="refs reveal" style="margin-top:8px;"><li>Herdman TH, Kamitsuru S, Takáo Lopes C, editors. NANDA International nursing diagnoses: definitions and classification, 2024–2026. 13th ed. New York: Thieme; 2024. <a href="https://www.thieme.com/nanda-i" target="_blank" rel="noopener">Scheda ufficiale</a>.</li><li>Butcher HK, Bulechek GM, Dochterman JMM, Wagner CM, editors. Nursing Interventions Classification (NIC). 7th ed. St. Louis: Elsevier; 2018.</li><li>Moorhead S, Swanson E, Johnson M, Maas ML, editors. Nursing Outcomes Classification (NOC): measurement of health outcomes. 6th ed. St. Louis: Elsevier; 2018.</li></ol>
+    <h3 class="refs-h reveal" style="font-family:var(--font-display);font-weight:600;font-size:18px;margin-top:34px;">Fonti normative e istituzionali</h3>
+    <ol class="refs reveal" style="margin-top:8px;"><li>Legge 8 marzo 2017, n. 24. Disposizioni in materia di sicurezza delle cure e della persona assistita, nonché in materia di responsabilità professionale degli esercenti le professioni sanitarie. Gazzetta Ufficiale n. 64 del 17 marzo 2017. <a href="https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2017;24" target="_blank" rel="noopener">Fonte</a>.</li><li>Ministero della Salute. Raccomandazioni per la sicurezza dei pazienti (n. 1–19). Direzione generale della programmazione sanitaria. <a href="https://www.salute.gov.it/new/it/tema/governo-clinico-e-sicurezza-delle-cure/raccomandazioni-del-ministero/" target="_blank" rel="noopener">Fonte</a>.</li><li>World Health Organization. Global patient safety action plan 2021–2030: towards eliminating avoidable harm in health care. Geneva: WHO; 2021. <a href="https://www.who.int/publications/i/item/9789240032705" target="_blank" rel="noopener">Fonte</a>.</li><li>International Organization for Standardization. ISO 7101:2023. Healthcare organization management — Management systems for quality in healthcare organizations — Requirements. Geneva: ISO; 2023. <a href="https://www.iso.org/standard/81647.html" target="_blank" rel="noopener">Fonte</a>.</li></ol>
+    <p class="nso-note reveal">Questa pagina ha finalità informative e formative. Non sostituisce le Raccomandazioni ministeriali, le linee guida e i protocolli adottati dalla propria struttura.</p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <div class="fb-lockup">
+          <div class="fb-mark">
+            <img src="favicon.svg?v=2" alt="" style="display:block;width:100%;height:100%">
+          </div>
+          <div class="fb-text">
+            <div class="fb-acr">ANI<span class="q">Q</span>RC</div>
+            <div class="fb-full">Associazione Nazionale Infermieri<br><span class="q">Qualità</span> e Rischio Clinico</div>
+          </div>
+        </div>
+        <p>Comunità scientifica degli infermieri italiani per la qualità, il rischio clinico e la ricerca sulla sicurezza delle cure.</p>
+      </div>
+      <div class="foot-col">
+        <h4>Sezioni</h4>
+        <a href="/#manifesto">Manifesto</a>
+        <a href="/#ambiti">Ambiti</a>
+        <a href="osservatorio.html">Osservatorio</a>
+        <a href="toolkit.html">Toolkit</a>
+        <a href="nso.html">NSO</a>
+        <a href="ricerca.html">La ricerca</a>
+        <a href="/#documenti">Documenti</a>
+      </div>
+      <div class="foot-col">
+        <h4>In questa pagina</h4>
+        <a href="#definizione">Definizione</a>
+        <a href="#linguaggio">NANDA-I · NIC · NOC</a>
+        <a href="#raccomandazioni-nso">Raccomandazioni</a>
+        <a href="#evidenze">Evidenze</a>
+        <a href="#proms-prems">PROMs e PREMs</a>
+        <a href="#bibliografia">Bibliografia</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© MMXXVI ANIQRC · C.F. 93568220722 · Tutti i diritti riservati</span>
+      <span>Fonti verificate su PubMed · 11 dicembre 2026</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+const nav = document.getElementById('nav');
+window.addEventListener('scroll', () => nav.classList.toggle('scrolled', window.scrollY > 20));
+const io = new IntersectionObserver((es) => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { threshold: 0.08 });
+document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+setTimeout(() => document.querySelectorAll('.reveal:not(.in)').forEach(el => el.classList.add('in')), 2500);
+</script>
+<script src="qualita-fx.js" defer></script>
+<script src="aniqrc-bg.js" defer></script>
+<script src="aniqrc-app.js?v=20260921" defer></script>
+</body>
+</html>
