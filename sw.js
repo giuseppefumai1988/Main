@@ -80,8 +80,11 @@
 
    v37 (11 dicembre 2026)
    · Nuova sezione NSO (nso.html): esiti sensibili alle cure infermieristiche, NANDA-I/NIC/NOC, PROMs e PREMs, Raccomandazioni ministeriali, con bibliografia.
-   · Home riorientata sul Quality Nurse Management; VISIONE con sfondo mensile a rotazione (aniqrc-sfondi.js); VIGIL con lo sfondo di dicembre. */
-var VERSION = 'aniqrc-v37';
+   · Home riorientata sul Quality Nurse Management; VISIONE con sfondo mensile a rotazione (aniqrc-sfondi.js); VIGIL con lo sfondo di dicembre.
+
+   v38 (13 dicembre 2026)
+   · VIGIL: Karahüseyinoğlu Associate Editor (Quality Improvement & Digital Health); Zerulo Associate Editor (Metodologia infermieristica); International Editorial Board: rappresentante Sigma Theta Tau International, Phi Gamma Chapter; blocco «Endorsing Partners»; tolta la clausola Executive Editor/Associate Editor. */
+var VERSION = 'aniqrc-v38';
 var CORE = [
   './', 'index.html',
   'osservatorio.html', 'toolkit.html', 'nso.html', 'ricerca.html', 'eventi.html',
