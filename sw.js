@@ -83,7 +83,7 @@
    · Home riorientata sul Quality Nurse Management; VISIONE con sfondo mensile a rotazione (aniqrc-sfondi.js); VIGIL con lo sfondo di dicembre.
 
    v38 (13 dicembre 2026)
-   · VIGIL: Karahüseyinoğlu Associate Editor (Quality Improvement & Digital Health); Zerulo Associate Editor (Metodologia infermieristica); International Editorial Board: rappresentante Sigma Theta Tau International, Phi Gamma Chapter; blocco «Endorsing Partners»; tolta la clausola Executive Editor/Associate Editor. */
+   · VIGIL: Karahüseyinoğlu Associate Editor (Quality Improvement & Digital Health); Zerulo Associate Editor (Metodologia infermieristica); International Editorial Board: rappresentante Sigma Theta Tau International, Phi Gamma Chapter; blocco «Endorsing Partners»; tolta la clausola Executive Editor/Associate Editor; tolta la sezione Methodological Editor. */
 var VERSION = 'aniqrc-v38';
 var CORE = [
   './', 'index.html',
