@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-12T22:23:51.972Z",
+  "aggiornato": "2026-12-14T05:43:15.698Z",
   "fonti": [
     {
       "nome": "Nurse Times",
@@ -11,6 +11,34 @@
     }
   ],
   "voci": [
+    {
+      "titolo": "Milano, elezioni dell’Ordine: «Gli infermieri meritano davvero tanto. E sapranno scegliere»",
+      "link": "https://nursetimes.org/milano-elezioni-dellordine-gli-infermieri-meritano-davvero-tanto-e-sapranno-scegliere",
+      "data": "2026-12-13T18:46:44.000Z",
+      "sommario": "Rosario Caruso Sette domande semplici su che cosa è un Ordine, che cosa può fare da solo e che cosa può soltanto proporre. Così la lista VALORE si presenta agli iscritti di Milano, Lodi, Monza e Brianza. Chi si iscrive all’Ordine lo…",
+      "fonte": "Nurse Times"
+    },
+    {
+      "titolo": "Sanità. PICC nei prematuri, meno infezioni rispetto al catetere ombelicale",
+      "link": "https://nursetimes.org/picc-prematuri-infezioni-catetere-ombelicale",
+      "data": "2026-12-13T17:49:46.000Z",
+      "sommario": "Uno studio su 545 neonati riapre il confronto sugli accessi venosi: risultati promettenti, con limiti da considerare in assistenza. I PICC nei prematuri sono associati a meno infezioni del sangue rispetto ai cateteri venosi ombelicali nei…",
+      "fonte": "Nurse Times"
+    },
+    {
+      "titolo": "Spagna, gli infermieri entrano nella governance delle politiche sanitarie",
+      "link": "https://nursetimes.org/spagna-infermieri-governance-sanitaria",
+      "data": "2026-12-13T17:26:49.000Z",
+      "sommario": "Madrid rafforza la leadership infermieristica con un organismo interministeriale per programmare organici, competenze e assistenza. La Spagna rafforza il ruolo degli infermieri nella governance sanitaria nazionale, riconoscendo il valore…",
+      "fonte": "Nurse Times"
+    },
+    {
+      "titolo": "Nuove tariffe ospedaliere: ora investire anche negli infermieri",
+      "link": "https://nursetimes.org/nuove-tariffe-ospedaliere-investire-infermieri",
+      "data": "2026-12-13T17:07:50.000Z",
+      "sommario": "Lo schema sui ricoveri riapre il tema delle risorse: servono impegni verificabili su contratti, organici e crescita professionale. Lo schema di decreto sulle tariffe ospedaliere, reso disponibile il 9 dicembre e all’esame delle Regioni…",
+      "fonte": "Nurse Times"
+    },
     {
       "titolo": "VALORE ci mette la faccia: «Avevamo chiesto un confronto, sono arrivate accuse»",
       "link": "https://nursetimes.org/valore-ci-mette-la-faccia-avevamo-chiesto-un-confronto-sono-arrivate-accuse",
@@ -51,34 +79,6 @@
       "link": "https://nursetimes.org/tumore-dellovaio-asportare-tutta-la-malattia-e-colpirla-con-chemio-a-42-riduce-del-30-la-mortalita",
       "data": "2026-12-11T14:00:00.000Z",
       "sommario": "La differenza la fa il centro di riferimento. Operare in modo radicale per azzerare ogni residuo tumorale e potenziare l’intervento, nei casi indicati, con un lavaggio intraoperatorio di chemioterapia ipertermica a 42°C (HIPEC). E’ la…",
-      "fonte": "Nurse Times"
-    },
-    {
-      "titolo": "Sanità: da Spallanzani e Asl Roma 3 attività consultoriali congiunte per rafforzare prevenzione e assistenza territoriale",
-      "link": "https://nursetimes.org/sanita-da-spallanzani-e-asl-roma-3-attivita-consultoriali-congiunte-per-rafforzare-prevenzione-e-assistenza-territoriale",
-      "data": "2026-12-11T13:00:00.000Z",
-      "sommario": "Un nuovo modello di integrazione tra ospedale e territorio per la tutela della salute sessuale e riproduttiva, la prevenzione delle infezioni sessualmente trasmissibili e la diagnosi precoce. Dalla sinergia e collaborazione tra l’Istituto…",
-      "fonte": "Nurse Times"
-    },
-    {
-      "titolo": "Manovra 2027, il 10 dicembre passa senza il testo sugli stipendi. Per gli infermieri restano pochi giorni",
-      "link": "https://nursetimes.org/manovra-2027-il-10-dicembre-passa-senza-il-testo-sugli-stipendi-per-gli-infermieri-restano-pochi-giorni",
-      "data": "2026-12-11T12:00:00.000Z",
-      "sommario": "Il Governo ha depositato cinque emendamenti in Commissione Bilancio. Le risorse aggiuntive per la sanità, indennità di specificità compresa, non sono tra questi. La Commissione dovrebbe chiudere il 16 dicembre. Giovedì 10 dicembre era la…",
-      "fonte": "Nurse Times"
-    },
-    {
-      "titolo": "Colesterolo alto, il paradosso della prevenzione: prima l’infarto e poi le cure. L’allarme dei cardiologi SIC",
-      "link": "https://nursetimes.org/colesterolo-alto-il-paradosso-della-prevenzione-prima-linfarto-e-poi-le-cure-lallarme-dei-cardiologi-sic",
-      "data": "2026-12-11T10:30:00.000Z",
-      "sommario": "La metà dei pazienti che sa di essere ad alto rischio di ipercolesterolemia non esegue controlli o non si cura. Ne hanno discusso gli esperti della Società Italiana di Cardiologia (SIC), riuniti a Roma per il Congresso nazionale. Il…",
-      "fonte": "Nurse Times"
-    },
-    {
-      "titolo": "Cuore, ricerca subisce battuta d’arresto su nuovi bersagli biologici: abbassarli non riduce infarti e ictus",
-      "link": "https://nursetimes.org/cuore-ricerca-subisce-battuta-darresto-su-nuovi-bersagli-biologici-abbassarli-non-riduce-infarti-e-ictus",
-      "data": "2026-12-11T09:30:00.000Z",
-      "sommario": "Ne hanno discusso gli esperti della Società Italiana di Cardiologia (SIC), riuniti a Roma per il Congresso nazionale. Colesterolo, pressione e glicemia sotto controllo, terapie seguite alla lettera: eppure l’infarto può arrivare lo…",
       "fonte": "Nurse Times"
     }
   ]
