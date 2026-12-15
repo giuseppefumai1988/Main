@@ -83,8 +83,12 @@
    · Home riorientata sul Quality Nurse Management; VISIONE con sfondo mensile a rotazione (aniqrc-sfondi.js); VIGIL con lo sfondo di dicembre.
 
    v38 (13 dicembre 2026)
-   · VIGIL: Karahüseyinoğlu Associate Editor (Quality Improvement & Digital Health); Zerulo Associate Editor (Metodologia infermieristica); International Editorial Board: rappresentante Sigma Theta Tau International, Phi Gamma Chapter; blocco «Endorsing Partners»; tolta la clausola Executive Editor/Associate Editor; tolta la sezione Methodological Editor. */
-var VERSION = 'aniqrc-v38';
+   · VIGIL: Karahüseyinoğlu Associate Editor (Quality Improvement & Digital Health); Zerulo Associate Editor (Metodologia infermieristica); International Editorial Board: rappresentante Sigma Theta Tau International, Phi Gamma Chapter; blocco «Endorsing Partners»; tolta la clausola Executive Editor/Associate Editor; tolta la sezione Methodological Editor.
+
+   v39 (15 dicembre 2026)
+   · VIGIL: carattere Hind e marchio con grazie come nel template del Vol. 1(1) (vigil-font.css, hind-*.woff2), anche nei riquadri della home;
+     aree editoriali allineate al comitato; tolta l'area Ostetricia; nuovo Associate Editor Joaquín Quílez Cutillas. */
+var VERSION = 'aniqrc-v39';
 var CORE = [
   './', 'index.html',
   'osservatorio.html', 'toolkit.html', 'nso.html', 'ricerca.html', 'eventi.html',
@@ -99,7 +103,9 @@ var CORE = [
   'aniqrc-vigil.css', 'aniqrc-i18n.js', 'i18n-en.json', 'logo-aniqrc-bianco.svg', 'logo-aniqrc-mosaico.svg', 'logo-vigil.svg', 'vigil-texture.jpg', 'aniqrc-sfondi.js', 'visione-sfondo-2026-12.jpg', 'visione-sfondo-2026-12-m.jpg',
   'visione.html', 'visione-n2-copertina.jpg', 'visione-n1-copertina.jpg',
   'inter-latin-400-normal.woff2', 'inter-latin-600-normal.woff2',
-  'bricolage-grotesque-latin-700-normal.woff2', 'bricolage-grotesque-latin-800-normal.woff2'
+  'bricolage-grotesque-latin-700-normal.woff2', 'bricolage-grotesque-latin-800-normal.woff2',
+  'vigil-font.css', 'hind-latin-400-normal.woff2', 'hind-latin-500-normal.woff2',
+  'hind-latin-600-normal.woff2', 'hind-latin-700-normal.woff2'
 ];
 /* altri domini che si possono tenere in cache: contenuti che non cambiano */
 var STATICI = ['fonts.googleapis.com', 'fonts.gstatic.com', 'cdn.jsdelivr.net'];
