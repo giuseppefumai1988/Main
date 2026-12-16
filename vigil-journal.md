@@ -92,4 +92,5 @@ del sito (vedi `claude/dati-istituzionali-e-changelog.md`).
 - **Pulsante «Invia il tuo lavoro»** accanto alla call. Per attivarlo, in fondo a `vigiljournal.html` cambiare
   `INVII_APERTI=false` in `INVII_APERTI=true`: porterà a OJS.
 - **Testi alleggeriti**: tolti Panoramica, elenco dei 16 principi di trasparenza, numeri e stati delle sezioni, aree
-  editoriali ripetute (restano nel comitato), norme già presenti nei PDF. Le regole etiche sono invariate, a fisarmonica.
+  editoriali, norme già presenti nei PDF. Le regole etiche sono invariate, a fisarmonica.
+- **v42**: comitato diviso per sezioni in ordine gerarchico, con soli titoli e ORCID (tolte affiliazioni e aree).

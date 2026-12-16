@@ -96,8 +96,11 @@
 
    v41 (16 dicembre 2026)
    · VIGIL: barra fissa con tutte le sezioni sempre visibili, pulsante «Invia il tuo lavoro» (non ancora attivo),
-     testi alleggeriti; la Panoramica è confluita in «Il journal». */
-var VERSION = 'aniqrc-v41';
+     testi alleggeriti; la Panoramica è confluita in «Il journal».
+
+   v42 (16 dicembre 2026)
+   · VIGIL: comitato di nuovo diviso per sezioni, con soli titoli e ORCID. */
+var VERSION = 'aniqrc-v42';
 var CORE = [
   './', 'index.html',
   'osservatorio.html', 'toolkit.html', 'nso.html', 'ricerca.html', 'eventi.html',
