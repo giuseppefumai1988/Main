@@ -59,7 +59,7 @@
    · comitato editoriale in ordine di funzione; International Editorial Board (Furkan Karahüseyinoğlu).
 
    v18 (12 novembre 2026)
-   · comitato editoriale senza pubblicazioni; titoli MSc, RN; Sigma e INKA (NANDA-I) per l'Executive Editor.
+   · comitato editoriale senza pubblicazioni; titoli MSc, RN; INKA (NANDA-I) per l'Executive Editor.
 
    v19 (12 novembre 2026)
    · Associate Editor: Vincenzo Abbasciano (Area Wound Care).
@@ -83,12 +83,17 @@
    · Home riorientata sul Quality Nurse Management; VISIONE con sfondo mensile a rotazione (aniqrc-sfondi.js); VIGIL con lo sfondo di dicembre.
 
    v38 (13 dicembre 2026)
-   · VIGIL: Karahüseyinoğlu Associate Editor (Quality Improvement & Digital Health); Zerulo Associate Editor (Metodologia infermieristica); International Editorial Board: rappresentante Sigma Theta Tau International, Phi Gamma Chapter; blocco «Endorsing Partners»; tolta la clausola Executive Editor/Associate Editor; tolta la sezione Methodological Editor.
+   · VIGIL: Karahüseyinoğlu Associate Editor (Quality Improvement & Digital Health); Zerulo Associate Editor (Metodologia infermieristica); International Editorial Board: rappresentante Sigma Theta Tau International, Phi Gamma Chapter; tolta la clausola Executive Editor/Associate Editor; tolta la sezione Methodological Editor.
 
    v39 (15 dicembre 2026)
    · VIGIL: carattere Hind e marchio con grazie come nel template del Vol. 1(1) (vigil-font.css, hind-*.woff2), anche nei riquadri della home;
-     aree editoriali allineate al comitato; tolta l'area Ostetricia; nuovo Associate Editor Joaquín Quílez Cutillas. */
-var VERSION = 'aniqrc-v39';
+     aree editoriali allineate al comitato; tolta l'area Ostetricia; nuovo Associate Editor Joaquín Quílez Cutillas.
+
+   v40 (16 dicembre 2026)
+   · VIGIL: norme per gli autori (lingue, lunghezze, file da inviare), e-mail unica vigil@aniqrc.it,
+     regolamento della peer review 1.4 (conservazione a 60 giorni);
+     nuova scheda «Modelli e linee guida» con i documenti da scaricare; comitato aggiornato. */
+var VERSION = 'aniqrc-v40';
 var CORE = [
   './', 'index.html',
   'osservatorio.html', 'toolkit.html', 'nso.html', 'ricerca.html', 'eventi.html',

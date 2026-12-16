@@ -65,8 +65,23 @@ del sito (vedi `claude/dati-istituzionali-e-changelog.md`).
 ## Punti aperti
 
 - Composizione del comitato editoriale da pubblicare quando definita.
-- Norme per gli autori, procedura di peer review, archiviazione: da scrivere.
-- Lingua di pubblicazione degli articoli (la call chiede abstract in inglese).
+- Archiviazione a lungo termine e indicizzazione: da scrivere.
 - Licenza: CC BY-NC-ND 4.0 nel PDF; verificare la scelta in vista di DOAJ.
 - Confermare abbreviazione ISO 4; rigenerare il modello del numero (ancora intestato a RING).
 - ISSN, prefisso DOI Crossref: ancora da richiedere.
+
+## Aggiornamento del 16 dicembre 2026
+
+- **Lingua**: inglese lingua principale; a scelta degli autori anche la versione italiana, con un unico DOI.
+  Revisione sul testo inglese, che fa fede; versione italiana inviata insieme a quella inglese, altrimenti esce solo l'inglese.
+- **Lunghezze massime** per tipologia: tabella nella scheda «Per gli autori».
+- **Figure**: solo PNG, almeno 300 dpi a 125 mm (1.476 px), in file separati.
+- **Conservazione**: manoscritti rifiutati, relativi pareri e account inattivi 60 giorni; pareri sugli articoli pubblicati nel fascicolo editoriale finché l'articolo è pubblicato.
+- **E-mail unica della redazione**: vigil@aniqrc.it (non più journal@ né l'indirizzo personale).
+- **Regolamento della peer review 1.4** (IT e EN): art. 2, 6, 11 e 20.
+- **OJS** installato su vigil.aniqrc.it, non ancora aperto al pubblico: la frase «in fase di configurazione»
+  resta finché la piattaforma non apre.
+- **Scheda «Modelli e linee guida»** (`#templates`): norme per gli autori in PDF (IT, EN), modelli Word, ZIP completo.
+- **Nuove tipologie**: Governo clinico e procedure (peer review), Vita dell'associazione (senza peer review).
+- **Sigma**: resta la voce nell'International Editorial Board; blocco «Endorsing Partners» e logo da inserire dal 21 gennaio 2027,
+  con il logo presente sulla copertina del template Word del numero.
