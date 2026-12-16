@@ -97,3 +97,9 @@ del sito (vedi `claude/dati-istituzionali-e-changelog.md`).
 - **v43**: sottotitolo a destra del titolo su due righe, loghi DOAS e OJS al posto di «Volume 1 · 2027», call «Open call»,
   scheda «Numeri pubblicati» (vuota), «Modelli» diventa «Template per submission».
 - **v44**: testata senza punto rosso; «VIGIL» e sottotitolo alla stessa altezza.
+- **v45**: riquadro della call con tutti i temi e lo strappo della foto di copertina del primo numero
+  (`vigil-call-strappo.webp`, foto di Hazel Z, Unsplash), che sostituisce il collegamento «Vai alla call».
+- **v46**: temi. Tolti assistenza ostetrica e missed nursing care; aggiunti nursing quality improvement, management del nursing,
+  modelli organizzativi, framework, medicina di prossimità; FMEA e HFMEA in evidenza nella call.
+- **v48**: fascia dritta con barra bianca sopra e foto fino al bordo (`vigil-call-telefono.webp`) al posto dello strappo;
+  `vigil-call-strappo.webp`, se presente, non serve più.

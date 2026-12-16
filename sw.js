@@ -106,8 +106,18 @@
      «Template per submission», barra con caratteri più grandi.
 
    v44 (16 dicembre 2026)
-   · VIGIL: testata senza punto rosso, titolo e sottotitolo alla stessa altezza. */
-var VERSION = 'aniqrc-v44';
+   · VIGIL: testata senza punto rosso, titolo e sottotitolo alla stessa altezza.
+
+   v45 (16 dicembre 2026)
+   · VIGIL: nella call tutti i temi in piccolo e lo strappo della foto del primo numero
+     (nuovo file vigil-call-strappo.webp), che porta alla call.
+
+   v46 (16 dicembre 2026)
+   · VIGIL: temi aggiornati nella call e in «Ambiti».
+
+   v48 (16 dicembre 2026)
+   · VIGIL: nella call fascia dritta con la foto (vigil-call-telefono.webp) al posto dello strappo. */
+var VERSION = 'aniqrc-v48';
 var CORE = [
   './', 'index.html',
   'osservatorio.html', 'toolkit.html', 'nso.html', 'ricerca.html', 'eventi.html',
