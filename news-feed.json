@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-16T11:47:17.211Z",
+  "aggiornato": "2026-12-16T21:11:21.521Z",
   "fonti": [
     {
       "nome": "Nurse Times",
@@ -11,6 +11,41 @@
     }
   ],
   "voci": [
+    {
+      "titolo": "Terapia intensiva: meno decessi e infezioni con più infermieri. Ma il numero giusto non è solo un rapporto",
+      "link": "https://nursetimes.org/terapia-intensiva-meno-decessi-e-infezioni-con-piu-infermieri-ma-il-numero-giusto-non-e-solo-un-rapporto",
+      "data": "2026-12-16T18:30:00.000Z",
+      "sommario": "Una nuova meta-analisi su 2,3 milioni di pazienti collega organici più ricchi a mortalità e infezioni più basse. Le prove sono osservazionali e di certezza limitata. Suggeriscono di contare anche il carico di lavoro, oltre alle teste. In…",
+      "fonte": "Nurse Times"
+    },
+    {
+      "titolo": "Manovra 2027: 510 milioni in più alla sanità. Il testo non ne scrive nessuno per le indennità degli infermieri",
+      "link": "https://nursetimes.org/manovra-2027-510-milioni-in-piu-alla-sanita-il-testo-non-ne-scrive-nessuno-per-le-indennita-degli-infermieri",
+      "data": "2026-12-16T17:00:00.000Z",
+      "sommario": "Il Governo ha depositato in Commissione Bilancio gli emendamenti attesi da giorni. Alle Regioni vanno 500 milioni liberi nel 2027 e nel 2028, alle cure palliative altri 10. L’aumento della specificità infermieristica, annunciato e…",
+      "fonte": "Nurse Times"
+    },
+    {
+      "titolo": "Azienda Zero (Regione Veneto): concorso per 792 posti da infermiere",
+      "link": "https://nursetimes.org/azienda-zero-regione-veneto-concorso-per-792-posti-da-infermiere-2",
+      "data": "2026-12-16T15:30:00.000Z",
+      "sommario": "Azienda Zero, ente per il governo della sanità della Regione Veneto, ha indetto un concorso pubblico in forma aggregata, per titoli ed esami, finalizzato alla copertura di 792 posti da infermiere a tempo pieno e indeterminato. Sono…",
+      "fonte": "Nurse Times"
+    },
+    {
+      "titolo": "Azienda Zero (Regione Piemonte), riaperti i termini del concorso per 331 posti da infermiere",
+      "link": "https://nursetimes.org/azienda-zero-regione-piemonte-riaperti-i-termini-del-concorso-per-331-posti-da-infermiere",
+      "data": "2026-12-16T14:00:00.000Z",
+      "sommario": "L’Azienda Sanitaria Zero della Regione Piemonte ha disposto la riapertura dei termini del concorso pubblico, per titoli ed esami, finalizzato alla copertura di 331 posti da infermiere a tempo indeterminato, da assegnare alle aziende…",
+      "fonte": "Nurse Times"
+    },
+    {
+      "titolo": "Demansionamento di 8 infermieri all’ospedale di Serra San Bruno: Asp Vibo Valentia ancora condannata. Esulta Nursing Up",
+      "link": "https://nursetimes.org/demansionamento-di-8-infermieri-allospedale-di-serra-san-bruno-asp-vibo-valentia-ancora-condannata-esulta-nursing-up",
+      "data": "2026-12-16T12:30:00.000Z",
+      "sommario": "Con sentenza del 10 dicembre 2026 il Tribunale di Vibo Valentia, sezione Lavoro, si è espresso in favore di otto infermieri in servizio nel reparto di Medicina e lungodegenza dell’ospedale di Serra San Bruno, rilevando gli estremi del…",
+      "fonte": "Nurse Times"
+    },
     {
       "titolo": "Sardegna, è bufera sul concorso Ares per 403 posti da infermiere: “L’incentivo economico è una forma di discriminazione”",
       "link": "https://nursetimes.org/sardegna-e-bufera-sul-concorso-ares-per-403-posti-da-infermiere-lincentivo-economico-e-una-forma-di-discriminazione",
@@ -44,41 +79,6 @@
       "link": "https://nursetimes.org/manovra-longobardi-uil-fp-notti-e-festivi-al-5-per-tutte-le-professioni-sanitarie-e-socio-sanitarie-indennita-da-riequilibrare-e-stabilizzazioni-da-allargare",
       "data": "2026-12-16T07:30:00.000Z",
       "sommario": "La segretaria generale del sindacato invoca “gli emendamenti giusti”. “Con gli emendamenti alla Legge di Bilancio ora all’esame della Camera chiediamo al Parlamento di correggere alcune scelte che riguardano il personale del Ssn…",
-      "fonte": "Nurse Times"
-    },
-    {
-      "titolo": "Lesioni midollari, nuovo dispositivo per la stimolazione spinale non invasiva donato all’Istituto di Montecatone",
-      "link": "https://nursetimes.org/lesioni-midollari-nuovo-dispositivo-per-la-stimolazione-spinale-non-invasiva-donato-allistituto-di-montecatone",
-      "data": "2026-12-15T18:00:00.000Z",
-      "sommario": "L’Istituto di Montecatone, a Imola, dispone di una nuova tecnologia per la riabilitazione delle persone con lesione midollare. Si tratta del sistema di stimolazione spinale transcutanea ExaStim di Aneuvo, il cui acquisto è stato…",
-      "fonte": "Nurse Times"
-    },
-    {
-      "titolo": "Intelligenza artificiale, chi continuerà a prendersi cura quando le macchine impareranno a curare?",
-      "link": "https://nursetimes.org/intelligenza-artificiale-chi-continuera-a-prendersi-cura-del-paziente-quando-le-macchine-impareranno-a-curare",
-      "data": "2026-12-15T16:30:00.000Z",
-      "sommario": "Intelligenza artificiale, responsabilità professionale e futuro della relazione terapeutica. Forse la domanda più inquietante che l’intelligenza artificiale pone al mondo sanitario non è se un giorno sarà in grado di sostituire i…",
-      "fonte": "Nurse Times"
-    },
-    {
-      "titolo": "Sclerosi multipla, individuata molecola che consente il recupero parziale della funzione motoria. Lo studio sui topi",
-      "link": "https://nursetimes.org/sclerosi-multipla-individuata-molecola-che-consente-il-recupero-parziale-della-funzione-motoria-lo-studio-sui-topi",
-      "data": "2026-12-15T15:00:00.000Z",
-      "sommario": "Quando i ricercatori hanno iniziato a somministrare la molecola, nel midollo spinale dei topi si erano già persi numerosi neuroni e molte fibre nervose avevano subito danni al rivestimento di mielina. È in questa fase, superato il momento…",
-      "fonte": "Nurse Times"
-    },
-    {
-      "titolo": "Sardegna, 1.000 euro al mese per chi accetta le sedi più scoperte. Cosa dicono gli studi sugli incentivi agli infermieri",
-      "link": "https://nursetimes.org/sardegna-1-000-euro-al-mese-per-chi-accetta-le-sedi-piu-scoperte-cosa-dicono-gli-studi-sugli-incentivi-agli-infermieri",
-      "data": "2026-12-15T14:00:00.000Z",
-      "sommario": "Ares Sardegna ha pubblicato i bandi per 403 infermieri a tempo indeterminato: 151 posti prevedono un premio di 1.000 euro lordi al mese, un contributo per l’affitto e un vincolo di 18 mesi. Le revisioni più recenti indicano che gli…",
-      "fonte": "Nurse Times"
-    },
-    {
-      "titolo": "Case della comunità: Veneto al 98% e Puglia al 42%. Il monitoraggio Gimbe mostra dove i muri non bastano",
-      "link": "https://nursetimes.org/case-della-comunita-veneto-al-98-e-puglia-al-42-il-monitoraggio-gimbe-mostra-dove-i-muri-non-bastano",
-      "data": "2026-12-15T13:00:00.000Z",
-      "sommario": "Il traguardo europeo del Pnrr è stato raggiunto, ma le Regioni avevano programmato di più: delle 1.802 case della comunità previste, 519 sono ancora incomplete. Per gli infermieri il dato più pesante riguarda gli standard di presenza. E…",
       "fonte": "Nurse Times"
     }
   ]
