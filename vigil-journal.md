@@ -85,3 +85,11 @@ del sito (vedi `claude/dati-istituzionali-e-changelog.md`).
 - **Nuove tipologie**: Governo clinico e procedure (peer review), Vita dell'associazione (senza peer review).
 - **Sigma**: resta la voce nell'International Editorial Board; blocco «Endorsing Partners» e logo da inserire dal 21 gennaio 2027,
   con il logo presente sulla copertina del template Word del numero.
+
+### v41 (16 dicembre 2026, sera)
+
+- **Barra fissa** con dodici voci sempre visibili: una riga da computer, due da tablet, tre da telefono.
+- **Pulsante «Invia il tuo lavoro»** accanto alla call. Per attivarlo, in fondo a `vigiljournal.html` cambiare
+  `INVII_APERTI=false` in `INVII_APERTI=true`: porterà a OJS.
+- **Testi alleggeriti**: tolti Panoramica, elenco dei 16 principi di trasparenza, numeri e stati delle sezioni, aree
+  editoriali ripetute (restano nel comitato), norme già presenti nei PDF. Le regole etiche sono invariate, a fisarmonica.

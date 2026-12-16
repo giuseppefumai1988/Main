@@ -92,8 +92,12 @@
    v40 (16 dicembre 2026)
    · VIGIL: norme per gli autori (lingue, lunghezze, file da inviare), e-mail unica vigil@aniqrc.it,
      regolamento della peer review 1.4 (conservazione a 60 giorni);
-     nuova scheda «Modelli e linee guida» con i documenti da scaricare; comitato aggiornato. */
-var VERSION = 'aniqrc-v40';
+     nuova scheda «Modelli e linee guida» con i documenti da scaricare; comitato aggiornato.
+
+   v41 (16 dicembre 2026)
+   · VIGIL: barra fissa con tutte le sezioni sempre visibili, pulsante «Invia il tuo lavoro» (non ancora attivo),
+     testi alleggeriti; la Panoramica è confluita in «Il journal». */
+var VERSION = 'aniqrc-v41';
 var CORE = [
   './', 'index.html',
   'osservatorio.html', 'toolkit.html', 'nso.html', 'ricerca.html', 'eventi.html',
