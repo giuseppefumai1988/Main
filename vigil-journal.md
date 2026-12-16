@@ -94,3 +94,6 @@ del sito (vedi `claude/dati-istituzionali-e-changelog.md`).
 - **Testi alleggeriti**: tolti Panoramica, elenco dei 16 principi di trasparenza, numeri e stati delle sezioni, aree
   editoriali, norme già presenti nei PDF. Le regole etiche sono invariate, a fisarmonica.
 - **v42**: comitato diviso per sezioni in ordine gerarchico, con soli titoli e ORCID (tolte affiliazioni e aree).
+- **v43**: sottotitolo a destra del titolo su due righe, loghi DOAS e OJS al posto di «Volume 1 · 2027», call «Open call»,
+  scheda «Numeri pubblicati» (vuota), «Modelli» diventa «Template per submission».
+- **v44**: testata senza punto rosso; «VIGIL» e sottotitolo alla stessa altezza.

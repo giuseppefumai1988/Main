@@ -99,8 +99,15 @@
      testi alleggeriti; la Panoramica è confluita in «Il journal».
 
    v42 (16 dicembre 2026)
-   · VIGIL: comitato di nuovo diviso per sezioni, con soli titoli e ORCID. */
-var VERSION = 'aniqrc-v42';
+   · VIGIL: comitato di nuovo diviso per sezioni, con soli titoli e ORCID.
+
+   v43 (16 dicembre 2026)
+   · VIGIL: testata con sottotitolo accanto al titolo e loghi nella riga sotto, scheda «Numeri pubblicati»,
+     «Template per submission», barra con caratteri più grandi.
+
+   v44 (16 dicembre 2026)
+   · VIGIL: testata senza punto rosso, titolo e sottotitolo alla stessa altezza. */
+var VERSION = 'aniqrc-v44';
 var CORE = [
   './', 'index.html',
   'osservatorio.html', 'toolkit.html', 'nso.html', 'ricerca.html', 'eventi.html',
