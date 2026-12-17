@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-17T09:59:43.705Z",
+  "aggiornato": "2026-12-17T17:57:13.000Z",
   "fonti": [
     {
       "nome": "Nurse Times",
@@ -11,6 +11,55 @@
     }
   ],
   "voci": [
+    {
+      "titolo": "Sepsi in ambulanza, cosa cambia se si anticipa il ceftriaxone o si infondono più liquidi?",
+      "link": "https://nursetimes.org/sepsi-in-ambulanza-cosa-cambia-se-si-anticipa-il-ceftriaxone-o-si-infondono-piu-liquidi",
+      "data": "2026-12-17T17:00:00.000Z",
+      "sommario": "Negli adulti soccorsi in Ontario con sospetta infezione, febbre e ipotensione, anticipare il ceftriaxone in ambulanza non ha mostrato una riduzione della mortalità ospedaliera. Lo stesso è emerso quando i paramedici hanno infuso più…",
+      "fonte": "Nurse Times"
+    },
+    {
+      "titolo": "Epilessia: un progetto coordinato dall’Università del Piemonte Orientale per cercare nel Dna le risposte che mancano",
+      "link": "https://nursetimes.org/epilessia-un-progetto-coordinato-dalluniversita-del-piemonte-orientale-per-cercare-nel-dna-le-risposte-che-mancano",
+      "data": "2026-12-17T16:00:00.000Z",
+      "sommario": "Una nuova tecnologia di lettura del DNA potrebbe aiutare a spiegare l’origine dell’epilessia nei pazienti per i quali gli esami genetici non hanno finora dato risposte. A studiarne le potenzialità sarà il gruppo coordinato da Mara…",
+      "fonte": "Nurse Times"
+    },
+    {
+      "titolo": "“Nessuno lavora da solo”",
+      "link": "https://nursetimes.org/nessuno-lavora-da-solo",
+      "data": "2026-12-17T15:30:00.000Z",
+      "sommario": "Riceviamo e pubblichiamo un nuovo contributo di Mara Vossyn, medico di pronto soccorso che con questo pseudonimo ha autopubblicato Il pronto soccorso che non vedi. Il seguente testo, tratto proprio dal libro, è dedicato al lavoro di…",
+      "fonte": "Nurse Times"
+    },
+    {
+      "titolo": "Turni di notte e tumore al seno, lo studio su 55mila infermiere: nessun chiaro aumento del rischio, ma la guardia resta alta",
+      "link": "https://nursetimes.org/turni-di-notte-e-tumore-al-seno-lo-studio-su-55mila-infermiere-nessun-chiaro-aumento-del-rischio-ma-la-guardia-resta-alta",
+      "data": "2026-12-17T14:00:00.000Z",
+      "sommario": "Una coorte olandese seguita per oltre tredici anni non trova un legame complessivo tra lavoro notturno e tumore mammario. Rimane un segnale nei primi cinque anni di osservazione, che gli autori invitano a leggere con prudenza. Per chi…",
+      "fonte": "Nurse Times"
+    },
+    {
+      "titolo": "Manovra 2027, sulle indennità degli infermieri la partita resta aperta. L’attesa del voto alla Camera",
+      "link": "https://nursetimes.org/manovra-2027-sulle-indennita-degli-infermieri-la-partita-resta-aperta-lattesa-del-voto-alla-camera",
+      "data": "2026-12-17T12:30:00.000Z",
+      "sommario": "Il Governo ha messo sul tavolo altri 510 milioni per la sanità nel 2027, senza una voce dedicata alle indennità. Sindacati, Ordini e associazioni si rivolgono al presidente della Repubblica, mentre in Commissione restano proposte su…",
+      "fonte": "Nurse Times"
+    },
+    {
+      "titolo": "Zangrillo (San Raffaele): “Alcuni infermieri ne sanno più dei medici”",
+      "link": "https://nursetimes.org/zangrillo-san-raffaele-alcuni-infermieri-ne-sanno-piu-dei-medici",
+      "data": "2026-12-17T11:00:00.000Z",
+      "sommario": "Il primario del San Raffaele, fratello di Paolo (ministro per la Pubblica amministrazione), sottolinea il valore delle competenze infermieristiche nella gestione dei pazienti più complessi. Un riconoscimento autorevole del valore della…",
+      "fonte": "Nurse Times"
+    },
+    {
+      "titolo": "Nocera Inferiore (Salerno), 27enne morto dopo ore di attesa in Pronto soccorso: 6 medici indagati",
+      "link": "https://nursetimes.org/nocera-inferiore-salerno-27enne-morto-dopo-ore-di-attesa-in-pronto-soccorso-6-medici-indagati",
+      "data": "2026-12-17T10:00:00.000Z",
+      "sommario": "Sei medici dell’ospedale Umberto I di Nocera Inferiore (Salerno) sono stati iscritti nel registro degli indagati con l’ipotesi di omicidio colposo in relazione alla morte del 27enne Giovanni D’Amaro, originario di Angri, avvenuta nella…",
+      "fonte": "Nurse Times"
+    },
     {
       "titolo": "Tito (Potenza), anziano ucciso in Rsa: arrestato un altro ospite",
       "link": "https://nursetimes.org/tito-potenza-anziano-ucciso-in-rsa-arrestato-un-altro-ospite",
@@ -30,55 +79,6 @@
       "link": "https://nursetimes.org/manovra-2027-mazzella-m5s-ennesima-beffa-sulla-sanita-zero-risorse-per-il-personale",
       "data": "2026-12-17T07:00:00.000Z",
       "sommario": "“Gli emendamenti del Governo alla Legge di Bilancio 2027 certificano, ancora una volta, l’assoluta miopia di un Esecutivo che preferisce la propaganda agli investimenti strutturali. I 510 milioni aggiuntivi annunciati per il Servizio…",
-      "fonte": "Nurse Times"
-    },
-    {
-      "titolo": "Terapia intensiva: meno decessi e infezioni con più infermieri. Ma il numero giusto non è solo un rapporto",
-      "link": "https://nursetimes.org/terapia-intensiva-meno-decessi-e-infezioni-con-piu-infermieri-ma-il-numero-giusto-non-e-solo-un-rapporto",
-      "data": "2026-12-16T18:30:00.000Z",
-      "sommario": "Una nuova meta-analisi su 2,3 milioni di pazienti collega organici più ricchi a mortalità e infezioni più basse. Le prove sono osservazionali e di certezza limitata. Suggeriscono di contare anche il carico di lavoro, oltre alle teste. In…",
-      "fonte": "Nurse Times"
-    },
-    {
-      "titolo": "Manovra 2027: 510 milioni in più alla sanità. Il testo non ne scrive nessuno per le indennità degli infermieri",
-      "link": "https://nursetimes.org/manovra-2027-510-milioni-in-piu-alla-sanita-il-testo-non-ne-scrive-nessuno-per-le-indennita-degli-infermieri",
-      "data": "2026-12-16T17:00:00.000Z",
-      "sommario": "Il Governo ha depositato in Commissione Bilancio gli emendamenti attesi da giorni. Alle Regioni vanno 500 milioni liberi nel 2027 e nel 2028, alle cure palliative altri 10. L’aumento della specificità infermieristica, annunciato e…",
-      "fonte": "Nurse Times"
-    },
-    {
-      "titolo": "Azienda Zero (Regione Veneto): concorso per 792 posti da infermiere",
-      "link": "https://nursetimes.org/azienda-zero-regione-veneto-concorso-per-792-posti-da-infermiere-2",
-      "data": "2026-12-16T15:30:00.000Z",
-      "sommario": "Azienda Zero, ente per il governo della sanità della Regione Veneto, ha indetto un concorso pubblico in forma aggregata, per titoli ed esami, finalizzato alla copertura di 792 posti da infermiere a tempo pieno e indeterminato. Sono…",
-      "fonte": "Nurse Times"
-    },
-    {
-      "titolo": "Azienda Zero (Regione Piemonte), riaperti i termini del concorso per 331 posti da infermiere",
-      "link": "https://nursetimes.org/azienda-zero-regione-piemonte-riaperti-i-termini-del-concorso-per-331-posti-da-infermiere",
-      "data": "2026-12-16T14:00:00.000Z",
-      "sommario": "L’Azienda Sanitaria Zero della Regione Piemonte ha disposto la riapertura dei termini del concorso pubblico, per titoli ed esami, finalizzato alla copertura di 331 posti da infermiere a tempo indeterminato, da assegnare alle aziende…",
-      "fonte": "Nurse Times"
-    },
-    {
-      "titolo": "Demansionamento di 8 infermieri all’ospedale di Serra San Bruno: Asp Vibo Valentia ancora condannata. Esulta Nursing Up",
-      "link": "https://nursetimes.org/demansionamento-di-8-infermieri-allospedale-di-serra-san-bruno-asp-vibo-valentia-ancora-condannata-esulta-nursing-up",
-      "data": "2026-12-16T12:30:00.000Z",
-      "sommario": "Con sentenza del 10 dicembre 2026 il Tribunale di Vibo Valentia, sezione Lavoro, si è espresso in favore di otto infermieri in servizio nel reparto di Medicina e lungodegenza dell’ospedale di Serra San Bruno, rilevando gli estremi del…",
-      "fonte": "Nurse Times"
-    },
-    {
-      "titolo": "Sardegna, è bufera sul concorso Ares per 403 posti da infermiere: “L’incentivo economico è una forma di discriminazione”",
-      "link": "https://nursetimes.org/sardegna-e-bufera-sul-concorso-ares-per-403-posti-da-infermiere-lincentivo-economico-e-una-forma-di-discriminazione",
-      "data": "2026-12-16T11:30:00.000Z",
-      "sommario": "Fratelli d’Italia e Fials all’attacco della governatrice, nonché assessora ad interim alla Sanità, Alessandra Todde. Il sindacato ne chiede le dimissioni. Il concorso della discordia. Si potrebbe definire così la procedura unificata…",
-      "fonte": "Nurse Times"
-    },
-    {
-      "titolo": "Firenze, quanto frutta la libera professione: i maxi stipendi dei dirigenti medici di Careggi e Meyer",
-      "link": "https://nursetimes.org/firenze-quanto-frutta-la-libera-professione-i-maxi-stipendi-dei-dirigenti-medici-di-careggi-e-meyer",
-      "data": "2026-12-16T10:30:00.000Z",
-      "sommario": "L’Azienda Ospedaliero-Universitaria Careggi di Firenze ha pubblicato sul proprio portale le tabelle retributive relative al 2025 per i titolari di incarichi dirigenziali. Come sottolinea il quotidiano La Nazione, i compensi indicati…",
       "fonte": "Nurse Times"
     }
   ]
