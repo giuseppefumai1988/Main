@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-17T17:57:13.000Z",
+  "aggiornato": "2026-12-17T22:12:47.457Z",
   "fonti": [
     {
       "nome": "Nurse Times",
@@ -11,6 +11,13 @@
     }
   ],
   "voci": [
+    {
+      "titolo": "Disostruzione, un bambino a settimana muore soffocato. Simeup: “Serve una legge come in Calabria”",
+      "link": "https://nursetimes.org/disostruzione-un-bambino-a-settimana-muore-soffocato-simeup-serve-una-legge-come-in-calabria",
+      "data": "2026-12-17T18:00:00.000Z",
+      "sommario": "In Italia un bambino alla settimana muore per soffocamento. Sono circa 50 vittime l’anno, con un picco tra i due mesi e i due anni, secondo i dati Istat richiamati nella relazione alla legge sulle manovre salvavita approvata all’unanimità…",
+      "fonte": "Nurse Times"
+    },
     {
       "titolo": "Sepsi in ambulanza, cosa cambia se si anticipa il ceftriaxone o si infondono più liquidi?",
       "link": "https://nursetimes.org/sepsi-in-ambulanza-cosa-cambia-se-si-anticipa-il-ceftriaxone-o-si-infondono-piu-liquidi",
@@ -72,13 +79,6 @@
       "link": "https://nursetimes.org/salute-75-come-funziona-il-bonus-per-gli-anziani-300-euro-previsto-da-un-emendamento-alla-manovra",
       "data": "2026-12-17T08:00:00.000Z",
       "sommario": "Gli emendamenti proposti dal Governo alla Legge di Bilancio intervengono anche sulle modalità di erogazione del contributo da 300 euro per gli anziani, denominato “Salute 75+”. Si tratta, nello specifico, della modifica sostenuta da…",
-      "fonte": "Nurse Times"
-    },
-    {
-      "titolo": "Manovra 2027, Mazzella (M5S): “Ennesima beffa sulla sanità. Zero risorse per il personale”",
-      "link": "https://nursetimes.org/manovra-2027-mazzella-m5s-ennesima-beffa-sulla-sanita-zero-risorse-per-il-personale",
-      "data": "2026-12-17T07:00:00.000Z",
-      "sommario": "“Gli emendamenti del Governo alla Legge di Bilancio 2027 certificano, ancora una volta, l’assoluta miopia di un Esecutivo che preferisce la propaganda agli investimenti strutturali. I 510 milioni aggiuntivi annunciati per il Servizio…",
       "fonte": "Nurse Times"
     }
   ]
