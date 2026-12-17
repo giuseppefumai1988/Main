@@ -1,27 +1,27 @@
 {
   "_meta": {
     "titolo": "Osservatorio Nazionale Qualità e Rischio Clinico Infermieristico — dataset",
-    "nota": "Dati da fonti ufficiali (PNE-AGENAS, Ministero della Salute/SIMES, NSG-LEA, ECDC, OECD). Aggiornare i valori qui: l'Osservatorio li legge automaticamente. Ultima compilazione: maggio 2026.",
-    "ultimo_aggiornamento": "2026-05"
+    "nota": "Dati da fonti ufficiali (PNE-AGENAS, Ministero della Salute/SIMES, NSG-LEA, ECDC, OECD). Aggiornare i valori qui: l'Osservatorio li legge automaticamente. Ultima compilazione: dicembre 2026.",
+    "ultimo_aggiornamento": "2026-12"
   },
 
   "kpi": [
-    { "tag": "Frattura femore ≥65 — op. entro 48h", "val": "59", "u": "%", "desc": "Valore mediano nazionale 2023 (standard DM 70/2015: 60%).", "trend": "up", "trendtxt": "+6 pt vs 2022 (53%)" },
+    { "tag": "Frattura femore ≥65 — op. entro 48h", "val": "67", "u": "%", "desc": "Valore mediano nazionale 2025 (standard DM 70/2015: 60%).", "trend": "up", "trendtxt": "+5 pt vs 2024 (62%)" },
     { "tag": "Mortalità 30gg post-IMA", "val": "6,3", "u": "%", "desc": "Mediana nazionale 2024 (era 7,9% nel 2019 pre-pandemia).", "trend": "up", "trendtxt": "in calo, –1,6 pt vs 2019" },
-    { "tag": "Tagli cesarei primari (NTSV)", "val": "22", "u": "%", "desc": "Mediana nazionale 2024 (rif. OMS ~15%). Forte divario Nord-Sud.", "trend": "up", "trendtxt": "–3 pt vs 2015 (25%)" },
-    { "tag": "Infermieri ogni 1.000 abitanti", "val": "6,2", "u": "", "desc": "Italia 2021. Media OCSE 9,2 — circa un quarto sotto la media UE (8,5).", "trend": "down", "trendtxt": "sotto media OCSE/UE" }
+    { "tag": "Tagli cesarei primari (NTSV)", "val": "22", "u": "%", "desc": "Mediana nazionale 2025 (rif. OMS ~15%). Forte divario Nord-Sud.", "trend": "up", "trendtxt": "–1 pt vs 2017 (23%)" },
+    { "tag": "Infermieri ogni 1.000 abitanti", "val": "6,9", "u": "", "desc": "Italia 2023. Media UE 8,4 — media OCSE 9,2.", "trend": "down", "trendtxt": "sotto media OCSE/UE" }
   ],
 
   "femore": {
     "titolo": "Frattura del collo del femore operata entro 48 ore (≥65 anni)",
     "sub": "Indicatore PNE n. 128 — valore mediano nazionale. Standard DM 70/2015: ≥60%.",
     "unita": "%",
-    "fonte": "AGENAS — Programma Nazionale Esiti, ed. 2024 (attività 2023)",
+    "fonte": "AGENAS — Programma Nazionale Esiti, ed. 2026 (attività 2025)",
     "url": "https://pne.agenas.it",
-    "anni": ["2021", "2022", "2023", "2024"],
+    "anni": ["2020", "2024", "2025"],
     "serie": [
-      { "nome": "Mediana nazionale", "valori": [48, 53, 59, 61], "colore": "#0A0A0A" },
-      { "nome": "Standard DM 70/2015", "valori": [60, 60, 60, 60], "colore": "#E63946", "dash": true }
+      { "nome": "Mediana nazionale", "valori": [52, 62, 67], "colore": "#0A0A0A" },
+      { "nome": "Standard DM 70/2015", "valori": [60, 60, 60], "colore": "#E63946", "dash": true }
     ]
   },
 
@@ -104,10 +104,10 @@
   },
 
   "nsg": {
-    "titolo": "LEA 2022 — esito Nuovo Sistema di Garanzia per Regione",
+    "titolo": "LEA 2024 — esito Nuovo Sistema di Garanzia per Regione",
     "sub": "Punteggio CORE nelle 3 macro-aree (Prevenzione, Distrettuale, Ospedaliera). Soglia di sufficienza: 60. Stato = numero di aree superate su 3.",
-    "fonte": "Ministero della Salute — Monitoraggio LEA / NSG, anno 2022 (validato giu. 2024)",
-    "url": "https://www.salute.gov.it/portale/lea/dettaglioContenutiLea.jsp?id=5238",
+    "fonte": "Ministero della Salute — Monitoraggio LEA / NSG, anno 2024 (pubblicato nel 2026)",
+    "url": "https://www.salute.gov.it",
     "righe": [
       { "regione": "Emilia-Romagna", "area": "Nord", "aree_ok": 3, "stato": "good" },
       { "regione": "Veneto", "area": "Nord", "aree_ok": 3, "stato": "good" },
@@ -123,13 +123,13 @@
       { "regione": "Puglia", "area": "Sud", "aree_ok": 3, "stato": "good" },
       { "regione": "Basilicata", "area": "Sud", "aree_ok": 3, "stato": "good" },
       { "regione": "P.A. Bolzano", "area": "Nord", "aree_ok": 2, "stato": "warn" },
-      { "regione": "Abruzzo", "area": "Sud", "aree_ok": 2, "stato": "warn" },
-      { "regione": "Molise", "area": "Sud", "aree_ok": 2, "stato": "warn" },
-      { "regione": "Campania", "area": "Sud", "aree_ok": 2, "stato": "warn" },
-      { "regione": "Calabria", "area": "Sud", "aree_ok": 1, "stato": "bad" },
-      { "regione": "Sicilia", "area": "Isole", "aree_ok": 1, "stato": "bad" },
-      { "regione": "Sardegna", "area": "Isole", "aree_ok": 1, "stato": "bad" },
-      { "regione": "Valle d'Aosta", "area": "Nord", "aree_ok": 0, "stato": "bad" }
+      { "regione": "Abruzzo", "area": "Sud", "aree_ok": 3, "stato": "good" },
+      { "regione": "Molise", "area": "Sud", "aree_ok": 3, "stato": "good" },
+      { "regione": "Campania", "area": "Sud", "aree_ok": 3, "stato": "good" },
+      { "regione": "Calabria", "area": "Sud", "aree_ok": 2, "stato": "warn" },
+      { "regione": "Sicilia", "area": "Isole", "aree_ok": 2, "stato": "warn" },
+      { "regione": "Sardegna", "area": "Isole", "aree_ok": 3, "stato": "good" },
+      { "regione": "Valle d'Aosta", "area": "Nord", "aree_ok": 3, "stato": "good" }
     ]
   },
 
@@ -146,12 +146,12 @@
 
   "infermieri": {
     "titolo": "Densità infermieristica — confronto internazionale",
-    "sub": "Infermieri praticanti ogni 1.000 abitanti (2021). L'Italia è sotto la media UE e OCSE: un fattore-chiave per gli esiti nursing-sensitive.",
+    "sub": "Infermieri praticanti ogni 1.000 abitanti (2023). L'Italia è sotto la media UE e OCSE: un fattore-chiave per gli esiti nursing-sensitive.",
     "unita": "/1.000 ab.",
-    "fonte": "OECD — Health at a Glance 2023, Italy Country Note",
+    "fonte": "OECD — Health at a Glance 2025; Profilo della sanità 2025: Italia",
     "url": "https://www.oecd.org/health/health-at-a-glance/",
     "categorie": ["Italia", "Media UE", "Media OCSE"],
-    "valori": [6.2, 8.5, 9.2],
+    "valori": [6.9, 8.4, 9.2],
     "colore": "#E63946"
   },
 

@@ -116,8 +116,12 @@
    · VIGIL: temi aggiornati nella call e in «Ambiti».
 
    v48 (16 dicembre 2026)
-   · VIGIL: nella call fascia dritta con la foto (vigil-call-telefono.webp) al posto dello strappo. */
-var VERSION = 'aniqrc-v48';
+   · VIGIL: nella call fascia dritta con la foto (vigil-call-telefono.webp) al posto dello strappo.
+
+   v49 (17 dicembre 2026)
+   · Home e Osservatorio: dati aggiornati (PNE 2026, LEA 2024, OCSE 2025, eventi sentinella 2024);
+     nuovo manifesto in PDF. */
+var VERSION = 'aniqrc-v49';
 var CORE = [
   './', 'index.html',
   'osservatorio.html', 'toolkit.html', 'nso.html', 'ricerca.html', 'eventi.html',
