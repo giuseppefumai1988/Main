@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-19T09:22:00.054Z",
+  "aggiornato": "2026-12-19T19:09:05.155Z",
   "fonti": [
     {
       "nome": "Nurse Times",
@@ -11,6 +11,20 @@
     }
   ],
   "voci": [
+    {
+      "titolo": "Infezioni in terapia intensiva: nel 2023 colpito il 7,4% dei pazienti, e in Italia preoccupano le batteriemie",
+      "link": "https://nursetimes.org/infezioni-in-terapia-intensiva-nel-2023-colpito-il-74-dei-pazienti-e-in-italia-preoccupano-le-batteriemie",
+      "data": "2026-12-19T18:49:38.000Z",
+      "sommario": "Il rapporto annuale dell’ECDC segnala un calo dopo i picchi della pandemia, ma resta alta la resistenza agli antibiotici. Per gli infermieri il dato più concreto riguarda i dispositivi: quasi tutte le infezioni urinarie e gran parte di…",
+      "fonte": "Nurse Times"
+    },
+    {
+      "titolo": "Manovra 2027, la settimana del voto: cosa resta aperto per gli infermieri prima della fiducia",
+      "link": "https://nursetimes.org/manovra-2027-la-settimana-del-voto-cosa-resta-aperto-per-gli-infermieri-prima-della-fiducia",
+      "data": "2026-12-19T18:40:32.000Z",
+      "sommario": "La Commissione Bilancio chiude il testo, l’Aula della Camera vota la fiducia lunedì 21 dicembre. Sul tavolo ci sono 510 milioni in più per il Fondo sanitario, ma nessuna riga li destina alle indennità degli infermieri. Il calendario…",
+      "fonte": "Nurse Times"
+    },
     {
       "titolo": "Manutenzione PICC: conoscenze e fiducia del paziente contano",
       "link": "https://nursetimes.org/manutenzione-picc-educazione-aderenza",
@@ -65,20 +79,6 @@
       "link": "https://nursetimes.org/manovra-2027-i-490-milioni-passano-dalle-regioni-per-le-buste-paga-degli-infermieri-conta-la-destinazione",
       "data": "2026-12-18T10:30:00.000Z",
       "sommario": "Dopo l’emendamento del Governo, i fondi aggiuntivi per la sanità entrano nel riparto regionale senza un vincolo scritto per le indennità del comparto. I sindacati chiedono norme precise, il voto finale alla Camera è atteso martedì 22…",
-      "fonte": "Nurse Times"
-    },
-    {
-      "titolo": "Morte di un 17enne al San Paolo di Bari, l’autopsia rivela uno scambio di farmaci: indagati sette medici e un’infermiera",
-      "link": "https://nursetimes.org/morte-di-un-17enne-al-san-paolo-di-bari-lautopsia-rivela-uno-scambio-di-farmaci-indagati-sette-medici-e-uninfermiera",
-      "data": "2026-12-18T09:30:00.000Z",
-      "sommario": "Sarebbe stato uno scambio di farmaci a causare la morte del 17enne Gianvito Pascullo, avvenuta nella notte fra il 13 e il 14 aprile scorsi all’ospedale San Paolo di Bari. Secondo i medici che hanno eseguito l’autopsia, tale ipotesi, già…",
-      "fonte": "Nurse Times"
-    },
-    {
-      "titolo": "Verona, svolta per le emergenze tempo-dipendenti: gli infermieri in abulanza possono somministrare farmaci o praticare manovre salvavita",
-      "link": "https://nursetimes.org/verona-svolta-per-le-emergenze-tempo-dipendenti-gli-infermieri-in-abulanza-possono-somministrare-farmaci-o-praticare-manovre-salvavita",
-      "data": "2026-12-18T08:00:00.000Z",
-      "sommario": "A Verona sono operativi i nuovi algoritmi clinici che permettono di effettuare terapie o manovre salvavita nel caso di emergenze tempo-dipendenti a circa 200 infermieri a bordo delle ambulanze infermierizzate. L’automedica non viene…",
       "fonte": "Nurse Times"
     }
   ]
