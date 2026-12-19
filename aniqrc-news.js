@@ -27,8 +27,8 @@ window.ANIQRC_NEWS = [
   { tag: "Novità", testo: "È online il N. 2 di VISIONE, dicembre 2026: chi si prende cura di chi cura — burnout, seconde vittime, cadute dopo l'ictus. Sfoglialo o scarica il PDF", link: "visione.html", nuovo: true,
     tag_en: "New", testo_en: "VISIONE issue 2 (December 2026) is online: caring for those who care — burnout, second victims, falls after stroke. Browse it or download the PDF" },
 
-  { tag: "Prossimo evento", testo: "Da C.Or.O a C.Or.O: il ruolo dell'infermiere nella rete oncologica — Bari, Istituto Tumori IRCCS, 18 dicembre 2026 · iscrizioni aperte", link: "eventi.html#coro-2026", nuovo: true,
-    tag_en: "Next event", testo_en: "From C.Or.O to C.Or.O: the nurse's role in the oncology network — Bari, Istituto Tumori IRCCS, 18 December 2026 · registration open" },
+  { tag: "Concluso", testo: "Da C.Or.O a C.Or.O: il ruolo dell'infermiere nella rete oncologica — Bari, Istituto Tumori IRCCS, 18 dicembre 2026 · le foto della giornata", link: "eventi.html#coro-2026", nuovo: true,
+    tag_en: "Concluded", testo_en: "From C.Or.O to C.Or.O: the nurse's role in the oncology network — Bari, Istituto Tumori IRCCS, 18 December 2026 · photos of the day" },
 
   { tag: "Concluso", testo: "Forum infermieristico: Qualità, sicurezza e rischio clinico — Bari, 30 ottobre 2026", link: "forum-infermieristico-2026.html",
     tag_en: "Concluded", testo_en: "Nursing Forum: Quality, Safety and Clinical Risk — Bari, 30 October 2026" },

@@ -19,7 +19,7 @@
 <meta property="og:site_name" content="ANIQRC">
 <meta property="og:locale" content="it_IT">
 <meta property="og:title" content="Eventi — ANIQRC · PERSPECTIVES, Book of Abstracts 1(1)">
-<meta property="og:description" content="Prossimo evento: Da C.Or.O a C.Or.O — Bari, 18 dicembre 2026. Concluso: Forum infermieristico, Bari, 30 ottobre 2026, con il Book of Abstracts PERSPECTIVES 1(1).">
+<meta property="og:description" content="Conclusi: Da C.Or.O a C.Or.O, Bari, 18 dicembre 2026, con le foto della giornata; Forum infermieristico, Bari, 30 ottobre 2026, con il Book of Abstracts PERSPECTIVES 1(1).">
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://aniqrc.it/og-perspectives-1-1.jpg">
 <meta property="og:image:width" content="1200">
@@ -470,6 +470,18 @@ footer { background: var(--ink); color: var(--bg); padding: 70px 0 36px; positio
 .coro-prog li.cr-sess span{ font-size:11px; font-weight:700; letter-spacing:.16em; text-transform:uppercase; color:var(--ink); }
 .coro-prog li.cr-sess small{ font-style:normal; margin-top:2px; }
 .coro-credits{ font-size:13.5px; line-height:1.65; color:var(--ink-soft); margin-top:22px; }
+.coro-foto{ margin:-24px 0 72px; scroll-margin-top:120px; }
+.coro-gal{ display:grid; grid-template-columns:repeat(30,minmax(0,1fr)); column-gap:0; row-gap:22px; margin:16px -8px 0; }
+.coro-gal figure{ margin:0; padding:0 8px; grid-column:span 10; }
+.coro-gal figure.w{ grid-column:span 18; }
+.coro-gal figure.m{ grid-column:span 12; }
+.coro-gal a{ display:block; overflow:hidden; background:var(--rule); }
+.coro-gal img{ display:block; width:100%; height:auto; aspect-ratio:4/5; object-fit:cover; object-position:50% 35%; }
+.coro-gal .w img{ aspect-ratio:2/1; }
+.coro-gal .m img{ aspect-ratio:4/3; }
+.coro-gal a:focus-visible{ outline:3px solid var(--red); outline-offset:3px; }
+.coro-gal figcaption{ font-size:14px; line-height:1.45; color:var(--ink-soft); margin-top:8px; }
+@media (max-width:700px){ .coro-gal{ margin:16px -5px 0; row-gap:18px; } .coro-gal figure{ padding:0 5px; } .coro-gal figure.w, .coro-gal figure.m{ grid-column:span 30; } }
 @media (max-width:900px){ .coro{ grid-template-columns:1fr; } .coro-poster{ position:static; max-width:420px; } .coro-facts{ grid-template-columns:1fr; } .coro-facts > div + div{ padding-left:0; border-left:none; border-top:1px solid var(--rule); } }
 </style>
 <script type="application/ld+json">
@@ -482,8 +494,8 @@ footer { background: var(--ink); color: var(--bg); padding: 70px 0 36px; positio
   "eventStatus": "https://schema.org/EventScheduled",
   "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
   "location": {"@type": "Place", "name": "Istituto Tumori IRCCS «Giovanni Paolo II» — Sala Tommasino", "address": {"@type": "PostalAddress", "addressLocality": "Bari", "addressRegion": "BA", "addressCountry": "IT"}},
-  "image": "https://aniqrc.it/locandina-coro-2026.jpg",
-  "description": "Convegno della rete dei Centri di Orientamento Oncologico della Puglia sul ruolo dell'infermiere. Massimo 60 partecipanti.",
+  "image": ["https://aniqrc.it/locandina-coro-2026.jpg","https://aniqrc.it/coro-2026-foto-1.webp","https://aniqrc.it/coro-2026-foto-2.webp"],
+  "description": "Convegno della rete dei Centri di Orientamento Oncologico della Puglia sul ruolo dell'infermiere.",
   "organizer": {"@type": "Organization", "name": "Istituto Tumori IRCCS «Giovanni Paolo II» — Bari"},
   "sponsor": {"@type": "Organization", "name": "ANIQRC", "url": "https://aniqrc.it/"},
   "url": "https://aniqrc.it/eventi.html#coro-2026"
@@ -602,7 +614,7 @@ footer { background: var(--ink); color: var(--bg); padding: 70px 0 36px; positio
 <section class="sec-pad" style="padding-top:24px;" id="calendario">
   <div class="wrap">
     <div class="sec-label reveal">Gli appuntamenti</div>
-    <h2 class="sec-title reveal" data-editable="source" data-path="/eventi.html" data-key="il-prossimo-appuntamento">Il prossimo <span class="accent">appuntamento</span>.</h2>
+    <h2 class="sec-title reveal" data-editable="source" data-path="/eventi.html" data-key="il-prossimo-appuntamento">I nostri <span class="accent">eventi</span>.</h2>
 
     <div class="ev-list">
 
@@ -616,9 +628,9 @@ footer { background: var(--ink); color: var(--bg); padding: 70px 0 36px; positio
         </div>
         <div class="ev-body">
           <div class="ev-pills">
-            <span class="ev-pill live">Prossimo evento</span>
+            <span class="ev-pill done">Concluso</span>
             <span class="ev-pill type">Bari</span>
-            <span class="ev-pill call">Iscrizioni aperte</span>
+            <span class="ev-pill call">Foto della giornata</span>
           </div>
           <h3 class="ev-t">Da C.Or.O a C.Or.O: <span class="accent">il ruolo dell’infermiere</span></h3>
           <div class="ev-meta">
@@ -626,7 +638,7 @@ footer { background: var(--ink); color: var(--bg); padding: 70px 0 36px; positio
             <span>⌖ Sala Tommasino, Istituto Tumori IRCCS «Giovanni Paolo II»</span>
             <span>◇ Con il patrocinio di ANIQRC</span>
           </div>
-          <p class="ev-desc">Convegno della rete dei Centri di Orientamento Oncologico della Puglia: dal case manager al nurse pathways manager della patologia oncologica. Massimo 60 partecipanti, selezionati dal comitato scientifico.</p>
+          <p class="ev-desc">Convegno della rete dei Centri di Orientamento Oncologico della Puglia: dal case manager al nurse pathways manager della patologia oncologica. Nella scheda il programma e le foto.</p>
         </div>
         <span class="ev-go" aria-hidden="true">→</span>
       </a>
@@ -673,17 +685,16 @@ footer { background: var(--ink); color: var(--bg); padding: 70px 0 36px; positio
         <div class="coro-kick">Convegno · Rete dei Centri di Orientamento Oncologico della Puglia</div>
         <h2 class="coro-title">Da C.Or.O a C.Or.O</h2>
         <p class="coro-sub">Il ruolo dell’infermiere: da case manager a nurse pathways manager della patologia oncologica</p>
-        <p class="coro-lead">I Centri di Orientamento Oncologico (C.Or.O) sono la porta d’accesso alla rete oncologica pugliese: è qui che la persona con una diagnosi di tumore viene accolta, orientata e presa in carico lungo il percorso di cura. Il convegno mette a confronto i modelli dei centri della regione e lavora a una proposta comune sul ruolo dell’infermiere nella rete.</p>
+        <p class="coro-lead">I Centri di Orientamento Oncologico (C.Or.O) sono la porta d’accesso alla rete oncologica pugliese: è qui che la persona con una diagnosi di tumore viene accolta, orientata e presa in carico lungo il percorso di cura. Al centro del convegno, il confronto tra i modelli dei centri della regione e una proposta comune sul ruolo dell’infermiere nella rete.</p>
         <div class="coro-facts">
           <div><span class="l">Quando</span><b>Venerdì 18 dicembre 2026</b><small>ore 08:00 — 14:00</small></div>
           <div><span class="l">Dove</span><b>Istituto Tumori IRCCS «Giovanni Paolo II»</b><small>Sala Tommasino · Bari</small></div>
-          <div><span class="l">Posti</span><b>Massimo 60 partecipanti</b><small>selezionati dal comitato scientifico in base all’attività lavorativa, con precedenza a chi opera in contesti oncologici o correlati</small></div>
+          <div><span class="l">Stato</span><b>Convegno concluso</b><small>iscrizioni chiuse</small></div>
         </div>
         <div class="coro-actions">
-          <a class="coro-btn" href="https://docs.google.com/forms/d/1pTZ725JaAqx98gdV1DCZKGCXsZEl4bJYnEbtbuiJ29U/viewform" target="_blank" rel="noopener">Iscriviti al convegno <span aria-hidden="true">→</span></a>
+          <a class="coro-btn" href="#coro-foto">Guarda le foto <span aria-hidden="true">↓</span></a>
           <a class="coro-btn ghost" href="locandina-coro-2026.jpg" download>Scarica la locandina</a>
         </div>
-        <p class="coro-note">L’iscrizione si fa con il modulo online, lo stesso del QR code della locandina.</p>
         <h3 class="coro-h">Il programma</h3>
         <ol class="coro-prog">
           <li><b>08:00</b><div><span>Registrazione dei partecipanti</span></div></li>
@@ -703,6 +714,18 @@ footer { background: var(--ink); color: var(--bg); padding: 70px 0 36px; positio
         <p class="coro-credits"><b>Comitato scientifico:</b> Anna Colantoni, Giuseppe Colonna, Brigida Matera, Giorgia Chetta, Giuseppe Fumai.<br><b>Ente organizzatore e promotore:</b> Istituto Tumori IRCCS «Giovanni Paolo II» di Bari. <b>Con il patrocinio di</b> AIIAO, ACTO Puglia, ANIQRC, AITUaC e OPI Bari.</p>
       </div>
     </article>
+
+    <!-- ===== FOTO: Da C.Or.O a C.Or.O ===== -->
+    <section class="coro-foto reveal" id="coro-foto" aria-labelledby="coro-foto-t">
+        <h3 class="coro-h" id="coro-foto-t">Le foto della giornata</h3>
+        <div class="coro-gal">
+          <figure class="w"><a href="coro-2026-foto-1.webp" target="_blank" rel="noopener"><img src="coro-2026-foto-1.webp" alt="Il tavolo dei relatori davanti alla schermata di apertura del convegno Da C.Or.O a C.Or.O" width="1190" height="595" loading="lazy" decoding="async"></a><figcaption>Il tavolo dei relatori</figcaption></figure>
+          <figure class="m"><a href="coro-2026-foto-2.webp" target="_blank" rel="noopener"><img src="coro-2026-foto-2.webp" alt="La sala Tommasino vista dal fondo durante una relazione sul percorso nel C.Or.O" width="1320" height="985" loading="lazy" decoding="async"></a><figcaption>La sala durante i lavori</figcaption></figure>
+          <figure><a href="coro-2026-foto-3.webp" target="_blank" rel="noopener"><img src="coro-2026-foto-3.webp" alt="Giuseppe Fumai al podio durante la sua relazione" width="1000" height="1241" loading="lazy" decoding="async"></a><figcaption>Giuseppe Fumai</figcaption></figure>
+          <figure><a href="coro-2026-foto-4.webp" target="_blank" rel="noopener"><img src="coro-2026-foto-4.webp" alt="Giorgia Chetta al podio durante la sua relazione" width="1000" height="1333" loading="lazy" decoding="async"></a><figcaption>Giorgia Chetta</figcaption></figure>
+          <figure><a href="coro-2026-foto-5.webp" target="_blank" rel="noopener"><img src="coro-2026-foto-5.webp" alt="Raffaella Massafra al podio durante il suo intervento" width="1000" height="1333" loading="lazy" decoding="async"></a><figcaption>Raffaella Massafra</figcaption></figure>
+        </div>
+    </section>
 
     <!-- ===== BOOK OF ABSTRACTS — PERSPECTIVES 1(1) ===== -->
     <div class="boa reveal" id="book-of-abstracts">

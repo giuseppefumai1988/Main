@@ -128,8 +128,13 @@
 
    v51 (19 dicembre 2026)
    · VIGIL, comitato: ORCID completati; International Editorial Board: Roberta Rolland, membro onorario,
-     al posto della voce Sigma. */
-var VERSION = 'aniqrc-v51';
+     al posto della voce Sigma.
+
+   v52 (19 dicembre 2026)
+   · VIGIL: «Protocolli di ricerca» al posto delle lettere alla direzione; ORCID di Recchia e Rizzo;
+     linee guida 1.2, Regolamento 1.6, template;
+   · Eventi: convegno Da C.Or.O a C.Or.O concluso, con le foto (coro-2026-foto-1…5.webp); home e news. */
+var VERSION = 'aniqrc-v52';
 var CORE = [
   './', 'index.html',
   'osservatorio.html', 'toolkit.html', 'nso.html', 'ricerca.html', 'eventi.html',

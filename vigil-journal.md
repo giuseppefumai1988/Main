@@ -105,3 +105,4 @@ del sito (vedi `claude/dati-istituzionali-e-changelog.md`).
   `vigil-call-strappo.webp`, se presente, non serve più.
 - **v50**: «Policy brief» (con peer review, 2.000 parole) al posto di «Vita dell'associazione»; linee guida 1.1, Regolamento 1.5.
 - **v51**: ORCID di Ruta, Galasso, De Ruvo, Parozzi, Zerulo, Quílez Cutillas e Loseto; International Editorial Board: Dr Roberta Rolland, PhD, RN, FNP, membro onorario.
+- **v52**: «Protocolli di ricerca» (4.000 parole, riassunto 300, 5 tabelle o figure, 40 riferimenti, peer review) al posto di «Lettera alla direzione»; ORCID di Recchia e Rizzo; linee guida 1.2, Regolamento 1.6.
