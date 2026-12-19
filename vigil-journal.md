@@ -82,8 +82,8 @@ del sito (vedi `claude/dati-istituzionali-e-changelog.md`).
 - **OJS** installato su vigil.aniqrc.it, non ancora aperto al pubblico: la frase «in fase di configurazione»
   resta finché la piattaforma non apre.
 - **Scheda «Modelli e linee guida»** (`#templates`): norme per gli autori in PDF (IT, EN), modelli Word, ZIP completo.
-- **Nuove tipologie**: Governo clinico e procedure (peer review), Vita dell'associazione (senza peer review).
-- **Sigma**: resta la voce nell'International Editorial Board; blocco «Endorsing Partners» e logo da inserire dal 21 gennaio 2027,
+- **Nuove tipologie**: Governo clinico e procedure (peer review), Vita dell'associazione (senza peer review; dal 17/12/2026 sostituita dai policy brief).
+- **Sigma**: voce tolta dal comitato il 19/12/2026 (v51); blocco «Endorsing Partners» e logo da inserire dal 21 gennaio 2027,
   con il logo presente sulla copertina del template Word del numero.
 
 ### v41 (16 dicembre 2026, sera)
@@ -103,3 +103,5 @@ del sito (vedi `claude/dati-istituzionali-e-changelog.md`).
   modelli organizzativi, framework, medicina di prossimità; FMEA e HFMEA in evidenza nella call.
 - **v48**: fascia dritta con barra bianca sopra e foto fino al bordo (`vigil-call-telefono.webp`) al posto dello strappo;
   `vigil-call-strappo.webp`, se presente, non serve più.
+- **v50**: «Policy brief» (con peer review, 2.000 parole) al posto di «Vita dell'associazione»; linee guida 1.1, Regolamento 1.5.
+- **v51**: ORCID di Ruta, Galasso, De Ruvo, Parozzi, Zerulo, Quílez Cutillas e Loseto; International Editorial Board: Dr Roberta Rolland, PhD, RN, FNP, membro onorario.

@@ -120,8 +120,16 @@
 
    v49 (17 dicembre 2026)
    · Home e Osservatorio: dati aggiornati (PNE 2026, LEA 2024, OCSE 2025, eventi sentinella 2024);
-     nuovo manifesto in PDF. */
-var VERSION = 'aniqrc-v49';
+     nuovo manifesto in PDF.
+
+   v50 (17 dicembre 2026)
+   · VIGIL: «Policy brief» al posto di «Vita dell'associazione» in pagina, linee guida,
+     Regolamento 1.5 e template.
+
+   v51 (19 dicembre 2026)
+   · VIGIL, comitato: ORCID completati; International Editorial Board: Roberta Rolland, membro onorario,
+     al posto della voce Sigma. */
+var VERSION = 'aniqrc-v51';
 var CORE = [
   './', 'index.html',
   'osservatorio.html', 'toolkit.html', 'nso.html', 'ricerca.html', 'eventi.html',
