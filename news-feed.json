@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-20T12:32:01.993Z",
+  "aggiornato": "2026-12-20T19:22:56.258Z",
   "fonti": [
     {
       "nome": "Nurse Times",
@@ -11,6 +11,13 @@
     }
   ],
   "voci": [
+    {
+      "titolo": "Milleproroghe, la sanità tra scudo penale e lavoro flessibile: cosa leggere nella bozza",
+      "link": "https://nursetimes.org/milleproroghe-la-sanita-tra-scudo-penale-e-lavoro-flessibile-cosa-leggere-nella-bozza",
+      "data": "2026-12-20T18:53:54.000Z",
+      "sommario": "La prima bozza del decreto Milleproroghe dedica alla sanità un articolo di sedici commi. Colpa grave, deroghe al lavoro flessibile e assistenza territoriale: i temi toccano da vicino chi lavora nei reparti, anche se il testo è ancora…",
+      "fonte": "Nurse Times"
+    },
     {
       "titolo": "Rischio di demenza, i metaboliti nel sangue aprono nuove prospettive",
       "link": "https://nursetimes.org/rischio-demenza-metaboliti-sangue",
@@ -72,13 +79,6 @@
       "link": "https://nursetimes.org/manovra-2027-i-soldi-ci-sono-la-sanita-pubblica-no",
       "data": "2026-12-18T17:00:00.000Z",
       "sommario": "Un miliardo e seicentoquarantacinque milioni. È quanto la Manovra 2027 mette sul tavolo per dare trecento euro, una volta sola, ai pensionati sopra i 75 anni da spendere per le cure che il Servizio sanitario non passa, dal dentista in…",
-      "fonte": "Nurse Times"
-    },
-    {
-      "titolo": "Ssr Marche: concorso in forma aggregata per 20 posti da oss",
-      "link": "https://nursetimes.org/ssr-marche-concorso-in-forma-aggregata-per-20-posti-da-oss-2",
-      "data": "2026-12-18T16:00:00.000Z",
-      "sommario": "Nelle Marche è stato indetto un concorso pubblico in forma aggregata, per titoli ed esami, finalizzato alla copertura di 20 posti da operatore socio-sanitario (oss) a tempo pieno e indeterminato da destinare agli enti del Servizio…",
       "fonte": "Nurse Times"
     }
   ]
