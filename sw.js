@@ -152,7 +152,9 @@
      pannello «Accessibilità» (aniqrc-a11y.js), dichiarazione (accessibilita.html), VISIONE in versione testo
      (visione-testo.html). Tolto il tesserino.
      Prova con il lettore di schermo Orca: selettore di lingua chiuso alla tastiera, titoli animati letti interi,
-     richiamo «Installa l'app» con pulsante Chiudi vero, nastro e fonti dell'Osservatorio con nomi chiari. */
+     richiamo «Installa l'app» con pulsante Chiudi vero, nastro e fonti dell'Osservatorio con nomi chiari.
+     Sito dichiarato conforme (accessibilita.html), bollino in home sotto «Seguici su»; tolti dalla home il
+     verbale dell'assemblea e dalla pagina del Forum il Workbook (link rotto). */
 
 var VERSION = 'aniqrc-v57';
 var CORE = [
