@@ -140,8 +140,14 @@
      esce Parozzi, entra Alessandra D’Alò.
 
    v54 (21 dicembre 2026)
-   · VIGIL: piattaforma OJS pubblica su vigil.aniqrc.it; tolta la dicitura «Rivista in preparazione». */
-var VERSION = 'aniqrc-v54';
+   · VIGIL: piattaforma OJS pubblica su vigil.aniqrc.it; tolta la dicitura «Rivista in preparazione». 
+   v55 (21 dicembre 2026)
+   · Menu: pulsante «Home» nelle pagine interne (anche VISIONE); «Associati» e selettore di lingua non si sovrappongono più
+     (le voci in eccesso si nascondono una alla volta); menu del telefono di nuovo con tutte le voci, anche su VISIONE. 
+   v56 (21 dicembre 2026)
+   · Home: alla prima visita un selettore sfocato chiede la lingua (italiano / English); la scelta resta memorizzata. */
+
+var VERSION = 'aniqrc-v56';
 var CORE = [
   './', 'index.html',
   'osservatorio.html', 'toolkit.html', 'nso.html', 'ricerca.html', 'eventi.html',

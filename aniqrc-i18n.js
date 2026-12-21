@@ -102,7 +102,7 @@
   function setLang(l, save){
     lang=l; ROOT.lang=l; ROOT.setAttribute('data-lang', l);
     if(save){ try{ localStorage.setItem(KEY, l); }catch(e){} }
-    if(l==='en'){ loadDict(function(){ translateAll(); watch(true); done(); }); }
+    if(l==='en'){ loadDict(function(){ translateAll(); watch(true); done(); fitSoon(); }); }
     else { watch(false); restore(); done(); }
   }
 
@@ -124,13 +124,83 @@
     b.addEventListener('click', function(){ setLang(lang==='en'?'it':'en', true); });
   }
 
+  /* Pulsante «Home» nel menu delle pagine interne (21 dicembre 2026).
+     data-noi18n: non entra nel dizionario e non cambia le chiavi del blocco. */
+  function addHome(){
+    var p=location.pathname; if(p==='/'||/\/index\.html$/.test(p)) return;
+    var links=document.querySelector('nav .nav-links'); if(!links) return;
+    var a=links.querySelector('a'); if(a && a.getAttribute('href')==='/' ) return;
+    var h=document.createElement('a'); h.href='/'; h.className='nav-home'; h.textContent='Home'; h.setAttribute('data-noi18n','');
+    links.insertBefore(h, links.firstChild);
+  }
+  /* Menu senza sovrapposizioni (21 dicembre 2026): se «Associati», il selettore di lingua o le voci
+     non entrano nella barra, nasconde una voce alla volta, dalla meno importante (l'ultima),
+     lasciando per ultime «Home» e la pagina attiva. Si ricalcola al cambio di misura e di lingua. */
+  function fitNav(){
+    var inner=document.querySelector('nav .nav-inner'); if(!inner) return;
+    var links=inner.querySelector('.nav-links'), cta=inner.querySelector('.nav-cta'), lb=document.getElementById('langBtn'), logo=inner.querySelector('.nav-logo');
+    if(!links) return;
+    [].forEach.call(links.querySelectorAll('.nfit'), function(x){ x.classList.remove('nfit'); });
+    var bg=inner.querySelector('.am-burger'); if((bg && bg.offsetParent) || window.matchMedia('(max-width:860px)').matches) return;   // telefono: le voci sono nel menu a tendina
+    function R(e){ return e && e.offsetParent ? e.getBoundingClientRect() : null; }
+    function bad(){
+      var W=document.documentElement.clientWidth, c=R(cta), l=R(lb), g=R(logo), all=[].slice.call(links.children).map(R).filter(Boolean);
+      if(l && l.right>W-2) return true;
+      if(c && l && c.right>l.left-8 && c.left<l.right) return true;
+      if(c && c.right>W-2) return true;
+      if(g && all.length && all[0].left<g.right+12) return true;
+      for(var i=1;i<all.length;i++){ if(all[i].top<all[i-1].bottom && all[i].left<all[i-1].right) return true; }
+      if(links.scrollWidth>links.clientWidth+2) return true;
+      return false;
+    }
+    var order=[].slice.call(links.querySelectorAll('a:not(.nav-cta), button:not(.langbtn)')).filter(function(x){ return x.offsetParent; });
+    var cand=order.filter(function(x){ return !x.classList.contains('nav-home') && !x.classList.contains('active') && x.getAttribute('aria-current')!=='page'; }).reverse();
+    cand=cand.concat(order.filter(function(x){ return x.classList.contains('active') || x.getAttribute('aria-current')==='page'; }), order.filter(function(x){ return x.classList.contains('nav-home'); }));
+    for(var i=0;i<cand.length && bad();i++) cand[i].classList.add('nfit');
+  }
+  var fitT=null; function fitSoon(){ clearTimeout(fitT); fitT=setTimeout(fitNav,60); }
+  (function(){ var st=document.createElement('style'); st.textContent='nav .nav-links .nfit{display:none!important}nav .nav-inner{gap:12px}nav .langbtn{flex:0 0 auto;margin-left:16px!important}nav .nav-cta{flex:0 0 auto}body.vis nav .am-burger{color:#fff;border-color:rgba(255,255,255,.35)}@media (max-width:860px){nav.am .nav-inner .nav-links>a:not(.nav-cta):not(.nfit){display:flex!important}body.vis nav.am .nav-links{background:#0A1220;border-color:rgba(255,255,255,.1)}body.vis nav.am .nav-links>a{display:flex!important;color:#EAF1F8;border-bottom-color:rgba(255,255,255,.08)}body.vis nav.am .nav-links>a.active{color:#3EE0F2}}'; document.head.appendChild(st); })();
+
+  /* Selettore di lingua alla prima visita della home (21 dicembre 2026): compare una sola volta,
+     sopra il sito sfocato; la scelta è salvata in «aniqrc-lang». Non compare con ?lang=… */
+  function askLang(){
+    var css='.lgp{position:fixed;inset:0;z-index:1000;display:grid;place-items:center;padding:20px;background:rgba(18,38,58,.28);backdrop-filter:blur(16px) saturate(120%);-webkit-backdrop-filter:blur(16px) saturate(120%);font-family:Inter,system-ui,sans-serif}'+
+'.lgp-card{position:relative;width:min(460px,100%);background:#fff;padding:34px 32px 26px;box-shadow:0 30px 80px rgba(8,18,30,.35)}'+
+'.lgp-card::before{content:"";position:absolute;left:32px;top:-6px;width:84px;height:6px;background:#E63946}'+
+'.lgp-brand{display:flex;align-items:center;gap:11px;margin-bottom:22px}.lgp-brand img{width:34px;height:34px}.lgp-brand b{font-family:"Bricolage Grotesque",Inter,sans-serif;font-weight:800;font-size:20px;color:#12263A;letter-spacing:-.02em}.lgp-brand b i{font-style:normal;color:#E63946}'+
+'.lgp-k{font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:#5A6573;margin-bottom:14px}'+
+'.lgp-opt{display:flex;align-items:center;gap:16px;width:100%;text-align:left;background:#fff;border:1.5px solid #D6D9DE;padding:16px 18px;margin-top:12px;cursor:pointer;font:inherit;color:#12263A;transition:border-color .2s,background .2s,transform .2s}'+
+'.lgp-opt:hover,.lgp-opt:focus-visible{border-color:#12263A;background:#F7F9FC;transform:translateX(3px);outline:none}'+
+'.lgp-opt svg{width:42px;height:28px;flex:0 0 auto;box-shadow:0 0 0 1px rgba(18,38,58,.15)}'+
+'.lgp-opt span{flex:1}.lgp-opt b{display:block;font-size:17px;font-weight:600;line-height:1.25}.lgp-opt small{display:block;font-size:13px;color:#5A6573;margin-top:2px}'+
+'.lgp-opt em{font-style:normal;font-size:18px;color:#12263A}'+
+'.lgp-n{margin-top:18px;font-size:12px;color:#5A6573;line-height:1.5}'+'html.lgp-lock,html.lgp-lock body{overflow:hidden}';
+    var IT=FLAG_IT, GB=FLAG_GB;
+    var st=document.createElement('style'); st.textContent=css; document.head.appendChild(st);
+    var d=document.createElement('div'); d.className='lgp'; d.setAttribute('role','dialog'); d.setAttribute('aria-modal','true');
+    d.setAttribute('aria-label','Lingua del sito · Site language'); d.setAttribute('data-noi18n','');
+    d.innerHTML='<div class="lgp-card"><div class="lgp-brand"><img src="favicon.svg?v=3" alt=""><b>ANI<i>Q</i>RC</b></div><div class="lgp-k">Lingua · Language</div>'+
+'<button class="lgp-opt" data-lang="it">'+IT+'<span><b>Desideri il sito in italiano?</b><small>Entra in italiano</small></span><em>→</em></button>'+
+'<button class="lgp-opt" data-lang="en" lang="en">'+GB+'<span><b>Would you like the site in English?</b><small>Continue in English</small></span><em>→</em></button>'+
+'<p class="lgp-n">Puoi cambiare lingua in ogni momento con la bandierina in alto. · You can switch language at any time with the flag at the top.</p></div>';
+    document.body.appendChild(d); ROOT.classList.add('lgp-lock');
+    function pick(l){ setLang(l, true); ROOT.classList.remove('lgp-lock'); d.remove(); document.removeEventListener('keydown', key); setTimeout(fitNav,120); }
+    function key(e){ if(e.key==='Escape') pick('it'); }
+    [].forEach.call(d.querySelectorAll('.lgp-opt'), function(b){ b.addEventListener('click', function(){ pick(b.getAttribute('data-lang')); }); });
+    document.addEventListener('keydown', key);
+    var f=d.querySelector('.lgp-opt'); if(f) f.focus({preventScroll:true});
+  }
   window.__aniqrcI18n={ collect:collect, hash:h, setLang:setLang };
   function start(){
     if(document.querySelector('[data-l]') && document.getElementById('langBtn')){ done(); return; } // VIGIL: bilingue nativa
-    addButton();
+    addHome(); addButton();
     var q=(location.search.match(/[?&]lang=(it|en)/)||[])[1], saved=null;
     try{ saved=localStorage.getItem(KEY)||localStorage.getItem('vigil-lang'); }catch(e){}
     setLang(q || saved || 'it', !!q);
+    var p=location.pathname; if(!q && !saved && (p==='/'||/\/index\.html$/.test(p))) askLang();
+    fitNav(); window.addEventListener('resize', fitSoon); window.addEventListener('load', fitSoon);
+    if(document.fonts && document.fonts.ready) document.fonts.ready.then(fitSoon);
+    var b=document.getElementById('langBtn'); if(b) b.addEventListener('click', function(){ setTimeout(fitNav,120); });
   }
   if(document.readyState==='loading') document.addEventListener('DOMContentLoaded', start); else start();
 })();
