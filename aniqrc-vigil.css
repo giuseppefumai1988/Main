@@ -199,3 +199,67 @@ nav .nav-logo{ flex-shrink:0; margin-right:18px; }
 @media (min-width:1400px){ nav .nav-inner{ max-width:1480px !important; } }
 /* pagine interne: tra 861 e 1100 px le voci del menu non entrano più accanto ai pulsanti → restano logo, pulsanti e lingua (come su telefono) */
 @media (max-width:1100px){ nav .nav-inner:not(:has(a[href="#manifesto"])) .nav-links a:not(.nav-cta){ display:none !important; } }
+
+/* ==========================================================================
+   ACCESSIBILITÀ — WCAG 2.2 AA (21 dicembre 2026)
+   1.4.3 Contrasto: il rosso #E63946 come colore del testo arriva a 4,0:1 sul
+   bianco (serve 4,5:1). Sui fondi chiari il rosso diventa #D0293A (5,2:1);
+   sui fondi blu notte diventa #FF7A84 (6,1:1): lo decide aniqrc-i18n.js (fixContrast). Stesso criterio per verde,
+   ocra e grigi. 2.4.7 Focus sempre visibile. 2.5.8 Aree cliccabili ≥ 24 px.
+   ========================================================================== */
+:root{ --red:#D0293A; --accent:#D0293A; }
+/* testi rossi scritti direttamente nel codice delle pagine */
+.nb-tag, .eyebrow, .tl-year, .tg-n, .privacy .art h2 .n, .art h2 .n, b.req, .pill, .pill.ghost{ color:#D0293A !important; }
+.pill.ghost{ border-color:#D0293A !important; }
+.pill:not(.ghost){ background:#D0293A !important; color:#fff !important; }
+/* fondi rossi con testo bianco */
+.vsn-tag, body.vis .tag{ background:#D0293A !important; }
+/* verde, ocra e grigi */
+.inst-it.yes, .inst-type.prem, .ev-pill.call, .kpi-trend.up{ color:#1F7044 !important; }
+.inst-type.nurse, .alle-badge{ color:#7A4E0C !important; }
+
+.splitforms-attribution, .splitforms-attribution a{ color:#5A6573 !important; }
+/* 2.4.7 focus visibile ovunque */
+:focus-visible{ outline:2px solid #12263A; outline-offset:3px; }
+footer :focus-visible, .manifesto :focus-visible, #journal :focus-visible, .join-card :focus-visible, .nfb :focus-visible,
+body.vis :focus-visible{ outline-color:#fff; }
+/* collegamento «Vai al contenuto» (aggiunto da aniqrc-i18n.js dove manca) */
+.a11y-skip{ position:absolute; left:-9999px; top:0; z-index:2000; background:#12263A; color:#fff !important; padding:12px 16px; font:600 15px var(--font-text,Inter,sans-serif); text-decoration:none; }
+.a11y-skip:focus{ left:12px; top:12px; }
+/* 2.5.8 caselle di spunta più grandi */
+input[type="checkbox"], input[type="radio"]{ width:20px; height:20px; min-width:20px; accent-color:#12263A; }
+/* 1.4.10 Reflow: nessuno scorrimento orizzontale a 320 px */
+.boa-grid > *, .v-arch > *{ min-width:0; }
+.boa-title, .boa-doi, .boa-ev{ overflow-wrap:anywhere; }
+@media (max-width:420px){ .v-arch{ grid-template-columns:1fr !important; } .boa-grid{ grid-template-columns:minmax(0,1fr) !important; } }
+@media (max-width:360px){ .site .wrap{ padding:0 14px !important; } .site-links{ gap:10px !important; } .site-links .cta{ padding:7px 10px !important; } }
+/* 2.2.2 pausa del nastro delle notizie */
+.newsbar.paused .newsbar-track{ animation-play-state:paused !important; }
+.newsbar{ display:flex; align-items:stretch; }
+.newsbar .nb-pause{ flex:0 0 auto; display:inline-flex; align-items:center; justify-content:center; width:40px; min-height:32px; margin:0; padding:0; border:0; border-left:1px solid var(--rule); background:#fff; color:#12263A; cursor:pointer; }
+.newsbar .nb-pause svg{ width:14px; height:14px; }
+.newsbar .nb-pause:hover{ background:#12263A; color:#fff; }
+/* testi bilingui scritti direttamente nella pagina (data-l), fuori dal dizionario */
+html:not([data-lang="en"]) [data-l="en"], html[data-lang="en"] [data-l="it"]{ display:none !important; }
+/* VISIONE: focus ben visibile sui comandi del lettore */
+body.vis .v-tool:focus-visible, body.vis .v-btn:focus-visible, body.vis .v-nav:focus-visible, body.vis button:focus-visible, body.vis a:focus-visible{ outline:2px solid #3EE0F2 !important; outline-offset:3px; }
+/* 1.4.1 collegamenti nel testo riconoscibili senza il colore */
+.chart-src a, .alle-ref a, [id$="Src"] a, .note-banner a, .pv-box a, .sec-intro a, p a:not([class]){ text-decoration:underline; text-underline-offset:2px; }
+@media (max-width:520px){ .site-links .langbtn b{ display:none; } .site-links .langbtn{ padding:6px 8px; } .site-links{ gap:8px !important; } .site-links .a11b{ margin-left:0; width:38px; } .site-links .cta{ padding:7px 10px !important; } }
+/* 1.4.10 barra in alto a 320 px: logo, lingua, accessibilità e menu stanno nella larghezza */
+@media (max-width:420px){
+  nav .nav-inner{ padding-left:12px !important; padding-right:12px !important; gap:6px !important; }
+  nav .nav-logo{ gap:8px !important; margin-right:2px !important; }
+  nav .nav-logo .nt{ font-size:16px !important; }
+  nav .nav-logo .nm{ width:28px !important; height:28px !important; }
+  nav .langbtn{ margin-left:auto !important; padding:6px 7px !important; }
+  nav .a11b{ margin-left:4px; width:38px; }
+  nav .am-burger{ margin-left:4px !important; width:40px !important; height:40px !important; }
+  nav .nav-back{ display:none !important; }
+}
+@media (max-width:360px){ .site .site-logo{ gap:7px !important; } .site .site-logo b{ font-size:16px !important; } .site .site-logo img{ width:26px !important; height:26px !important; } }
+/* 2.4.11 il focus non finisce sotto la barra fissa */
+html{ scroll-padding-top:96px; }
+
+/* Testo solo per i lettori di schermo (21 dicembre 2026) */
+.sr-only{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0 0 0 0)!important;white-space:nowrap!important;border:0!important}

@@ -69,7 +69,7 @@ window.ANIQRC_NEWS_SPEED = 60;
     var txt = en && it.testo_en ? it.testo_en : it.testo;
     var inner = '';
     if (it.nuovo) inner += '<span class="nb-new" aria-hidden="true"></span>';
-    if (tag) inner += '<span class="nb-tag">' + esc(tag) + '</span>';
+    if (tag) inner += '<span class="nb-tag">' + esc(tag) + '</span><span class="sr-only">: </span>';
     inner += '<span class="nb-txt">' + esc(txt) + '</span>';
 
     var html;
@@ -81,6 +81,29 @@ window.ANIQRC_NEWS_SPEED = 60;
       html = '<span class="nb-item nb-static">' + inner + '</span>';
     }
     return html + '<span class="nb-sep" aria-hidden="true">•</span>';
+  }
+
+  /* Accessibilità (21 dicembre 2026). Le copie servono solo allo scorrimento continuo:
+     i lettori di schermo e la tastiera incontrano ogni notizia una sola volta (WCAG 1.3.1, 2.4.3).
+     Pulsante di pausa: il nastro si ferma anche con il dito o il mouse (WCAG 2.2.2). */
+  function hideCopies(track, n) {
+    var items = track.querySelectorAll('.nb-item');
+    for (var i = n; i < items.length; i++) { items[i].setAttribute('aria-hidden', 'true'); items[i].setAttribute('tabindex', '-1'); }
+  }
+  function pauseButton(bar) {
+    if (bar.querySelector('.nb-pause')) return;
+    var b = document.createElement('button');
+    b.type = 'button'; b.className = 'nb-pause'; b.setAttribute('data-noi18n', '');
+    function label() {
+      var en = document.documentElement.lang === 'en', p = bar.classList.contains('paused');
+      b.setAttribute('aria-pressed', p ? 'true' : 'false');
+      b.setAttribute('aria-label', en ? (p ? 'Resume the news ticker' : 'Pause the news ticker') : (p ? 'Riprendi lo scorrimento delle notizie' : 'Ferma lo scorrimento delle notizie'));
+      b.innerHTML = p ? '<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2.5v11l9-5.5z" fill="currentColor"/></svg>' : '<svg viewBox="0 0 16 16" aria-hidden="true"><rect x="3.5" y="2.5" width="3" height="11" fill="currentColor"/><rect x="9.5" y="2.5" width="3" height="11" fill="currentColor"/></svg>';
+    }
+    b.addEventListener('click', function () { bar.classList.toggle('paused'); try { localStorage.setItem('aniqrc-nb-paused', bar.classList.contains('paused') ? '1' : '0'); } catch (e) {} label(); });
+    try { if (localStorage.getItem('aniqrc-nb-paused') === '1') bar.classList.add('paused'); } catch (e) {}
+    if (window.MutationObserver) new MutationObserver(label).observe(document.documentElement, { attributes: true, attributeFilter: ['lang'] });
+    label(); bar.appendChild(b);
   }
 
   function build() {
@@ -103,7 +126,7 @@ window.ANIQRC_NEWS_SPEED = 60;
     track.style.animation = 'none';
     track.innerHTML = seq;
     var unit = track.scrollWidth;
-    if (!unit) { track.innerHTML = seq + seq; return; }
+    if (!unit) { track.innerHTML = seq + seq; hideCopies(track, news.length); return; }
 
     // ripete la sequenza finché non copre almeno la larghezza visibile,
     // poi la raddoppia: le due metà identiche rendono il loop invisibile
@@ -111,6 +134,7 @@ window.ANIQRC_NEWS_SPEED = 60;
     var half = '';
     for (var i = 0; i < need; i++) half += seq;
     track.innerHTML = half + half;
+    hideCopies(track, news.length);
 
     // durata calcolata sulla metà, così la velocità resta costante
     var speed = Number(window.ANIQRC_NEWS_SPEED) || 60;
@@ -118,6 +142,7 @@ window.ANIQRC_NEWS_SPEED = 60;
     track.style.setProperty('--nb-dur', dur.toFixed(2) + 's');
     track.style.animation = '';
     bar.classList.add('ready');
+    pauseButton(bar);
   }
 
   function init() {

@@ -379,27 +379,27 @@ footer { background: var(--ink); color: var(--bg); padding: 70px 0 36px; positio
       <div class="calc-panel reveal">
         <h3 data-editable="source" data-path="/strumenti-campione.html" data-key="parametri-prevalenza">Parametri — prevalenza</h3>
         <div class="field">
-          <label>Prevalenza attesa (p) <span class="hint">— %. In assenza di stime usa 50% (caso più conservativo).</span></label>
+          <label for="p_prev">Prevalenza attesa (p) <span class="hint">— %. In assenza di stime usa 50% (caso più conservativo).</span></label>
           <input id="p_prev" type="number" value="50" min="0.1" max="99.9" step="0.1">
         </div>
         <div class="field">
-          <label>Margine di errore (d) <span class="hint">— precisione assoluta, in %. Tipico 5%.</span></label>
+          <label for="d_prev">Margine di errore (d) <span class="hint">— precisione assoluta, in %. Tipico 5%.</span></label>
           <input id="d_prev" type="number" value="5" min="0.1" max="50" step="0.1">
         </div>
         <div class="field">
-          <label>Livello di confidenza</label>
+          <label for="cl_prev">Livello di confidenza</label>
           <select id="cl_prev"><option value="1.645">90%</option><option value="1.96" selected>95%</option><option value="2.576">99%</option></select>
         </div>
         <div class="field">
-          <label>Popolazione finita (N) <span class="hint">— opzionale: lascia vuoto se la popolazione è molto grande/ignota.</span></label>
+          <label for="N_prev">Popolazione finita (N) <span class="hint">— opzionale: lascia vuoto se la popolazione è molto grande/ignota.</span></label>
           <input id="N_prev" type="number" placeholder="es. 1200" min="1" step="1">
         </div>
         <div class="field">
-          <label>Design effect (DEFF) <span class="hint">— per campionamento a cluster; 1,0 = campionamento semplice.</span></label>
+          <label for="deff_prev">Design effect (DEFF) <span class="hint">— per campionamento a cluster; 1,0 = campionamento semplice.</span></label>
           <input id="deff_prev" type="number" value="1.0" min="1" step="0.1">
         </div>
         <div class="field">
-          <label>Tasso di risposta atteso <span class="hint">— %. Gonfia n per compensare i non rispondenti. 100% = nessuna inflazione.</span></label>
+          <label for="rr_prev">Tasso di risposta atteso <span class="hint">— %. Gonfia n per compensare i non rispondenti. 100% = nessuna inflazione.</span></label>
           <input id="rr_prev" type="number" value="100" min="1" max="100" step="1">
         </div>
         <button class="btn-calc" id="run_prev">Calcola</button>
@@ -424,23 +424,23 @@ footer { background: var(--ink); color: var(--bg); padding: 70px 0 36px; positio
       <div class="calc-panel reveal">
         <h3 data-editable="source" data-path="/strumenti-campione.html" data-key="parametri-due-proporzioni">Parametri — due proporzioni</h3>
         <div class="field">
-          <label>Proporzione gruppo 1 (p₁) <span class="hint">— %, es. tasso di eventi nel gruppo di controllo.</span></label>
+          <label for="p1">Proporzione gruppo 1 (p₁) <span class="hint">— %, es. tasso di eventi nel gruppo di controllo.</span></label>
           <input id="p1" type="number" value="30" min="0.1" max="99.9" step="0.1">
         </div>
         <div class="field">
-          <label>Proporzione gruppo 2 (p₂) <span class="hint">— %, es. tasso atteso nel gruppo sperimentale.</span></label>
+          <label for="p2">Proporzione gruppo 2 (p₂) <span class="hint">— %, es. tasso atteso nel gruppo sperimentale.</span></label>
           <input id="p2" type="number" value="15" min="0.1" max="99.9" step="0.1">
         </div>
         <div class="field">
-          <label>Significatività (α) — test a due code</label>
+          <label for="alpha">Significatività (α) — test a due code</label>
           <select id="alpha"><option value="1.645">0,10</option><option value="1.96" selected>0,05</option><option value="2.576">0,01</option></select>
         </div>
         <div class="field">
-          <label>Potenza (1−β)</label>
+          <label for="power">Potenza (1−β)</label>
           <select id="power"><option value="0.8416" selected>80%</option><option value="1.2816">90%</option><option value="1.6449">95%</option></select>
         </div>
         <div class="field">
-          <label>Tasso di risposta atteso <span class="hint">— %.</span></label>
+          <label for="rr_two">Tasso di risposta atteso <span class="hint">— %.</span></label>
           <input id="rr_two" type="number" value="100" min="1" max="100" step="1">
         </div>
         <button class="btn-calc" id="run_two">Calcola</button>

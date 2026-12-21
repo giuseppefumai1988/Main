@@ -153,7 +153,7 @@ body.vis nav .langbtn{ background:rgba(255,255,255,.06); border-color:rgba(255,2
 /* ---------- sezioni ---------- */
 .v-sec{ position:relative; padding:110px 0; z-index:1; scroll-margin-top:60px; }
 .v-h2{ font-family:var(--font-display); font-weight:800; font-size:clamp(32px, 4.4vw, 56px); line-height:1.02; letter-spacing:-.025em; color:#fff; margin:14px 0 18px; }
-.v-h2 em{ font-style:normal; color:var(--v-cyan); text-shadow:0 0 30px rgba(62,224,242,.35); }
+.v-h2 em, .v-h2 .em{ font-style:normal; color:var(--v-cyan); text-shadow:0 0 30px rgba(62,224,242,.35); }
 .v-lead{ font-size:17px; color:var(--v-soft); max-width:62ch; }
 
 /* riquadri con angoli «HUD» */
@@ -312,6 +312,7 @@ html:not(.js) .reveal{ opacity:1; transform:none; }
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
       <a class="v-btn ghost" href="VISIONE-N2-Dicembre-2026.pdf" download>Scarica il PDF
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg></a>
+      <a class="v-btn ghost" href="visione-testo.html#n2"><span data-l="it">Versione testuale</span><span data-l="en" lang="en">Text version</span></a>
     </div>
     <p class="v-quote">Chi si prende cura di chi cura: stress, supporto, prevenzione.</p>
   </div>
@@ -323,7 +324,7 @@ html:not(.js) .reveal{ opacity:1; transform:none; }
 <section class="v-sec" id="cose">
   <div class="wrap">
     <div class="hud reveal">01<span class="sep">/</span>Il formato</div>
-    <h2 class="v-h2 reveal">Ogni mese, <em>sei letture</em> per chi governa la qualità.</h2>
+    <h2 class="v-h2 reveal">Ogni mese, <span class="em">sei letture</span> per chi governa la qualità.</h2>
     <p class="v-lead reveal">VISIONE seleziona ogni mese ciò che conta per chi lavora su qualità, sicurezza delle cure e rischio clinico in nefrologia, oncologia, emergenza, riabilitazione e organizzazione del lavoro, e lo legge in chiave organizzativa: procedure, ruoli, indicatori.</p>
     <div class="v-trio">
       <div class="v-card frame reveal">
@@ -353,9 +354,9 @@ html:not(.js) .reveal{ opacity:1; transform:none; }
 <section class="v-sec" id="numero" style="padding-top:20px;">
   <div class="wrap">
     <div class="hud reveal">02<span class="sep">/</span>In questo numero</div>
-    <h2 class="v-h2 reveal">Numero 2 · <em>Dicembre 2026</em></h2>
+    <h2 class="v-h2 reveal">Numero 2 · <span class="em">Dicembre 2026</span></h2>
     <div class="v-issue">
-      <a class="v-cover frame reveal" href="#sfoglia" data-page="1" data-issue="n2" aria-label="Sfoglia il numero 2 di VISIONE dalla copertina">
+      <a class="v-cover frame reveal" href="#sfoglia" data-page="1" data-issue="n2" aria-label="N. 02 · Sfoglia il numero dalla copertina">
         <span class="tag">N. 02</span>
         <img src="visione-n2-copertina.jpg" alt="Copertina di VISIONE, numero 2, dicembre 2026" width="560" height="790" loading="lazy" decoding="async">
       </a>
@@ -371,6 +372,7 @@ html:not(.js) .reveal{ opacity:1; transform:none; }
         <div class="v-issue-actions">
           <a class="v-btn" href="#sfoglia" data-page="1" data-issue="n2">Sfoglia online</a>
           <a class="v-btn ghost" href="VISIONE-N2-Dicembre-2026.pdf" download>Scarica il PDF · 1,9 MB</a>
+          <a class="v-btn ghost" href="visione-testo.html#n2"><span data-l="it">Versione testuale</span><span data-l="en" lang="en">Text version</span></a>
         </div>
       </div>
     </div>
@@ -381,7 +383,7 @@ html:not(.js) .reveal{ opacity:1; transform:none; }
 <section class="v-sec" id="sfoglia" style="padding-top:20px;">
   <div class="wrap">
     <div class="hud reveal">03<span class="sep">/</span>Sfoglia online</div>
-    <h2 class="v-h2 reveal">Leggi <em>qui</em>, pagina per pagina.</h2>
+    <h2 class="v-h2 reveal">Leggi <span class="em">qui</span>, pagina per pagina.</h2>
     <div class="v-reader frame reveal" id="reader">
       <div class="v-bar">
         <span class="hud" id="vCount" aria-live="polite" data-noi18n>Pagina 01 / 10</span>
@@ -390,6 +392,7 @@ html:not(.js) .reveal{ opacity:1; transform:none; }
           <button type="button" class="v-tool" id="vFull"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg>Schermo intero</button>
           <a class="v-tool" id="vOpen" href="VISIONE-N2-Dicembre-2026.pdf" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v6H4V6h6"/></svg>Apri il PDF</a>
           <a class="v-tool" id="vDl" href="VISIONE-N2-Dicembre-2026.pdf" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>Scarica</a>
+          <a class="v-tool" href="visione-testo.html"><span data-l="it">Versione testuale</span><span data-l="en" lang="en">Text version</span></a>
         </div>
       </div>
       <div class="v-stage" id="vStage" data-noi18n>
@@ -408,7 +411,7 @@ html:not(.js) .reveal{ opacity:1; transform:none; }
 <section class="v-sec" id="comitato" style="padding-top:20px;">
   <div class="wrap">
     <div class="hud reveal">04<span class="sep">/</span>Comitato scientifico</div>
-    <h2 class="v-h2 reveal">Chi cura <em>VISIONE</em>.</h2>
+    <h2 class="v-h2 reveal">Chi cura <span class="em">VISIONE</span>.</h2>
     <p class="v-lead reveal">A cura del Presidente e del Consiglio Direttivo di ANIQRC, con il responsabile di VISIONE, i curatori e l’Ufficio stampa dell’associazione.</p>
     <div class="v-team">
       <div class="v-person frame reveal"><span class="in" aria-hidden="true">GF</span><div><b>Giuseppe Fumai</b><span>Presidente ANIQRC · Executive Editor</span></div></div>
@@ -480,13 +483,13 @@ html:not(.js) .reveal{ opacity:1; transform:none; }
     prev.setAttribute('aria-label', T('prev')); next.setAttribute('aria-label', T('next'));
     cnt.textContent = T('p') + ' ' + pad(cur) + ' / ' + pad(NUM.pagine);
     img.alt = T('nome') + ', ' + T('p').toLowerCase() + ' ' + cur + ' ' + T('di') + ' ' + NUM.pagine;
-    [].forEach.call(dots.children, function(d){ d.setAttribute('aria-label', T('p') + ' ' + d.dataset.p); });
+    [].forEach.call(dots.children, function(d){ d.setAttribute('aria-label', T('p') + ' ' + pad(+d.dataset.p)); });
   }
   function puntini(){
     dots.innerHTML = '';
     for (var i = 1; i <= NUM.pagine; i++) {
       var b = document.createElement('button'); b.type = 'button'; b.textContent = pad(i);
-      b.setAttribute('aria-label', 'Pagina ' + i); b.dataset.p = i;
+      b.setAttribute('aria-label', 'Pagina ' + pad(i)); b.dataset.p = i;
       b.addEventListener('click', function(){ go(+this.dataset.p); });
       dots.appendChild(b);
     }

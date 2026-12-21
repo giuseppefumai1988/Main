@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="manifest" href="site.webmanifest">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="ANIQRC">
+<meta name="mobile-web-app-capable" content="yes">
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+<title>VISIONE, versione testuale — ANIQRC</title>
+<meta name="description" content="Versione testuale accessibile della newsletter mensile VISIONE di ANIQRC, per lettori di schermo e sintesi vocale.">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<meta name="theme-color" content="#12263A">
+<link rel="canonical" href="https://aniqrc.it/visione-testo.html">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:url" content="https://aniqrc.it/visione-testo.html">
+<meta property="og:site_name" content="ANIQRC">
+<meta property="og:locale" content="it_IT">
+<meta property="og:image" content="https://aniqrc.it/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="VISIONE, versione testuale — ANIQRC">
+<meta name="twitter:description" content="Versione testuale accessibile della newsletter mensile VISIONE di ANIQRC, per lettori di schermo e sintesi vocale.">
+<meta name="twitter:image" content="https://aniqrc.it/og-image.png">
+<style>
+  :root { --bg:#FFFFFF; --bg-warm:#EEF2F7; --ink:#12263A; --soft:#2B3645; --mute:#5A6573; --accent:#E63946; --rule:#D6D9DE; }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { background:var(--bg); color:var(--ink); font-family: var(--font-text); line-height:1.65; -webkit-font-smoothing:antialiased; }
+  .wrap { max-width:760px; margin:0 auto; padding:0 28px; }
+  ::selection { background:var(--accent); color:var(--bg); }
+  nav { border-bottom:1px solid var(--rule); }
+  .nav-inner { max-width:1240px; margin:0 auto; padding:16px 28px; display:flex; justify-content:space-between; align-items:center; }
+  .nav-logo { display:flex; align-items:center; gap:12px; text-decoration:none; }
+  .nav-logo .nm { width:34px; height:34px; }
+  .nav-logo .nt { font-family: var(--font-display); font-weight:700; font-size:20px; letter-spacing:-0.0165em; color:var(--ink); }
+  .nav-logo .nt .q { color:var(--accent); }
+  .nav-back { font-family: var(--font-text); font-size:12px; letter-spacing:0.1em; text-transform:uppercase; color:var(--mute); text-decoration:none; }
+  .nav-back:hover { color:var(--accent); }
+  header.hd { padding:64px 0 32px; }
+  .eyebrow { font-family: var(--font-text); font-size:12px; letter-spacing:0.28em; text-transform:uppercase; color:var(--accent); margin-bottom:18px; }
+  h1 { font-family: var(--font-display); font-weight:600; font-size:clamp(32px,5.5vw,52px); letter-spacing:-0.0193em; line-height:1.02; margin-bottom:14px; }
+  .sub { font-size:15px; color:var(--mute); }
+  .note { background:var(--bg-warm); border-left:3px solid var(--accent); border-radius:0 8px 8px 0; padding:16px 20px; font-size:13.5px; color:var(--soft); margin:28px 0; line-height:1.55; }
+  .note .ph { color:var(--accent); font-weight:600; }
+  section.body { padding-bottom:80px; }
+  h2 { font-family: var(--font-display); font-weight:600; font-size:21px; letter-spacing:-0.0083em; margin:32px 0 10px; }
+  h2 .n { color:var(--accent); margin-right:8px; }
+  p { margin-bottom:12px; color:var(--soft); }
+  ul { margin:8px 0 14px 22px; } li { margin-bottom:6px; color:var(--soft); }
+  .ph { color:var(--accent); font-weight:600; }
+  footer { background:var(--ink); color:var(--bg); padding:40px 0; }
+  .foot-inner { max-width:1240px; margin:0 auto; padding:0 28px; display:flex; justify-content:space-between; flex-wrap:wrap; gap:16px; font-family: var(--font-text); font-size:11px; letter-spacing:0.12em; text-transform:uppercase; color:rgba(255,255,255,0.55); }
+  .foot-inner .q { color:var(--accent); }
+  section.art a, .note a { color:var(--ink); }
+  section.art ul { margin:0 0 14px 20px; } section.art li { margin-bottom:6px; }
+  table.fin { width:100%; border-collapse:collapse; margin:8px 0 18px; font-size:14px; line-height:1.5; }
+  table.fin th { text-align:left; font-size:11px; letter-spacing:.14em; text-transform:uppercase; color:var(--mute); font-weight:600; border-bottom:1.5px solid var(--ink); padding:8px 12px 8px 0; }
+  table.fin td { border-bottom:1px solid var(--rule); padding:10px 14px 10px 0; vertical-align:top; color:var(--soft); }
+  table.fin td:first-child { width:58%; }
+  @media (max-width:640px){ table.fin, table.fin tbody, table.fin tr, table.fin td { display:block; width:100% !important; } table.fin thead { display:none; } table.fin tr { border-bottom:1px solid var(--rule); padding:8px 0; } table.fin td { border:0; padding:3px 0; } table.fin td:last-child { font-size:13px; color:var(--mute); } }
+  .pv-dl { display:flex; flex-wrap:wrap; align-items:center; gap:10px 22px; border:1px solid var(--rule); border-left:3px solid var(--accent); padding:14px 18px; margin:8px 0 28px; font-size:14px; }
+  .pv-dl div { display:flex; flex-direction:column; margin-right:auto; } .pv-dl span { color:var(--mute); font-size:13px; }
+  .pv-dl a { color:var(--accent); font-weight:600; text-decoration:none; border-bottom:1.5px solid currentColor; }
+
+  html:not([data-lang="en"]) [data-l="en"], html[data-lang="en"] [data-l="it"]{ display:none !important; }
+
+  .toc ul{ list-style:none; margin:22px 0 0; display:flex; flex-wrap:wrap; gap:10px 22px; }
+  .toc a, .meta a{ color:var(--ink); font-weight:600; }
+  .issue{ border-top:1px solid var(--rule); padding:40px 0 30px; }
+  .issue h2{ font-size:30px; margin-top:0; }
+  .pg{ border-left:3px solid var(--rule); padding:4px 0 4px 20px; margin:28px 0; }
+  .pgn{ font-size:12px; letter-spacing:.14em; text-transform:uppercase; color:var(--mute); margin-bottom:6px; }
+  .pg h3{ font-family:var(--font-display); font-size:22px; line-height:1.25; margin:6px 0 10px; }
+  .pg h4{ font-size:15px; margin:18px 0 6px; color:var(--ink); }
+  .pg .kick{ font-weight:600; color:var(--ink); margin-top:14px; }
+  .pg .big{ font-size:20px; font-weight:600; color:var(--ink); }
+  .pg a{ color:var(--ink); }
+</style>
+<link rel="preload" href="/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/bricolage-grotesque-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="aniqrc-vigil.css?v=1">
+<script>try{var q=location.search;if(/[?&]lang=en/.test(q)||(localStorage.getItem('aniqrc-lang')==='en'&&!/[?&]lang=it/.test(q))){document.documentElement.classList.add('i18n-wait');setTimeout(function(){document.documentElement.classList.remove('i18n-wait')},2500);}}catch(e){}</script>
+<script src="aniqrc-i18n.js?v=1" defer></script>
+</head>
+<body>
+<nav>
+  <div class="nav-inner">
+    <a href="/" class="nav-logo">
+      <span class="nm">
+        <img src="favicon.svg?v=2" alt="" style="display:block;width:100%;height:100%">
+      </span>
+      <span class="nt">ANI<span class="q">Q</span>RC</span>
+    </a>
+    <a href="/" class="nav-back">← Torna al sito</a>
+  </div>
+</nav>
+<main id="contenuto" tabindex="-1">
+<header class="hd"><div class="wrap"><div class="eyebrow" data-l="it">VISIONE · versione testuale</div><div class="eyebrow" data-l="en" lang="en">VISIONE · text version</div><h1><span data-l="it">VISIONE, in versione testo</span><span data-l="en" lang="en">VISIONE, text version</span></h1><p class="sub"><span data-l="it">Lo stesso contenuto del PDF e del lettore online, in un formato leggibile con lettori di schermo, ingrandimento e sintesi vocale. Il testo è in italiano.</span><span data-l="en" lang="en">The same content as the PDF and the online reader, in a format that works with screen readers, magnification and text-to-speech. The text is in Italian.</span></p><nav class="toc" aria-label="Numeri · Issues"><ul><li><a href="#n2">VISIONE N. 2 · Dicembre 2026</a></li><li><a href="#n1">VISIONE N. 1 · Novembre 2026</a></li><li><a href="visione.html"><span data-l="it">Torna a VISIONE</span><span data-l="en" lang="en">Back to VISIONE</span></a></li></ul></nav></div></header>
+<section class="issue" id="n2" aria-labelledby="n2-t" lang="it"><div class="wrap"><h2 id="n2-t">VISIONE N. 2 · Dicembre 2026</h2>
+<p class="meta"><a href="VISIONE-N2-Dicembre-2026.pdf"><span data-l="it">Scarica il PDF originale</span><span data-l="en" lang="en">Download the original PDF</span></a></p>
+<section class="pg" aria-label="Pagina 1"><p class="pgn">Pagina 1</p>
+<h3>Copertina</h3>
+<p class="big">VISIONE.</p>
+<p class="big">La newsletter mensile di ANIQRC su qualità, sicurezza delle cure e rischio clinico</p>
+<p>Anno I · Numero 2 · Dicembre 2026 Mensile · Lettura divulgativa aniqrc.it</p>
+<p>Foto di Jr Korpa su Unsplash</p>
+<p>Chi si prende cura di chi cura: stress, supporto, prevenzione.</p>
+<p>Apertura e stampa</p>
+<p>Farmaci in sala operatoria ed emergenza: le 22 raccomandazioni nel SNLG</p>
+<p>ISS · pag. 3</p>
+<p>«Vita da infermiere»: straordinari ed esaurimento emotivo</p>
+<p>Dalla stampa · pag. 8</p>
+<p>Dalla letteratura</p>
+<p>Ridurre il burnout degli infermieri: che cosa funziona davvero</p>
+<p>Burnout · pag. 4</p>
+<p>Un chatbot su WhatsApp per la prevenzione delle infezioni in emodialisi: lo studio randomizzato</p>
+<p>Nefrologia · Rischio infettivo · pag. 5</p>
+<p>Dalla letteratura</p>
+<p>Dopo l'ictus, a casa: un intervento su misura riduce di un terzo le cadute</p>
+<p>Riabilitazione · Cadute · pag. 6</p>
+<p>Infermieri «seconde vittime» dopo un evento avverso: che cosa pesa e che cosa aiuta</p>
+<p>Risk management · Seconda vittima · pag. 7</p>
+<p>Executive Editor Dott. Giuseppe Fumai, Presidente ANIQRC · Responsabile di VISIONE Dott. Andrea Sassanelli · A cura di Dott. Claudio Morelli, Dott. Giuseppe Colonna, Dott. Francesco Menolascina, Dott.ssa Sara Rizzo, Dott.ssa Adriana Saracino, Dott.ssa Nunzia Cappucci, Dott. Mario Francesco Galasso, Dott.ssa Carla Recchia · Ufficio stampa Dott. Antonio Gabriele Guido © 2026 ANIQRC · Tutti i diritti riservati</p>
+<p>Pubblicato da ANIQRC</p>
+</section>
+<section class="pg" aria-label="Pagina 2"><p class="pgn">Pagina 2</p>
+<p>NUMERO 2 · DICEMBRE 2026</p>
+<h3>In questo numero</h3>
+<p>Ogni mese: una notizia istituzionale su linee guida e buone pratiche, quattro lavori indicizzati su PubMed e un articolo della stampa quotidiana, letti con gli occhi di chi si occupa di qualità e rischio clinico.</p>
+<h4>In apertura · ISS</h4>
+<p>Farmaci in sala operatoria, terapia del dolore ed emergenza: 22 raccomandazioni nel Sistema Nazionale Linee Guida</p>
+<h4>Burnout</h4>
+<p>Ridurre il burnout degli infermieri: che cosa funziona davvero</p>
+<h4>Nefrologia · rischio infettivo</h4>
+<p>Un chatbot su WhatsApp per la prevenzione delle infezioni in emodialisi: lo studio randomizzato</p>
+<h4>Riabilitazione · cadute</h4>
+<p>Dopo l'ictus, a casa: un intervento su misura riduce di un terzo le cadute</p>
+<h4>Risk management · seconda vittima</h4>
+<p>Infermieri «seconde vittime» dopo un evento avverso: che cosa pesa e che cosa aiuta</p>
+<h4>Dalla stampa</h4>
+<p>«Vita da infermiere»: straordinari, esaurimento emotivo e timore di segnalare gli errori</p>
+<p>A cura di</p>
+<p>Dott. Giuseppe Fumai Presidente ANIQRC · Executive Editor</p>
+<p>Dott. Andrea Sassanelli Responsabile di VISIONE</p>
+<p>Dott. Claudio Morelli Vicepresidente</p>
+<p>Dott. Giuseppe Colonna Segretario-Tesoriere</p>
+<p>Dott. Francesco Menolascina Consiglio Direttivo</p>
+<p>Dott.ssa Sara Rizzo Segreteria scientifica</p>
+<p>Dott.ssa Adriana Saracino Consiglio Direttivo</p>
+<p>Dott.ssa Nunzia Cappucci Consiglio Direttivo</p>
+<p>Dott. Mario Francesco Galasso Curatore</p>
+<p>Dott.ssa Carla Recchia Curatrice</p>
+<p>Dott. Antonio Gabriele Guido Ufficio stampa ANIQRC</p>
+<p>Come leggiamo i lavori</p>
+<p>Per ogni lavoro proponiamo una sintesi divulgativa scritta dalla redazione, con una lettura critica e le possibili ricadute organizzative. Non riproduciamo abstract né testi degli articoli: sotto ogni contributo sono indicati autori, rivista, DOI e PMID, cioè i titolari del lavoro, a cui rimandiamo per la lettura integrale. Per la stampa riportiamo testata, autore, data e collegamento all'articolo originale.</p>
+<p>Licenza</p>
+<p>© 2026 ANIQRC – Associazione Nazionale Infermieri Qualità e Rischio Clinico. Tutti i diritti riservati. Nessuna parte di questa pubblicazione può essere riprodotta, distribuita, trasmessa, modificata o archiviata, in qualsiasi forma e con qualsiasi mezzo, senza autorizzazione scritta di ANIQRC (L. 22 aprile 1941, n. 633). La newsletter è riservata agli iscritti ANIQRC e non può essere inoltrata a terzi. Restano dei rispettivi titolari i diritti sugli articoli scientifici, giornalistici e sulle fotografie citati.</p>
+</section>
+<section class="pg" aria-label="Pagina 3"><p class="pgn">Pagina 3</p>
+<p class="kick">Dall&#x27;Istituto Superiore di Sanità</p>
+<h3>Farmaci in sala operatoria, terapia del dolore ed emergenza: 22 raccomandazioni nel Sistema Nazionale Linee Guida</h3>
+<p>Una Raccomandazione di Buona Pratica Clinico-Assistenziale (RBPCA) da riprendere in mano</p>
+<p>Nel Sistema Nazionale Linee Guida dell'ISS è disponibile la Raccomandazione di Buona Pratica Clinico-Assistenziale «Sicurezza nella gestione dei farmaci in sala operatoria, terapia del dolore ed emergenza», pubblicata il 4 settembre 2025 e aggiornata nella pagina ISS a gennaio 2026. La riproponiamo perché tocca da vicino il tema di questo numero.</p>
+<p>Chi l'ha prodotta. Il documento è promosso dalla SIAARTI insieme a SIFO, ANIARTI, AICO, SIGERIS, SIF, SIOT, SIMEU e Cittadinanzattiva: un panel multiprofessionale che comprende associazioni infermieristiche e una rappresentanza dei cittadini.</p>
+<p>Che cosa contiene. 22 raccomandazioni per i setting ad alta complessità (sale operatorie, terapia del dolore, Pronto Soccorso), rivolte ad anestesisti, farmacisti, infermieri e medici dell'emergenza. I filoni principali: prescrizione e somministrazione appropriate (paziente giusto, farmaco giusto, dose giusta); continuità della terapia nei trasferimenti interni; standardizzazione e ordine degli ambienti di lavoro; collaborazione strutturata tra clinici e farmacisti.</p>
+<p>Il legame con lo stress. Tra i fattori di rischio di errore terapeutico la raccomandazione richiama esplicitamente l'elevato turnover del personale, la fatica e il burnout. È un riconoscimento istituzionale di quanto le pagine seguenti documentano: il benessere dei professionisti non è un tema accessorio, ma una condizione della sicurezza delle cure.</p>
+<h4>Parole chiave in chiaro</h4>
+<p>RBPCA: documento di buona pratica a cui attenersi quando mancano raccomandazioni di linee guida (art. 5, Legge 24/2017).</p>
+<p>SNLG: Sistema Nazionale Linee Guida: la piattaforma ISS che pubblica linee guida e buone pratiche di riferimento.</p>
+<p>Fonte: Istituto Superiore di Sanità – SNLG. Sicurezza nella gestione dei farmaci in sala operatoria, terapia del dolore ed emergenza. iss.it – pagina della raccomandazione</p>
+</section>
+<section class="pg" aria-label="Pagina 4"><p class="pgn">Pagina 4</p>
+<p class="kick">Burnout</p>
+<h3>Ridurre il burnout degli infermieri: che cosa funziona davvero</h3>
+<p>Interventions for preventing or reducing nurse burnout: A systematic review and meta-analysis.</p>
+<h4>Il punto</h4>
+<p>Gli interventi contro il burnout sono numerosi, ma non è chiaro quali producano effetti consistenti e duraturi, né se convenga agire sulla persona o sull'organizzazione. La revisione prova a mettere ordine.</p>
+<h4>Che cosa è stato fatto</h4>
+<p>Revisione sistematica e meta-analisi registrata su PROSPERO (CRD420251041394): sei banche dati fino a ottobre 2025; studi randomizzati, quasi-sperimentali o controllati prima-dopo su infermieri. Valutazione del rischio di bias con RoB 2 e ROBINS-I, certezza delle prove con GRADE. Quadri di riferimento: modello tridimensionale di Maslach e modello Job Demands-Resources.</p>
+<h4>Che cosa emerge</h4>
+<p>63 studi inclusi, 46 nella sintesi quantitativa. Gli interventi riducono il burnout globale (g = −0,71) con effetti più marcati su esaurimento emotivo (g = −1,46) e depersonalizzazione (g = −0,89);</p>
+<p>poco o nulla cambia sulla realizzazione personale. I programmi di mindfulness e yoga danno i risultati più costanti; i workshop effetti minori ma favorevoli. I pacchetti educativi passivi risultano insufficienti; gruppi Balint e supervisione riflessiva appaiono promettenti se accompagnati da tempo protetto e sostegno della direzione.</p>
+<h4>Lettura critica</h4>
+<p>Gli intervalli di confidenza sono ampi e l'eterogeneità tra studi elevata; pochi studi seguono i partecipanti oltre i sei mesi. Mancano confronti diretti tra interventi e analisi di costo-efficacia.</p>
+<h4>Ricadute organizzative</h4>
+<p>La parte organizzativa è decisiva: tempo protetto, mandato esplicito della direzione, spazi di riflessione di équipe. Le micro-attività digitali di mindfulness possono integrarsi nei programmi aziendali di benessere, ma senza il livello organizzativo restano un intervento individuale su un problema di sistema.</p>
+<h4>Parole chiave in chiaro</h4>
+<p>g di Hedges: misura dell'ampiezza dell'effetto: intorno a 0,2 piccolo, 0,5 medio, 0,8 o più grande.</p>
+<p>Gruppi Balint: incontri periodici guidati in cui l'équipe discute casi e vissuti della relazione di cura.</p>
+<h4>Titolari del lavoro</h4>
+<p>Autori: Jiménez-García S, Flor-Martínez A</p>
+<p>Rivista: International Journal of Nursing Studies. 2026;178:105391</p>
+<p>DOI: <a href="https://doi.org/10.1016/j.ijnurstu.2026.105391">10.1016/j.ijnurstu.2026.105391</a> · PMID: <a href="https://pubmed.ncbi.nlm.nih.gov/41818908/">41818908</a> (indicizzato su PubMed)</p>
+<p>Diritti: Tutti i diritti riservati · © 2026 The Author(s); Elsevier Ltd · sintesi ai sensi dell'art. 70 L. 633/1941</p>
+<p>I diritti sul lavoro appartengono agli autori e all'editore. Questa è una sintesi divulgativa originale della redazione di VISIONE: non riproduce l'abstract e non sostituisce la lettura dell'articolo.</p>
+</section>
+<section class="pg" aria-label="Pagina 5"><p class="pgn">Pagina 5</p>
+<p class="kick">Nefrologia · rischio infettivo</p>
+<h3>Un chatbot su WhatsApp per la prevenzione delle infezioni in emodialisi: lo studio randomizzato</h3>
+<p>The Effect of a WhatsApp Chatbot-Based Training Program on Infection Control Knowledge and Practices Among Hemodialysis Nurses: A Cluster-Randomized Controlled Trial.</p>
+<h4>Il punto</h4>
+<p>I pazienti in emodialisi sono particolarmente esposti alle infezioni e le competenze degli infermieri nel controllo infettivo non sono omogenee. Lo studio verifica se una formazione breve, interattiva e fruibile da smartphone possa migliorarle.</p>
+<h4>Che cosa è stato fatto</h4>
+<p>Trial randomizzato a cluster in Giordania (luglio–settembre 2024): 50 infermieri di emodialisi da cinque ospedali; dieci cluster definiti per sede e turno, assegnati con sequenza generata al computer da un ricercatore indipendente. Il gruppo di intervento ha seguito per quattro settimane un percorso guidato da chatbot su WhatsApp, ispirato all'apprendimento costruttivista; il gruppo di controllo no.</p>
+<h4>Che cosa emerge</h4>
+<p>A quattro settimane il gruppo di intervento mostra miglioramenti significativi sia nelle conoscenze sia nelle pratiche dichiarate, con effetti di grande entità (η² = 0,28 per le conoscenze; 0,23 per le pratiche) rispetto al controllo.</p>
+<h4>Lettura critica</h4>
+<p>Campione piccolo, reclutamento di convenienza, pratiche misurate con questionario autoriferito e follow-up breve: non sappiamo se il miglioramento si traduca in meno infezioni né quanto duri nel tempo.</p>
+<h4>Ricadute organizzative</h4>
+<p>La micro-formazione integrata nel turno è uno strumento a basso costo per sostenere le competenze in unità con orari serrati. Il passo successivo, per un servizio che volesse adottarla, è collegarla a indicatori osservati: audit dell'igiene delle mani, gestione degli accessi vascolari, tassi di batteriemia.</p>
+<h4>Parole chiave in chiaro</h4>
+<p>Trial a cluster: si randomizzano gruppi (qui sedi e turni) anziché singole persone, per evitare contaminazioni tra colleghi.</p>
+<p>η² (eta quadro): quota di variabilità spiegata dall'intervento; oltre 0,14 si considera un effetto grande.</p>
+<h4>Titolari del lavoro</h4>
+<p>Autori: Alhawatmeh H, Issa SM, Alasqah I</p>
+<p>Rivista: Journal of Nursing Management. 2026;2026(1):e2281714</p>
+<p>DOI: <a href="https://doi.org/10.1155/jonm/2281714">10.1155/jonm/2281714</a> · PMID: <a href="https://pubmed.ncbi.nlm.nih.gov/42144875/">42144875</a> (indicizzato su PubMed)</p>
+<p>Diritti: nessuna licenza aperta indicata nei metadati PubMed/PMC · © 2026 Alhawatmeh et al.; John Wiley &amp; Sons · sintesi ai sensi dell'art. 70 L. 633/1941</p>
+<p>I diritti sul lavoro appartengono agli autori e all'editore. Questa è una sintesi divulgativa originale della redazione di VISIONE: non riproduce l'abstract e non sostituisce la lettura dell'articolo.</p>
+</section>
+<section class="pg" aria-label="Pagina 6"><p class="pgn">Pagina 6</p>
+<p class="kick">Riabilitazione · cadute</p>
+<h3>Dopo l&#x27;ictus, a casa: un intervento su misura riduce di un terzo le cadute</h3>
+<p>Home based, tailored intervention to reduce rate of falls after stroke (FAST): randomised trial.</p>
+<h4>Il punto</h4>
+<p>Le cadute sono uno degli eventi avversi più frequenti dopo l'ictus e il rischio non si esaurisce con la dimissione dalla riabilitazione. Il trial FAST verifica un intervento domiciliare personalizzato nella fase di rientro in comunità.</p>
+<h4>Che cosa è stato fatto</h4>
+<p>Trial randomizzato a due bracci in tre Stati australiani: 370 persone con ictus entro cinque anni, oltre i 50 anni, dimesse dalla riabilitazione e in grado di camminare. Per sei mesi coppie di fisioterapisti e terapisti occupazionali hanno proposto esercizio funzionale orientato all'abitudine, riduzione dei pericoli domestici e coaching per la mobilità in comunità; il controllo ha ricevuto le cure abituali.</p>
+<h4>Che cosa emerge</h4>
+<p>A 12 mesi il tasso di cadute si riduce del 33% nel gruppo di intervento (IRR 0,67; IC 95% 0,48– 0,94). Non cambia invece la quota di persone che cadono almeno una volta. Migliorano partecipazione alla vita di comunità, autoefficacia, velocità del cammino ed equilibrio.</p>
+<h4>Lettura critica</h4>
+<p>L'intervento riduce il numero complessivo di cadute più che il numero di persone che cadono: il beneficio si concentra su chi cade ripetutamente. È stato erogato da professionisti della riabilitazione, non da infermieri.</p>
+<h4>Ricadute organizzative</h4>
+<p>Per le strutture riabilitative il messaggio riguarda la transizione: la valutazione del rischio di caduta va proseguita oltre la dimissione, con un passaggio di consegne strutturato verso il domicilio. L'infermiere coordinatore del percorso può presidiare questo passaggio: verifica dell'ambiente domestico, educazione del caregiver, raccordo con il territorio.</p>
+<h4>Parole chiave in chiaro</h4>
+<p>IRR (rapporto tra tassi di incidenza): confronta la frequenza degli eventi tra due gruppi; 0,67 indica un terzo di cadute in meno.</p>
+<p>Autoefficacia: fiducia della persona nella propria capacità di svolgere un'attività in sicurezza.</p>
+<h4>Titolari del lavoro</h4>
+<p>Autori: Clemson L, Scrivener K, Lannin N, Ada L, Day S, Lin I, Isbel S, Cusick A, Gardner B, Preston E, Heller G, Dean CM; gruppo di ricerca FAST</p>
+<p>Rivista: BMJ. 2026;392:e085519</p>
+<p>DOI: <a href="https://doi.org/10.1136/bmj-2025-085519">10.1136/bmj-2025-085519</a> · PMID: <a href="https://pubmed.ncbi.nlm.nih.gov/41876122/">41876122</a> (indicizzato su PubMed)</p>
+<p>Diritti: Open access – CC BY-NC · © Author(s); BMJ · sintesi ai sensi dell'art. 70 L. 633/1941</p>
+<p>I diritti sul lavoro appartengono agli autori e all'editore. Questa è una sintesi divulgativa originale della redazione di VISIONE: non riproduce l'abstract e non sostituisce la lettura dell'articolo.</p>
+</section>
+<section class="pg" aria-label="Pagina 7"><p class="pgn">Pagina 7</p>
+<p class="kick">Risk management · seconda vittima</p>
+<h3>Infermieri «seconde vittime» dopo un evento avverso: che cosa pesa e che cosa aiuta</h3>
+<p>Factors Influencing Nurses' Experiences and Support as Second Victims Following Adverse Events: A Scoping Review.</p>
+<h4>Il punto</h4>
+<p>Dopo un evento avverso il professionista coinvolto può vivere senso di colpa, ansia e perdita di fiducia: è il fenomeno della «seconda vittima». La revisione mappa le condizioni che rendono questa esperienza più o meno pesante per gli infermieri.</p>
+<h4>Che cosa è stato fatto</h4>
+<p>Scoping review secondo il modello di Arksey e O'Malley: dieci banche dati cinesi e internazionali, studi pubblicati fino a marzo 2024, dati estratti e sintetizzati in tabelle.</p>
+<h4>Che cosa emerge</h4>
+<p>23 studi inclusi. Gli infermieri coinvolti in eventi avversi riportano livelli elevati di sofferenza e percepiscono un supporto organizzativo basso. I fattori che influenzano l'esperienza e il supporto ricevuto sono di quattro tipi: sociodemografici, lavorativi, psicologici e legati alle caratteristiche dell'evento.</p>
+<h4>Lettura critica</h4>
+<p>Molti studi provengono da un'unica area geografica e hanno disegno trasversale; la revisione stessa sollecita studi longitudinali, multiculturali e a metodi misti.</p>
+<h4>Ricadute organizzative</h4>
+<p>Il supporto alle seconde vittime è parte del sistema di gestione del rischio: un programma strutturato (primo supporto tra pari, accesso a supporto specialistico, analisi dell'evento in ottica di cultura giusta) riduce l'abbandono e favorisce la segnalazione. Senza supporto, chi ha sbagliato tende a tacere, e il sistema smette di imparare.</p>
+<h4>Parole chiave in chiaro</h4>
+<p>Seconda vittima: il professionista sanitario che subisce conseguenze emotive e professionali dopo un evento avverso.</p>
+<p>Cultura giusta (just culture): approccio che distingue l'errore umano dalla condotta imprudente e privilegia l'apprendimento rispetto alla colpa.</p>
+<h4>Titolari del lavoro</h4>
+<p>Autori: Yang F, Yi X, Sunzi K, Zhou J, Zhang J, Zhong X, Wu X, Li H</p>
+<p>Rivista: Nursing Open. 2026;13(8):e70556</p>
+<p>DOI: <a href="https://doi.org/10.1002/nop2.70556">10.1002/nop2.70556</a> · PMID: <a href="https://pubmed.ncbi.nlm.nih.gov/42594332/">42594332</a> (indicizzato su PubMed)</p>
+<p>Diritti: nessuna licenza aperta indicata nei metadati PubMed/PMC · © 2026 The Author(s); John Wiley &amp; Sons · sintesi ai sensi dell'art. 70 L. 633/1941</p>
+<p>I diritti sul lavoro appartengono agli autori e all'editore. Questa è una sintesi divulgativa originale della redazione di VISIONE: non riproduce l'abstract e non sostituisce la lettura dell'articolo.</p>
+</section>
+<section class="pg" aria-label="Pagina 8"><p class="pgn">Pagina 8</p>
+<p class="kick">Dalla stampa · condizioni di lavoro</p>
+<h3>«Vita da infermiere»: straordinari, esaurimento emotivo e timore di segnalare gli errori</h3>
+<p>ItaliaOggi — «Oggi è la Giornata internazionale dell'infermiere, ma non si festeggia. C'è mancanza di personale e scarsa valorizzazione professionale»</p>
+<p>Di che cosa parla. In occasione della Giornata internazionale dell'infermiere, il quotidiano presenta i risultati dell'indagine «Vita da infermiere» del Centro studi Nursind, coordinata da Donato Cosi. Secondo quanto riportato da Quotidiano Sanità, il questionario anonimo è stato compilato da oltre 3mila professionisti tra il 20 aprile e il 5 maggio 2026.</p>
+<p>I dati principali. Il 76,8% degli intervistati lavora oltre l'orario stabilito, per adempimenti burocratici e attività cliniche. Solo il 23,3% considera adeguati i dispositivi di sicurezza. L'80,2% si sente poco</p>
+<p>o per nulla valorizzato dall'azienda. Il 70,2% si dichiara emotivamente esausto spesso o sempre; il 55,3% fatica a conciliare lavoro e vita privata. Il 42% teme ritorsioni se segnala un errore.</p>
+<p>La lettura di VISIONE. È un'indagine sindacale su campione volontario, non uno studio epidemiologico: le percentuali vanno lette come segnale, non come stima di prevalenza. Due dati, però, parlano direttamente al risk management. L'esaurimento emotivo è la dimensione del burnout che, secondo la meta-analisi presentata in questo numero, risponde meglio agli interventi. Il timore di ritorsioni dopo un errore è l'opposto della cultura giusta: dove si teme di segnalare, gli errori restano invisibili e il sistema non può correggersi.</p>
+<h4>Titolari del lavoro</h4>
+<p>Testata: ItaliaOggi · Autrice: Maria Mantero · Data: 12 maggio 2026</p>
+<p>Articolo originale: italiaoggi.it</p>
+<p>Fonte complementare: Quotidiano Sanità, «Infermieri, più di tre su quattro lavorano oltre l'orario stabilito. L'indagine Nursind». quotidianosanita.it</p>
+<p>I diritti sull'articolo appartengono alla testata e all'autrice. Il testo sopra è una sintesi originale della redazione di VISIONE, senza riproduzione di brani dell'articolo.</p>
+</section>
+<section class="pg" aria-label="Pagina 9"><p class="pgn">Pagina 9</p>
+<p>NUMERO 2 · DICEMBRE 2026</p>
+<h3>Note legali e adempimenti</h3>
+<h4>1. natura della pubblicazione</h4>
+<p>VISIONE è una newsletter informativa periodica, gratuita e senza finalità commerciali, edita da ANIQRC – Associazione Nazionale Infermieri Qualità e Rischio Clinico (associazione non riconosciuta ex art. 36 c.c., C.F. 93568220722, Via Napoli 369/Q, 70132 Bari). È diffusa esclusivamente per via telematica agli iscritti. Non è una testata giornalistica registrata: in quanto periodico diffuso solo in rete, senza ricavi e senza richiesta di contributi pubblici, rientra nell'esenzione dall'obbligo di registrazione prevista dall'art. 3-bis del D.L. 18 maggio 2012, n. 63, convertito dalla L. 16 luglio 2012, n. 103. Executive Editor: Dott. Giuseppe Fumai, Presidente ANIQRC. Responsabile di VISIONE: Dott. Andrea Sassanelli. 2. LAVORI SCIENTIFICI CITATI</p>
+<p>Le schede sono sintesi originali scritte dalla redazione, a fini di informazione, critica e discussione, nei limiti previsti dall'art. 70, commi 1 e 3, della L. 22 aprile 1941, n. 633: non riproducono abstract, testi, tabelle o figure; riportano solo dati e risultati, che come tali non sono oggetto di tutela; non sono in concorrenza con lo sfruttamento economico delle opere; indicano sempre titolo originale, autori, rivista, editore, DOI e PMID, con il collegamento alla fonte. Per ogni lavoro è indicato lo stato dei diritti risultante dai metadati PubMed/PMC al momento della redazione. Sono stati esclusi i lavori per i quali i titolari hanno espressamente riservato i diritti di estrazione di testo e dati (art. 70-quater L. 633/1941).</p>
+<ul>
+<li>Ridurre il burnout degli infermieri: che cosa funziona davvero — Tutti i diritti riservati; © 2026 The Author(s); Else-vier Ltd.</li>
+<li>Un chatbot su WhatsApp per la prevenzione delle infezioni in emodialis… — nessuna licenza aperta indicata nei metadati PubMed/PMC; © 2026 Alhawatmeh et al.; John Wiley &amp; Sons.</li>
+<li>Dopo l'ictus, a casa: un intervento su misura riduce di un terzo le ca… — Open access – CC BY-NC; © Author(s);</li>
+</ul>
+<h4>BMJ.</h4>
+<ul>
+<li>Infermieri «seconde vittime» dopo un evento avverso: che cosa pesa e c… — nessuna licenza aperta indicata nei metadati PubMed/PMC; © 2026 The Author(s); John Wiley &amp; Sons.</li>
+</ul>
+<h4>3. documenti istituzionali e stampa</h4>
+<p>Gli atti ufficiali dello Stato e delle amministrazioni pubbliche citati in apertura sono esclusi dalla tutela del diritto d'autore (art. 5 L. 633/1941) e sono comunque riportati con la fonte. L'articolo di stampa è presentato con una sintesi originale, senza riproduzione di brani, con indicazione di testata, autore, data e collegamento all'originale (artt. 65 e 70 L. 633/1941). I diritti restano dei rispettivi titolari, che possono chiedere rettifiche o la rimozione dei riferimenti scrivendo a fondazione@pec.aniqrc.it. 4. IMMAGINI, MARCHI E DIRITTI SU VISIONE</p>
+<p>La fotografia di copertina è distribuita con licenza Unsplash, che ne consente l'uso gratuito senza autorizzazione; l'autore è sempre citato. Logo e denominazione ANIQRC sono segni distintivi dell'associazione. © 2026 ANIQRC: tutti i diritti riservati sui testi originali e sull'impaginazione; è vietata la riproduzione, anche parziale, e l'inoltro a non iscritti senza autorizzazione scritta. 5. DATI PERSONALI</p>
+<p>Gli indirizzi email degli iscritti sono trattati da ANIQRC, titolare del trattamento, al solo fine di inviare la newsletter nell'ambito del rapporto associativo, nel rispetto del Regolamento (UE) 2016/679 e del D.Lgs. 196/2003. È possibile chiedere in ogni momento la cancellazione dall'invio e l'esercizio dei diritti degli artt. 15–22 del Regolamento scrivendo a fondazione@pec.aniqrc.it. 6. RESPONSABILITÀ DEI CONTENUTI</p>
+<p>Le sintesi hanno finalità divulgative e non sostituiscono la lettura dei lavori originali né costituiscono indicazioni cliniche: nella pratica si applicano le linee guida e le buone pratiche previste dall'art. 5 della L. 8 marzo 2017, n. 24. I contributi firmati esprimono la posizione dei singoli autori. I testi sono stati predisposti con il supporto di strumenti di intelligenza artificiale e rivisti dalla redazione, che ne assume la responsabilità editoriale (Reg. UE 2024/1689, art. 50).</p>
+</section>
+<section class="pg" aria-label="Pagina 10"><p class="pgn">Pagina 10</p>
+<p>ANIQRC — Associazione Nazionale Infermieri Qualità e Rischio Clinico</p>
+<p>Via Napoli 369/Q · 70132 Bari aniqrc.it · fondazione@pec.aniqrc.it</p>
+<p>Prossimo numero di VISIONE: Gennaio 2027</p>
+<p>© 2026 ANIQRC · Tutti i diritti riservati · Riservato agli iscritti</p>
+<h3>VISIONE.</h3>
+<p>© ANIQRC · Tutti i diritti riservati</p>
+</section>
+</div></section>
+<section class="issue" id="n1" aria-labelledby="n1-t" lang="it"><div class="wrap"><h2 id="n1-t">VISIONE N. 1 · Novembre 2026</h2>
+<p class="meta"><a href="VISIONE-N1-Novembre-2026.pdf"><span data-l="it">Scarica il PDF originale</span><span data-l="en" lang="en">Download the original PDF</span></a></p>
+<section class="pg" aria-label="Pagina 1"><p class="pgn">Pagina 1</p>
+<h3>Copertina</h3>
+<p class="big">VISIONE.</p>
+<p class="big">La newsletter mensile di ANIQRC su qualità, sicurezza delle cure e rischio clinico</p>
+<p>Anno I · Numero 1 · Novembre 2026 Mensile · Lettura divulgativa aniqrc.it</p>
+<p>Foto di Sarmat Batagov su Unsplash</p>
+<p>Flussi, carichi di lavoro, regole condivise: la sicurezza si progetta.</p>
+<p>Apertura e stampa</p>
+<p>Buone pratiche organizzative: l'ISS fissa il metodo</p>
+<p>ISS · pag. 3</p>
+<p>Violenza contro i sanitari: quasi 18mila episodi nel 2025 Dalla stampa · pag. 8</p>
+<p>Dalla letteratura</p>
+<p>Terapie antitumorali a domicilio guidate da infermieri: quanto sono sicure? Oncologia · pag. 4</p>
+<p>Dialisi: la pressione del tempo pesa sulla sicurezza attraverso lo stress</p>
+<p>Nefrologia · Stress lavoro-correlato · pag. 5</p>
+<p>Dalla letteratura</p>
+<p>Infermieri con competenze avanzate in Pronto Soccorso: che cosa cambia per i pazienti Emergenza · Triage · pag. 6</p>
+<p>Rapporto infermiere/pazienti: un paziente in più costa in burnout e in sicurezza Burnout · Risk management · pag. 7</p>
+<p>A cura del Presidente Giuseppe Fumai e del Consiglio Direttivo ANIQRC: Claudio Morelli, Giuseppe Colonna, Francesco Menolascina, Sara Rizzo, Adriana Saracino, Nunzia Cappucci · Associate Editor Mario Francesco Galasso · Ufficio stampa Antonio Gabriele Guido © 2026 ANIQRC · Tutti i diritti riservati</p>
+<p>Pubblicato da ANIQRC</p>
+</section>
+<section class="pg" aria-label="Pagina 2"><p class="pgn">Pagina 2</p>
+<p>NUMERO 1 · NOVEMBRE 2026</p>
+<h3>In questo numero</h3>
+<p>Ogni mese: una notizia istituzionale su linee guida e buone pratiche, quattro lavori indicizzati su PubMed e un articolo della stampa quotidiana, letti con gli occhi di chi si occupa di qualità e rischio clinico.</p>
+<h4>In apertura · ISS</h4>
+<p>Buone pratiche organizzative: l'ISS fissa il metodo</p>
+<h4>Oncologia</h4>
+<p>Terapie antitumorali a domicilio guidate da infermieri: quanto sono sicure?</p>
+<h4>Nefrologia · stress lavoro-correlato</h4>
+<p>Dialisi: la pressione del tempo pesa sulla sicurezza attraverso lo stress</p>
+<h4>Emergenza · triage</h4>
+<p>Infermieri con competenze avanzate in Pronto Soccorso: che cosa cambia per i pazienti</p>
+<h4>Burnout · risk management</h4>
+<p>Rapporto infermiere/pazienti: un paziente in più costa in burnout e in sicurezza</p>
+<h4>Dalla stampa</h4>
+<p>Violenza contro i sanitari: quasi 18mila episodi nel 2025, il Pronto Soccorso resta il luogo più esposto</p>
+<p>A cura di</p>
+<p>Giuseppe Fumai Presidente ANIQRC</p>
+<p>Claudio Morelli Vicepresidente</p>
+<p>Giuseppe Colonna Segretario-Tesoriere</p>
+<p>Francesco Menolascina Consiglio Direttivo</p>
+<p>Sara Rizzo Segreteria scientifica</p>
+<p>Adriana Saracino Consiglio Direttivo</p>
+<p>Nunzia Cappucci Consiglio Direttivo</p>
+<p>Mario Francesco Galasso Associate Editor</p>
+<p>Antonio Gabriele Guido Ufficio stampa ANIQRC</p>
+<p>Come leggiamo i lavori</p>
+<p>Per ogni lavoro proponiamo una sintesi divulgativa scritta dalla redazione, con una lettura critica e le possibili ricadute organizzative. Non riproduciamo abstract né testi degli articoli: sotto ogni contributo sono indicati autori, rivista, DOI e PMID, cioè i titolari del lavoro, a cui rimandiamo per la lettura integrale. Per la stampa riportiamo testata, autore, data e collegamento all'articolo originale.</p>
+<p>Licenza</p>
+<p>© 2026 ANIQRC – Associazione Nazionale Infermieri Qualità e Rischio Clinico. Tutti i diritti riservati. Nessuna parte di questa pubblicazione può essere riprodotta, distribuita, trasmessa, modificata o archiviata, in qualsiasi forma e con qualsiasi mezzo, senza autorizzazione scritta di ANIQRC (L. 22 aprile 1941, n. 633). La newsletter è riservata agli iscritti ANIQRC e non può essere inoltrata a terzi. Restano dei rispettivi titolari i diritti sugli articoli scientifici, giornalistici e sulle fotografie citati.</p>
+<p>Crediti</p>
+<p>Copertina: Foto di Sarmat Batagov su Unsplash. VISIONE è un periodico informativo di ANIQRC – Associazione Nazionale Infermieri Qualità e Rischio Clinico, Via Napoli 369/Q, 70132 Bari. Le sintesi hanno finalità divulgative e non costituiscono indicazioni cliniche.</p>
+</section>
+<section class="pg" aria-label="Pagina 3"><p class="pgn">Pagina 3</p>
+<p class="kick">Dall&#x27;Istituto Superiore di Sanità</p>
+<h3>Buone pratiche organizzative: l&#x27;ISS fissa il metodo</h3>
+<p>Il manuale per le Buone Pratiche Clinico-Assistenziali Organizzative (BPCA-O), versione febbraio 2026</p>
+<p>Le linee guida dicono che cosa fare per il singolo paziente; molto spesso, però, il rischio nasce da come è organizzato il lavoro: chi fa che cosa, in quale setting, con quali tempi e passaggi di consegna. Per colmare questo spazio il Centro Nazionale Clinical Governance ed Eccellenza delle Cure (CNCG) dell'ISS, coordinato da Velia Bruno, ha pubblicato gli indirizzi metodologici per un nuovo tipo di documento: le Buone Pratiche Clinico-Assistenziali Organizzative, in sigla BPCA-O.</p>
+<p>Che cosa sono. Documenti multidisciplinari di riferimento per il governo clinico e assistenziale, rivolti sia ai professionisti sia ai manager. Trattano gli aspetti organizzativi dei percorsi di cura: setting, requisiti minimi, sicurezza, umanizzazione, accesso, tempestività e continuità. Un tratto distintivo: in genere non chiedono nuove risorse strutturali o tecnologiche, ma integrano meglio quelle esistenti.</p>
+<p>Come si costruiscono. Il percorso è scandito in tappe riconoscibili: un gruppo di sviluppo con coordinatore e protocollo; un workshop di definizione delle priorità con voto su scala a 9 punti e soglia di accordo del 75%; ricerca della letteratura secondo PRISMA, affiancata dall'analisi dell'organizzazione attuale dei servizi; formulazione di statement corredati di razionale e di indicatori di processo e di esito; consenso con voto Likert a 5 punti (fino a due round, soglia 75%); consultazione pubblica di 15 giorni e revisione esterna di almeno due revisori indipendenti, con rendicontazione secondo la checklist ACCORD. La gestione dei conflitti di interesse segue i principi GIN.</p>
+<p>Perché interessa a chi si occupa di qualità e rischio. Ogni raccomandazione organizzativa nasce già con un indicatore: è quindi verificabile con audit, cruscotti e riesami. È lo stesso linguaggio dei sistemi di accreditamento e delle norme di gestione per la qualità, e offre agli infermieri con funzioni di coordinamento uno strumento formale per tradurre l'evidenza in procedure, ruoli e responsabilità.</p>
+<h4>Parole chiave in chiaro</h4>
+<p>Statement: frase sintetica che esprime la buona pratica concordata dal panel.</p>
+<p>Consenso Likert a 5 punti: ogni esperto vota il proprio accordo da 1 a 5; la pratica passa se almeno il 75% concorda.</p>
+<p>ACCORD: checklist internazionale per riportare in modo trasparente gli studi di consenso.</p>
+<p>Fonte: Istituto Superiore di Sanità – CNCG. Buone Pratiche Clinico-Assistenziali Organizzative. Indirizzi metodologici, v. febbraio 2026. iss.it/documents/d/guest/mm-rbpca-o</p>
+</section>
+<section class="pg" aria-label="Pagina 4"><p class="pgn">Pagina 4</p>
+<p class="kick">Oncologia</p>
+<h3>Terapie antitumorali a domicilio guidate da infermieri: quanto sono sicure?</h3>
+<p>Safety and real-world outcomes from a home-based, systemic anticancer therapy program: A prospective observational study.</p>
+<h4>Il punto</h4>
+<p>La crescita dei pazienti in terapia sistemica sovraccarica i day hospital oncologici e costringe a frequenti spostamenti. Un gruppo di Santander (Spagna) ha valutato se un programma domiciliare a conduzione infermieristica possa mantenere gli stessi standard di sicurezza.</p>
+<h4>Che cosa è stato fatto</h4>
+<p>Studio osservazionale prospettico in un ospedale terziario, da dicembre 2020 a novembre 2025. Erano eleggibili adulti in trattamento con terapie selezionate e rispondenti a criteri clinici predefiniti. Gli esiti di sicurezza erano reazioni infusionali, stravasi e complicanze tali da richiedere intervento urgente o trasferimento in ospedale.</p>
+<h4>Che cosa emerge</h4>
+<p>186 pazienti, 2.226 somministrazioni a domicilio. Nessuna reazione infusionale, nessuno stravaso, nessun trasferimento urgente. Il programma ha consentito di proseguire a lungo le terapie a casa senza alterare i flussi di lavoro ospedalieri.</p>
+<h4>Lettura critica</h4>
+<p>Zero eventi non significa rischio zero: con 0 eventi su 2.226 somministrazioni, il limite superiore plausibile (regola del tre, IC 95%) resta intorno allo 0,13% per somministrazione. Si tratta di un solo centro, senza gruppo di confronto, con terapie e pazienti selezionati.</p>
+<h4>Ricadute organizzative</h4>
+<p>La sicurezza dipende da tre condizioni esplicite: criteri di selezione scritti, protocolli standardizzati, personale infermieristico formato. Sono elementi documentabili in una procedura e verificabili con indicatori di processo, prima di qualsiasi estensione del modello.</p>
+<h4>Parole chiave in chiaro</h4>
+<p>Stravaso: fuoriuscita del farmaco dalla vena nei tessuti circostanti, potenzialmente lesiva.</p>
+<p>Regola del tre: se in n casi non si osserva alcun evento, il rischio reale può comunque arrivare fino a circa 3/n.</p>
+<h4>Titolari del lavoro</h4>
+<p>Autori: Gomez-Mediavilla B, Lanza-Postigo M, Hinojo Gonzalez C, Cacho Lavín JD, Martinez de Castro E, Gardeazabal Gonzalez I, Garcia-Avello Fernandez-Cueto A, Valencia Soto CM, Rivera Herrero F</p>
+<p>Rivista: International Journal of Nursing Studies. 2026;182:105635</p>
+<p>DOI: <a href="https://doi.org/10.1016/j.ijnurstu.2026.105635">10.1016/j.ijnurstu.2026.105635</a> · PMID: <a href="https://pubmed.ncbi.nlm.nih.gov/42447604/">42447604</a> (indicizzato su PubMed)</p>
+<p>I diritti sul lavoro appartengono agli autori e all'editore. Questa è una sintesi divulgativa originale della redazione di VISIONE: non riproduce l'abstract e non sostituisce la lettura dell'articolo.</p>
+</section>
+<section class="pg" aria-label="Pagina 5"><p class="pgn">Pagina 5</p>
+<p class="kick">Nefrologia · stress lavoro-correlato</p>
+<h3>Dialisi: la pressione del tempo pesa sulla sicurezza attraverso lo stress</h3>
+<p>Time pressure and patient-safety nursing activities among haemodialysis nurses. Examining the role of job stress: a descriptive cross-sectional study.</p>
+<h4>Il punto</h4>
+<p>In emodialisi i tempi sono serrati: turni di attacco e stacco, monitoraggio continuo, pazienti complessi. Lo studio si chiede se la pressione del tempo riduca le attività infermieristiche di sicurezza in modo diretto o passando attraverso lo stress lavorativo.</p>
+<h4>Che cosa è stato fatto</h4>
+<p>Indagine trasversale online su 147 infermieri di emodialisi in Corea del Sud, con questionari validati su pressione temporale, stress lavorativo e attività di sicurezza del paziente. Analisi di mediazione secondo Baron e Kenny, con test di Sobel.</p>
+<h4>Che cosa emerge</h4>
+<p>Più pressione temporale si associa a più stress; più stress si associa a meno attività di sicurezza. La pressione del tempo non ha un effetto diretto sulle attività di sicurezza: l'effetto passa interamente attraverso lo stress (mediazione completa). Esperienza, tipo di ospedale e carico di pazienti modulano i risultati.</p>
+<h4>Lettura critica</h4>
+<p>Disegno trasversale, dati autoriferiti, campione di un solo Paese: l'associazione non dimostra un rapporto di causa-effetto. Il metodo di Baron e Kenny è oggi considerato meno robusto rispetto alle tecniche di mediazione più recenti.</p>
+<h4>Ricadute organizzative</h4>
+<p>Se lo stress è l'anello di trasmissione, gli interventi utili sono organizzativi: pianificazione delle sedute, rapporto infermiere/postazioni, pause protette, supporto nei momenti di picco. Lo stress lavoro-correlato entra così a pieno titolo nella mappa dei rischi clinici dell'unità di dialisi.</p>
+<h4>Parole chiave in chiaro</h4>
+<p>Mediazione: una variabile (qui lo stress) che spiega come un fattore (la pressione del tempo) influenza un esito.</p>
+<p>Studio trasversale: fotografia in un unico momento: utile per individuare associazioni, non per stabilire cause.</p>
+<h4>Titolari del lavoro</h4>
+<p>Autori: Yun Y, Kim K</p>
+<p>Rivista: Journal of Research in Nursing. 2026 (pubblicato online il 28 settembre 2026)</p>
+<p>DOI: <a href="https://doi.org/10.1177/17449871261467247">10.1177/17449871261467247</a> · PMID: <a href="https://pubmed.ncbi.nlm.nih.gov/42812637/">42812637</a> (indicizzato su PubMed)</p>
+<p>I diritti sul lavoro appartengono agli autori e all'editore. Questa è una sintesi divulgativa originale della redazione di VISIONE: non riproduce l'abstract e non sostituisce la lettura dell'articolo.</p>
+</section>
+<section class="pg" aria-label="Pagina 6"><p class="pgn">Pagina 6</p>
+<p class="kick">Emergenza · triage</p>
+<h3>Infermieri con competenze avanzate in Pronto Soccorso: che cosa cambia per i pazienti</h3>
+<p>Patient outcomes after triage by emergency departments with or without advanced practice nurses in Japan: A retrospective cohort study using a nationwide inpatient database.</p>
+<h4>Il punto</h4>
+<p>Le prove sul valore degli infermieri con competenze avanzate in emergenza provengono soprattutto da sistemi anglosassoni. Questo studio giapponese verifica l'associazione in un sistema in cui l'infermiere non ha autonomia prescrittiva né diagnostica.</p>
+<h4>Che cosa è stato fatto</h4>
+<p>Coorte retrospettiva su un database nazionale: 440.420 pazienti ricoverati dopo triage in 1.012 ospedali tra il 2013 e il 2022. Sono stati confrontati i Pronto Soccorso con e senza infermieri certificati o specialisti certificati, con aggiustamento per caratteristiche di pazienti e ospedali e analisi stratificata per gruppi diagnostici (ICD-10).</p>
+<h4>Che cosa emerge</h4>
+<p>Nel complesso la mortalità ospedaliera non differisce in modo statisticamente significativo (OR aggiustato 0,88; IC 95% 0,77–1,01), anche se la stima va nella direzione di un effetto protettivo. In gruppi specifici la mortalità è più bassa: malattie infettive (OR 0,57) e malattie endocrine, nutrizionali e metaboliche (OR 0,65). Nessuna associazione costante con la durata della degenza.</p>
+<h4>Lettura critica</h4>
+<p>Studio osservazionale: la presenza di ruoli avanzati può accompagnarsi ad altre caratteristiche degli ospedali non misurate. Lo studio non era registrato e i risultati per sottogruppo vanno letti con prudenza.</p>
+<h4>Ricadute organizzative</h4>
+<p>Il dato sostiene la valutazione strutturata dei ruoli avanzati al triage: definire competenze, percorsi di certificazione e indicatori di esito per categoria diagnostica, così da misurare l'effetto nel proprio contesto prima di generalizzare.</p>
+<h4>Parole chiave in chiaro</h4>
+<p>Odds ratio (OR): confronta la probabilità di un esito tra due gruppi; valori sotto 1 indicano un rischio minore.</p>
+<p>Intervallo di confidenza (IC 95%): intervallo dei valori plausibili; se include 1, la differenza non è statisticamente significativa.</p>
+<h4>Titolari del lavoro</h4>
+<p>Autori: Morita K, Nakagami G, Ikeda M, Hayashida K, Isobe T, Takahashi Y, Inoue M, Zhang J, Matsuo Y, Matsui H, Fushimi K, Yasunaga H</p>
+<p>Rivista: International Journal of Nursing Studies. 2026;177:105371</p>
+<p>DOI: <a href="https://doi.org/10.1016/j.ijnurstu.2026.105371">10.1016/j.ijnurstu.2026.105371</a> · PMID: <a href="https://pubmed.ncbi.nlm.nih.gov/41722444/">41722444</a> (indicizzato su PubMed)</p>
+<p>I diritti sul lavoro appartengono agli autori e all'editore. Questa è una sintesi divulgativa originale della redazione di VISIONE: non riproduce l'abstract e non sostituisce la lettura dell'articolo.</p>
+</section>
+<section class="pg" aria-label="Pagina 7"><p class="pgn">Pagina 7</p>
+<p class="kick">Burnout · risk management</p>
+<h3>Rapporto infermiere/pazienti: un paziente in più costa in burnout e in sicurezza</h3>
+<p>The Impact of Nurse-to-Patient Ratios on Nurses' Burnout, Job Dissatisfaction, and Intention-to-Leave: A Systematic Review and Meta-Analysis.</p>
+<h4>Il punto</h4>
+<p>Il dimensionamento del personale è spesso trattato come questione di bilancio. La revisione lo riporta dove le evidenze lo collocano: tra le variabili di sicurezza del paziente e di benessere dei professionisti.</p>
+<h4>Che cosa è stato fatto</h4>
+<p>Revisione sistematica con meta-analisi di studi trasversali (ricerca su PubMed, Scopus e Web of Science) che mettevano in relazione il numero di pazienti per infermiere con burnout, insoddisfazione, intenzione di lasciare il lavoro ed esiti dei pazienti.</p>
+<h4>Che cosa emerge</h4>
+<p>18 studi, 183.876 infermieri, 4.085 ospedali. Rapporti più sfavorevoli aumentano la probabilità di burnout (OR 1,08), insoddisfazione (OR 1,10) e intenzione di lasciare (OR 1,09). Ogni paziente in più per infermiere si associa a un aumento del 7–8% del rischio di mortalità e di riammissione, con una qualità percepita delle cure più bassa.</p>
+<h4>Lettura critica</h4>
+<p>Gli studi inclusi sono trasversali: mostrano associazioni robuste per numerosità, ma non provano la causalità. Gli effetti per singolo paziente sono modesti in apparenza, ma si sommano su interi reparti e turni.</p>
+<h4>Ricadute organizzative</h4>
+<p>Il rapporto infermiere/pazienti va monitorato come indicatore di rischio, con soglie di allerta e azioni predefinite, alla pari di cadute o infezioni. Inserirlo nel cruscotto della direzione infermieristica rende visibile il legame tra organici, burnout ed esiti.</p>
+<h4>Parole chiave in chiaro</h4>
+<p>Meta-analisi: tecnica statistica che combina i risultati di più studi per ottenere una stima complessiva.</p>
+<p>Intenzione di lasciare: propensione dichiarata ad abbandonare il posto di lavoro o la professione: anticipa il turnover.</p>
+<h4>Titolari del lavoro</h4>
+<p>Autori: Alhazmi WAM, Ibrahim MM, Hakami MSA, Ahmed Mohmmed RG, Awadalkareem EM, Mohamed SA, Abdelmaksoud AS, Mohamed AA, Hakami S, Mesawa HA, Mamanao DM, Fadlalmola HA</p>
+<p>Rivista: Journal of Nursing Care Quality. 2026;41(4):379-387</p>
+<p>DOI: <a href="https://doi.org/10.1097/NCQ.0000000000000953">10.1097/NCQ.0000000000000953</a> · PMID: <a href="https://pubmed.ncbi.nlm.nih.gov/41871130/">41871130</a> (indicizzato su PubMed)</p>
+<p>I diritti sul lavoro appartengono agli autori e all'editore. Questa è una sintesi divulgativa originale della redazione di VISIONE: non riproduce l'abstract e non sostituisce la lettura dell'articolo.</p>
+</section>
+<section class="pg" aria-label="Pagina 8"><p class="pgn">Pagina 8</p>
+<p class="kick">Dalla stampa · aggressioni al personale</p>
+<h3>Violenza contro i sanitari: quasi 18mila episodi nel 2025, il Pronto Soccorso resta il luogo più esposto</h3>
+<p>ItaliaOggi — «Violenze in corsia: aumentano gli aggrediti tra medici e infermieri. Pronto soccorso sotto assedio»</p>
+<p>Di che cosa parla. L'articolo presenta la relazione annuale dell'Osservatorio nazionale sulla sicurezza degli esercenti le professioni sanitarie e socio-sanitarie (ONSEPS), diffusa dal Ministero della Salute in occasione della Giornata nazionale contro la violenza sugli operatori.</p>
+<p>I dati principali (2025). Le segnalazioni sono state quasi 18mila, in lieve calo rispetto alle 18.392 del 2024, mentre gli operatori coinvolti superano i 23mila. Il Ministero attribuisce l'aumento degli operatori coinvolti soprattutto a una maggiore propensione a segnalare. Prevalgono le aggressioni</p>
+<p>verbali (69%), seguite da quelle fisiche (25%) e dai danni alle cose (6%). Gli infermieri rappresentano il 55% delle vittime; il Pronto Soccorso si conferma il setting più colpito. Gli aggressori sono soprattutto pazienti, poi familiari e caregiver.</p>
+<p>La risposta di sistema. Il Ministero ha aggiornato la Raccomandazione n. 8 sulla prevenzione degli atti di violenza: valutazione del rischio, sistemi di allarme e videosorveglianza, raccordo con le forze dell'ordine, segnalazione sistematica, formazione alla de-escalation, tutela estesa anche al personale amministrativo e di supporto. I casi gravi confluiscono nel sistema nazionale degli eventi sentinella.</p>
+<p>La lettura di VISIONE. Più segnalazioni non significano necessariamente più violenza: possono indicare una cultura della segnalazione che cresce. Per il risk management il punto è trasformare ogni segnalazione in analisi e azione, con indicatori di processo sull'applicazione della Raccomandazione n. 8 nei propri servizi.</p>
+<h4>Titolari del lavoro</h4>
+<p>Testata: ItaliaOggi · Autrice: Maria Mantero · Data: 12 marzo 2026</p>
+<p>Articolo originale: italiaoggi.it</p>
+<p>I diritti sull'articolo appartengono alla testata e all'autrice. Il testo sopra è una sintesi originale della redazione di VISIONE, senza riproduzione di brani dell'articolo.</p>
+</section>
+<section class="pg" aria-label="Pagina 9"><p class="pgn">Pagina 9</p>
+<p>ANIQRC — Associazione Nazionale Infermieri Qualità e Rischio Clinico</p>
+<p>Via Napoli 369/Q · 70132 Bari aniqrc.it · fondazione@pec.aniqrc.it</p>
+<p>Prossimo numero di VISIONE: Dicembre 2026</p>
+<p>© 2026 ANIQRC · Tutti i diritti riservati · Riservato agli iscritti</p>
+<h3>VISIONE.</h3>
+<p>© ANIQRC · Tutti i diritti riservati</p>
+</section>
+</div></section>
+</main>
+
+<footer>
+  <div class="foot-inner">
+    <span>ANI<span class="q">Q</span>RC · MMXXVI · C.F. 93568220722</span>
+    <span>Via Napoli 369/Q — 70132 Bari (BA)</span>
+    <span><a href="accessibilita.html" style="color:rgba(255,255,255,0.75);">Accessibilità</a></span>
+  </div>
+</footer>
+<script src="aniqrc-bg.js" defer></script>
+<script src="aniqrc-app.js?v=20260921" defer></script>
+</body>
+</html>

@@ -158,35 +158,35 @@
         <legend>Dati anagrafici</legend>
         
         <label for="nome">Nome *</label>
-        <input type="text" id="nome" name="Nome" required placeholder="Il tuo nome">
+        <input type="text" id="nome" autocomplete="given-name" name="Nome" required placeholder="Il tuo nome">
 
         <label for="cognome">Cognome *</label>
-        <input type="text" id="cognome" name="Cognome" required placeholder="Il tuo cognome">
+        <input type="text" id="cognome" autocomplete="family-name" name="Cognome" required placeholder="Il tuo cognome">
 
         <label for="email">Email *</label>
         <input type="email" id="email" name="email" autocomplete="email" required placeholder="la-tua@email.com">
 
         <label for="telefono">Telefono</label>
-        <input type="tel" id="telefono" name="Telefono" placeholder="Il tuo numero di telefono">
+        <input type="tel" id="telefono" autocomplete="tel" name="Telefono" placeholder="Il tuo numero di telefono">
 
         <label for="cf">Codice fiscale</label>
         <input type="text" id="cf" name="Codice_Fiscale" placeholder="Codice Fiscale">
 
         <label for="regione">Regione *</label>
-        <input type="text" id="regione" name="Regione" required placeholder="La tua regione">
+        <input type="text" id="regione" autocomplete="address-level1" name="Regione" required placeholder="La tua regione">
     </fieldset>
 
     <fieldset>
         <legend>Dati professionali</legend>
 
         <label for="qualifica">Professione / qualifica (anche non sanitaria) *</label>
-        <input type="text" id="qualifica" name="Qualifica_Professionale" required placeholder="Es. Infermiere">
+        <input type="text" id="qualifica" autocomplete="organization-title" name="Qualifica_Professionale" required placeholder="Es. Infermiere">
 
         <label for="albo">N. iscrizione Albo OPI</label>
         <input type="text" id="albo" name="Numero_Albo_OPI" placeholder="Numero iscrizione">
 
         <label for="struttura">Ente / struttura di appartenenza</label>
-        <input type="text" id="struttura" name="Struttura_Appartenenza" placeholder="Ospedale, ASL, ecc.">
+        <input type="text" id="struttura" autocomplete="organization" name="Struttura_Appartenenza" placeholder="Ospedale, ASL, ecc.">
     </fieldset>
 
     <fieldset>

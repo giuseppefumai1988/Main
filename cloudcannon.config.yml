@@ -36,7 +36,6 @@ collections_config:
       - '!head-seo-aniqrc.html'      # frammento, non e' una pagina
       - '!home.html'                 # solo un reindirizzo alla home (index.html)
       - '!email-rinnovo-tessera.html' # modello per la posta
-      - '!tesserino.html'            # strumento interno
       - '!grazie.html'
       - '!404.html'
     # Le pagine si modificano, non si creano dall'editor:

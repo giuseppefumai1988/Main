@@ -145,9 +145,16 @@
    · Menu: pulsante «Home» nelle pagine interne (anche VISIONE); «Associati» e selettore di lingua non si sovrappongono più
      (le voci in eccesso si nascondono una alla volta); menu del telefono di nuovo con tutte le voci, anche su VISIONE. 
    v56 (21 dicembre 2026)
-   · Home: alla prima visita un selettore sfocato chiede la lingua (italiano / English); la scelta resta memorizzata. */
+   · Home: alla prima visita un selettore sfocato chiede la lingua (italiano / English); la scelta resta memorizzata. 
+   v57 (21 dicembre 2026)
+   · Accessibilità WCAG 2.2 AA: contrasti, focus visibile, «Vai al contenuto», pausa del nastro notizie, mappa
+     dell'Osservatorio leggibile dai lettori di schermo, etichette dei moduli, pagine a 320 px senza scorrimento laterale;
+     pannello «Accessibilità» (aniqrc-a11y.js), dichiarazione (accessibilita.html), VISIONE in versione testo
+     (visione-testo.html). Tolto il tesserino.
+     Prova con il lettore di schermo Orca: selettore di lingua chiuso alla tastiera, titoli animati letti interi,
+     richiamo «Installa l'app» con pulsante Chiudi vero, nastro e fonti dell'Osservatorio con nomi chiari. */
 
-var VERSION = 'aniqrc-v56';
+var VERSION = 'aniqrc-v57';
 var CORE = [
   './', 'index.html',
   'osservatorio.html', 'toolkit.html', 'nso.html', 'ricerca.html', 'eventi.html',
@@ -159,7 +166,7 @@ var CORE = [
   'apple-touch-icon.png', 'apple-touch-icon-152.png', 'apple-touch-icon-167.png',
   'icon-192.png', 'icon-512.png', 'icon-512-maskable.png', 'og-image.png',
   'og-journal.png', 'logo-vigil-512.png',
-  'aniqrc-vigil.css', 'aniqrc-i18n.js', 'i18n-en.json', 'logo-aniqrc-bianco.svg', 'logo-aniqrc-mosaico.svg', 'logo-vigil.svg', 'vigil-texture.jpg', 'aniqrc-sfondi.js', 'visione-sfondo-2026-12.jpg', 'visione-sfondo-2026-12-m.jpg',
+  'aniqrc-vigil.css', 'aniqrc-i18n.js', 'aniqrc-a11y.js', 'i18n-en.json', 'accessibilita.html', 'visione-testo.html', 'logo-aniqrc-bianco.svg', 'logo-aniqrc-mosaico.svg', 'logo-vigil.svg', 'vigil-texture.jpg', 'aniqrc-sfondi.js', 'visione-sfondo-2026-12.jpg', 'visione-sfondo-2026-12-m.jpg',
   'visione.html', 'visione-n2-copertina.jpg', 'visione-n1-copertina.jpg',
   'inter-latin-400-normal.woff2', 'inter-latin-600-normal.woff2',
   'bricolage-grotesque-latin-700-normal.woff2', 'bricolage-grotesque-latin-800-normal.woff2',
