@@ -107,3 +107,4 @@ del sito (vedi `claude/dati-istituzionali-e-changelog.md`).
 - **v51**: ORCID di Ruta, Galasso, De Ruvo, Parozzi, Zerulo, Quílez Cutillas e Loseto; International Editorial Board: Dr Roberta Rolland, PhD, RN, FNP, membro onorario.
 - **v52**: «Protocolli di ricerca» (4.000 parole, riassunto 300, 5 tabelle o figure, 40 riferimenti, peer review) al posto di «Lettera alla direzione»; ORCID di Recchia e Rizzo; linee guida 1.2, Regolamento 1.6.
 - **v53**: comitato con l’affiliazione di ciascun membro (ente, città, paese); sezione «International Advisory Editor» (Rolland) al posto di «International Editorial Board»; esce Parozzi, entra Alessandra D’Alò.
+- **v54**: piattaforma OJS pubblica su vigil.aniqrc.it.

@@ -137,8 +137,11 @@
 
    v53 (21 dicembre 2026)
    · VIGIL, comitato: affiliazione (ente, città, paese) sotto ogni nome; sezione «International Advisory Editor» (Rolland) al posto di «International Editorial Board»;
-     esce Parozzi, entra Alessandra D’Alò. */
-var VERSION = 'aniqrc-v53';
+     esce Parozzi, entra Alessandra D’Alò.
+
+   v54 (21 dicembre 2026)
+   · VIGIL: piattaforma OJS pubblica su vigil.aniqrc.it; tolta la dicitura «Rivista in preparazione». */
+var VERSION = 'aniqrc-v54';
 var CORE = [
   './', 'index.html',
   'osservatorio.html', 'toolkit.html', 'nso.html', 'ricerca.html', 'eventi.html',
