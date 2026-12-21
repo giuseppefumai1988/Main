@@ -136,7 +136,8 @@
    · Eventi: convegno Da C.Or.O a C.Or.O concluso, con le foto (coro-2026-foto-1…5.webp); home e news.
 
    v53 (21 dicembre 2026)
-   · VIGIL, comitato: affiliazione (ente, città, paese) sotto ogni nome, in italiano e in inglese. */
+   · VIGIL, comitato: affiliazione (ente, città, paese) sotto ogni nome; Rolland International Advisory Editor;
+     esce Parozzi, entra Alessandra D’Alò. */
 var VERSION = 'aniqrc-v53';
 var CORE = [
   './', 'index.html',
