@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-20T19:22:56.258Z",
+  "aggiornato": "2026-12-21T00:27:36.771Z",
   "fonti": [
     {
       "nome": "Nurse Times",
@@ -11,6 +11,13 @@
     }
   ],
   "voci": [
+    {
+      "titolo": "Elezioni OPI Milano, Lodi, Monza e Brianza: vince la lista VALORE",
+      "link": "https://nursetimes.org/elezioni-opi-milano-2026-vince-lista-valore",
+      "data": "2026-12-20T23:56:05.000Z",
+      "sommario": "Con 1.585 voti, VALORE conquista il Consiglio direttivo per il quadriennio 2027-2030. Caruso: «Ci mettiamo subito al lavoro!» La lista VALORE vince le elezioni per il rinnovo del Consiglio direttivo dell’Ordine delle Professioni…",
+      "fonte": "Nurse Times"
+    },
     {
       "titolo": "Milleproroghe, la sanità tra scudo penale e lavoro flessibile: cosa leggere nella bozza",
       "link": "https://nursetimes.org/milleproroghe-la-sanita-tra-scudo-penale-e-lavoro-flessibile-cosa-leggere-nella-bozza",
@@ -72,13 +79,6 @@
       "link": "https://nursetimes.org/professione-infermiere-il-progetto-video-di-opi-campobasso-isernia",
       "data": "2026-12-18T18:00:00.000Z",
       "sommario": "Un Ordine professionale che, invece di spedire l’ennesima circolare, accende una telecamera. Succede in Molise, dove Opi Campobasso-Isernia ha lanciato “Professione Infermiere”, progetto di comunicazione che vive su un canale YouTube. Tra…",
-      "fonte": "Nurse Times"
-    },
-    {
-      "titolo": "Manovra 2027: i soldi ci sono, la sanità pubblica no",
-      "link": "https://nursetimes.org/manovra-2027-i-soldi-ci-sono-la-sanita-pubblica-no",
-      "data": "2026-12-18T17:00:00.000Z",
-      "sommario": "Un miliardo e seicentoquarantacinque milioni. È quanto la Manovra 2027 mette sul tavolo per dare trecento euro, una volta sola, ai pensionati sopra i 75 anni da spendere per le cure che il Servizio sanitario non passa, dal dentista in…",
       "fonte": "Nurse Times"
     }
   ]
