@@ -133,8 +133,11 @@
    v52 (19 dicembre 2026)
    · VIGIL: «Protocolli di ricerca» al posto delle lettere alla direzione; ORCID di Recchia e Rizzo;
      linee guida 1.2, Regolamento 1.6, template;
-   · Eventi: convegno Da C.Or.O a C.Or.O concluso, con le foto (coro-2026-foto-1…5.webp); home e news. */
-var VERSION = 'aniqrc-v52';
+   · Eventi: convegno Da C.Or.O a C.Or.O concluso, con le foto (coro-2026-foto-1…5.webp); home e news.
+
+   v53 (21 dicembre 2026)
+   · VIGIL, comitato: affiliazione (ente, città, paese) sotto ogni nome, in italiano e in inglese. */
+var VERSION = 'aniqrc-v53';
 var CORE = [
   './', 'index.html',
   'osservatorio.html', 'toolkit.html', 'nso.html', 'ricerca.html', 'eventi.html',
