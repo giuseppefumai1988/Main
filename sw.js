@@ -155,9 +155,15 @@
      richiamo «Installa l'app» con pulsante Chiudi vero, nastro e fonti dell'Osservatorio con nomi chiari.
      Sito dichiarato conforme (accessibilita.html), bollino in home sotto «Seguici su»; tolti dalla home il
      verbale dell'assemblea e dalla pagina del Forum il Workbook (link rotto). Dichiarazione con i riferimenti
-     normativi (L. 4/2004, D.Lgs. 82/2022, WCAG 2.2 = ISO/IEC 40500:2025, EN 301 549 V4.1.1): adeguamento volontario. */
+     normativi (L. 4/2004, D.Lgs. 82/2022, WCAG 2.2 = ISO/IEC 40500:2025, EN 301 549 V4.1.1): adeguamento volontario.
 
-var VERSION = 'aniqrc-v57';
+   v58 (22 dicembre 2026)
+   · Home: tolto «In costruzione» dal riquadro del journal.
+   · VIGIL, comitato: Quílez Cutillas Facultad de Medicina, Universidad de Zaragoza; ORCID di Alessandra D’Alò;
+     nuovo Associate Editor Alessandro Galazzi (Università LUM «Giuseppe Degennaro»).
+   · Traduzione inglese del riquadro del journal in home (i18n-en.json?v=13). */
+
+var VERSION = 'aniqrc-v58';
 var CORE = [
   './', 'index.html',
   'osservatorio.html', 'toolkit.html', 'nso.html', 'ricerca.html', 'eventi.html',
