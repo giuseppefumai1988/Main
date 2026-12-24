@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-24T10:35:12.017Z",
+  "aggiornato": "2026-12-24T18:52:40.298Z",
   "fonti": [
     {
       "nome": "Nurse Times",
@@ -11,6 +11,41 @@
     }
   ],
   "voci": [
+    {
+      "titolo": "Manovra 2027: 2,865 miliardi alla sanità. Il nodo delle assunzioni",
+      "link": "https://nursetimes.org/manovra-2027-sanita-2865-miliardi-assunzioni",
+      "data": "2026-12-24T17:39:00.000Z",
+      "sommario": "Via libera della Camera al bilancio. La FP CGIL contesta la mancanza di un piano straordinario per gli organici del SSN. La Camera ha approvato il 22 dicembre il disegno di legge di Bilancio 2027 con 210 voti favorevoli e 139 contrari. Il…",
+      "fonte": "Nurse Times"
+    },
+    {
+      "titolo": "Dati infermieristici nel FSE, standard nazionale entro marzo 2027",
+      "link": "https://nursetimes.org/dati-infermieristici-fse-standard-nazionale-2027",
+      "data": "2026-12-24T13:17:16.000Z",
+      "sommario": "Il Governo accoglie l’ordine del giorno di Gentile e Pagano. FNOPI coinvolta nella definizione del linguaggio assistenziale. Il Governo si impegna ad adottare, entro il 31 marzo 2027, uno standard nazionale per la codifica dei dati…",
+      "fonte": "Nurse Times"
+    },
+    {
+      "titolo": "Buon Natale a chi cura, a chi è curato e a chi aspetta a casa",
+      "link": "https://nursetimes.org/buon-natale-operatori-sanitari-pazienti-famiglie-2026",
+      "data": "2026-12-24T11:56:07.000Z",
+      "sommario": "L’editoriale di NurseTimes – 24 dicembre 2026 Gli auguri agli operatori sanitari, ai pazienti e alle loro famiglie, nella notte in cui la sanità resta accesa Stasera molte tavole avranno una sedia vuota. È quella di un’infermiera che…",
+      "fonte": "Nurse Times"
+    },
+    {
+      "titolo": "Infezioni protesiche resistenti: batteriofagi per evitare amputazioni",
+      "link": "https://nursetimes.org/batteriofagi-infezioni-protesiche-resistenti-amputazione",
+      "data": "2026-12-24T11:38:22.000Z",
+      "sommario": "Negli Stati Uniti una terapia sperimentale ha migliorato le condizioni di un paziente con un’infezione persistente del ginocchio. Negli Stati Uniti un uomo di 66 anni affetto da un’infezione resistente della protesi del ginocchio viene…",
+      "fonte": "Nurse Times"
+    },
+    {
+      "titolo": "Caregiver familiari, via libera definitivo alla legge per le tutele",
+      "link": "https://nursetimes.org/legge-caregiver-familiari-tutele-lavorative-2026",
+      "data": "2026-12-24T11:05:25.000Z",
+      "sommario": "Il Senato approva il provvedimento che introduce riconoscimento INPS, agevolazioni lavorative e sostegno economico. Il Senato ha approvato definitivamente, il 23 dicembre 2026, il disegno di legge n. 2063 sul riconoscimento e la tutela…",
+      "fonte": "Nurse Times"
+    },
     {
       "titolo": "Ferite croniche e biofilm: studio su 236 lesioni trattate con idrofibra",
       "link": "https://nursetimes.org/biofilm-ferite-croniche-medicazioni-idrofibra-argento",
@@ -44,41 +79,6 @@
       "link": "https://nursetimes.org/scudo-penale-se-un-infermiere-sbaglia-e-irresponsabile-e-se-sbaglia-chi-governa",
       "data": "2026-12-23T17:00:00.000Z",
       "sommario": "La sanità italiana ha un santo patrono: San Silvestro. Ogni dicembre, mentre nelle case si mettono in fresco le bottiglie, la politica tira fuori dal cassetto il Milleproroghe, il decreto che sposta in avanti ciò che non ha avuto il…",
-      "fonte": "Nurse Times"
-    },
-    {
-      "titolo": "Puglia, 345 milioni l’anno per curarsi fuori regione: paga anche chi resta",
-      "link": "https://nursetimes.org/puglia-345-milioni-lanno-per-curarsi-fuori-regione-paga-anche-chi-resta",
-      "data": "2026-12-23T15:30:00.000Z",
-      "sommario": "La valigia del malato pesa 345 milioni di euro. È quanto la Puglia spende in un anno per i suoi cittadini che si curano in altre regioni: 246 milioni solo per i ricoveri, circa 53 mila. Dentro ci sono il pigiama buono, la cartellina con…",
-      "fonte": "Nurse Times"
-    },
-    {
-      "titolo": "Assistenza domiciliare a Brindisi: presidio permanente sotto l’Asl",
-      "link": "https://nursetimes.org/assistenza-domiciliare-a-brindisi-presidio-permanente-sotto-lasl",
-      "data": "2026-12-23T14:00:00.000Z",
-      "sommario": "Il malato assistito a casa non sa cosa sia una gara ponte. Sa che a una certa ora suona il campanello ed entra un infermiere. Da lunedì 21 dicembre, però, chi suona quei campanelli si dà appuntamento anche davanti a un altro portone…",
-      "fonte": "Nurse Times"
-    },
-    {
-      "titolo": "Stipendi pubblici in 9 anni: la sanità corre più della media, ma i prezzi restano davanti. Cosa dice il rapporto Aran sugli infermieri",
-      "link": "https://nursetimes.org/stipendi-pubblici-in-9-anni-la-sanita-corre-piu-della-media-ma-i-prezzi-restano-davanti-cosa-dice-il-rapporto-aran-sugli-infermieri",
-      "data": "2026-12-23T13:00:00.000Z",
-      "sommario": "Il rapporto semestrale dell’Aran, pubblicato il 22 dicembre, mette in fila nove anni di retribuzioni pubbliche. La sanità cresce più degli altri comparti e gli infermieri di pronto soccorso sono in testa, ma nessuna media recupera del…",
-      "fonte": "Nurse Times"
-    },
-    {
-      "titolo": "Fials: “Noi decisivi per la vittoria della lista Valore alle elezioni di Opi Milano, Lodi, Monza e Brianza”",
-      "link": "https://nursetimes.org/fials-noi-decisivi-per-la-vittoria-della-lista-valore-alle-elezioni-di-opi-milano-lodi-monza-e-brianza",
-      "data": "2026-12-23T12:00:00.000Z",
-      "sommario": "Riceviamo e pubblichiamo un comunicato stampa di Fials Milano. Con 1.585 voti validi, contro i 1.331 della lista Noi Infermieri, la lista Valore si è aggiudicata le elezioni per il rinnovo del consiglio direttivo di Opi Milano, Lodi…",
-      "fonte": "Nurse Times"
-    },
-    {
-      "titolo": "Infermieri: flat tax al 5% su notti e festivi. Promessa ancora sospesa",
-      "link": "https://nursetimes.org/infermieri-flat-tax-5-turni-notturni-festivi-2027",
-      "data": "2026-12-23T11:44:09.000Z",
-      "sommario": "Schillaci aveva annunciato la detassazione dal 2027, ma la misura non compare nel testo della Manovra approvato dalla Camera. La flat tax al 5% sui turni notturni e festivi degli infermieri, annunciata dal ministro della Salute Orazio…",
       "fonte": "Nurse Times"
     }
   ]
