@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-23T19:05:16.638Z",
+  "aggiornato": "2026-12-24T10:35:12.017Z",
   "fonti": [
     {
       "nome": "Nurse Times",
@@ -11,6 +11,13 @@
     }
   ],
   "voci": [
+    {
+      "titolo": "Ferite croniche e biofilm: studio su 236 lesioni trattate con idrofibra",
+      "link": "https://nursetimes.org/biofilm-ferite-croniche-medicazioni-idrofibra-argento",
+      "data": "2026-12-24T09:00:00.000Z",
+      "sommario": "Una coorte latinoamericana valuta un percorso integrato di wound care con medicazione all’argento: chiusura nel 66,5% delle ferite. Un protocollo integrato di wound care comprendente detersione, debridement, gestione dei margini e…",
+      "fonte": "Nurse Times"
+    },
     {
       "titolo": "Febbre di Lassa in Nigeria: oltre 1.200 casi e sanitari contagiati",
       "link": "https://nursetimes.org/febbre-lassa-nigeria-contagi-sanitari-2026",
@@ -72,13 +79,6 @@
       "link": "https://nursetimes.org/infermieri-flat-tax-5-turni-notturni-festivi-2027",
       "data": "2026-12-23T11:44:09.000Z",
       "sommario": "Schillaci aveva annunciato la detassazione dal 2027, ma la misura non compare nel testo della Manovra approvato dalla Camera. La flat tax al 5% sui turni notturni e festivi degli infermieri, annunciata dal ministro della Salute Orazio…",
-      "fonte": "Nurse Times"
-    },
-    {
-      "titolo": "Infezioni chirurgiche, pressione negativa: possibile beneficio preventivo",
-      "link": "https://nursetimes.org/infezioni-chirurgiche-pressione-negativa-incisioni",
-      "data": "2026-12-23T11:30:09.000Z",
-      "sommario": "Una metanalisi su 8.936 pazienti valuta la profilassi nelle incisioni addominali chiuse; la certezza delle evidenze rimane bassa. La terapia profilattica a pressione negativa sulle incisioni chirurgiche chiuse potrebbe ridurre le…",
       "fonte": "Nurse Times"
     }
   ]
