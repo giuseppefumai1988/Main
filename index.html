@@ -1247,6 +1247,9 @@ html[data-theme="dark"] .newsbar{ --nb-bg:#A8172A; }
 .hs-btn:focus-visible{ outline:2px solid var(--accent); outline-offset:3px; }
 @media (max-width:420px){ .hs-btn{ height:40px; padding:0 11px 0 10px; font-size:12.5px; gap:7px; } .hs-btn svg{ width:16px; height:16px; } .hs-list{ gap:7px; } }
 
+/* Voce «Accessibilità» nel menu della home (24 dicembre 2026) */
+.nav-links a.nav-a11y{ display:inline-flex; align-items:center; gap:6px; }
+.nav-links a.nav-a11y svg{ width:17px; height:17px; flex:0 0 auto; }
 /* Bollino accessibilità sotto «Seguici su» (21 dicembre 2026) */
 .hs-a11y{ display:flex; align-items:center; gap:14px; margin-top:14px; max-width:385px; padding:12px 16px 12px 12px;
   background:var(--ink); color:#fff; text-decoration:none; border-left:4px solid var(--accent);
@@ -1556,6 +1559,7 @@ html[data-theme="dark"] .nfb{ --nfb-bg:#081320; box-shadow:0 0 0 1px #24384F, 0 
       <a href="visione.html" class="nav-vis">VISIONE <span>· il mensile</span></a>
       <a href="#standard-iso">Standard ISO</a>
       <a href="#documenti">Documenti</a>
+      <a href="accessibilita.html" class="nav-a11y"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10.6" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="6.4" r="1.7" fill="currentColor"/><path d="M6.5 9.2c1.8.5 3.6.8 5.5.8s3.7-.3 5.5-.8M12 10v4.2m0 0-2.6 4.6M12 14.2l2.6 4.6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span data-l="it">Accessibilità</span><span data-l="en" lang="en">Accessibility</span></a>
       <a href="#assistente" class="nav-search" id="navSearch" aria-label="Cerca nel sito" title="Cerca"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><line x1="16.5" y1="16.5" x2="21" y2="21"/></svg></a>
       <a href="adesione.html" class="nav-cta">Associati</a>
     </div>

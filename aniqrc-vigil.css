@@ -263,3 +263,17 @@ html{ scroll-padding-top:96px; }
 
 /* Testo solo per i lettori di schermo (21 dicembre 2026) */
 .sr-only{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0 0 0 0)!important;white-space:nowrap!important;border:0!important}
+
+/* Bordi dei campi dei moduli: contrasto almeno 3:1 sul fondo (WCAG 1.4.11, 24 dicembre 2026) */
+input:not([type="checkbox"]):not([type="radio"]):not([type="hidden"]):not([type="submit"]):not([type="button"]):not([type="range"]):not(:focus),
+select:not(:focus), textarea:not(:focus){ border-color:#7A818C; }
+
+/* Spaziatura del testo aumentata (WCAG 1.4.12) a 320 px: nessuno scorrimento orizzontale (24 dicembre 2026) */
+@media (max-width:420px){
+  body{ overflow-wrap:anywhere; }
+  .site-links{ flex-wrap:wrap; }
+  .site-links .cta, .upd-badge{ white-space:normal; }
+  .chart-card{ min-width:0; max-width:100%; }
+  .mh-main{ flex-wrap:wrap; }
+  .mh-sub2{ white-space:normal; flex:1 1 auto; min-width:0; }
+}

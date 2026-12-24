@@ -163,7 +163,14 @@
      nuovo Associate Editor Alessandro Galazzi (Università LUM «Giuseppe Degennaro»).
    · Traduzione inglese del riquadro del journal in home (i18n-en.json?v=13). */
 
-var VERSION = 'aniqrc-v58';
+/* v59 (24 dicembre 2026)
+   · Accessibilità: voce «Accessibilità» nel menu della home; bordi dei campi dei moduli a 3:1 (#7A818C);
+     dichiarazione aggiornata (EN 301 549 V4.1.1 non ancora citata in GUUE, PDF, area /admin/ esclusa);
+     titoli inglesi di dichiarazione e versione testuale (i18n-en.json?v=14); VISIONE in testo: titoli delle note
+     legali del N. 2 e DOI che vanno a capo; Book of Abstracts con titoli, segnalibri e testo alternativo.
+   · Tolta dalla sitemap la vecchia informativa (documenti/Informativa_Privacy_ANIQRC.pdf). */
+
+var VERSION = 'aniqrc-v59';
 var CORE = [
   './', 'index.html',
   'osservatorio.html', 'toolkit.html', 'nso.html', 'ricerca.html', 'eventi.html',
