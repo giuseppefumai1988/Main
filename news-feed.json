@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-24T18:52:40.298Z",
+  "aggiornato": "2026-12-25T18:46:51.375Z",
   "fonti": [
     {
       "nome": "Nurse Times",
@@ -11,6 +11,20 @@
     }
   ],
   "voci": [
+    {
+      "titolo": "OPI Milano, Lodi, Monza e Brianza: Rosario Caruso è il nuovo presidente",
+      "link": "https://nursetimes.org/opi-milano-lodi-monza-brianza-rosario-caruso-presidente",
+      "data": "2026-12-25T17:59:14.000Z",
+      "sommario": "Definite il 22 dicembre le cariche del quadriennio 2027–2030: ecco la composizione del Consiglio direttivo e degli altri organi. Il professor Rosario Caruso è il nuovo presidente dell’Ordine delle Professioni Infermieristiche di Milano…",
+      "fonte": "Nurse Times"
+    },
+    {
+      "titolo": "PICC e trombosi, studio indaga i tempi della chemioterapia",
+      "link": "https://nursetimes.org/picc-trombosi-tempi-chemioterapia",
+      "data": "2026-12-25T13:00:00.000Z",
+      "sommario": "Su 2.659 pazienti con tumore mammario emerge un’associazione con l’infusione entro 24 ore, da confermare in studi prospettici. La chemioterapia avviata entro 24 ore dall’inserimento del PICC risulta associata a maggiori probabilità di…",
+      "fonte": "Nurse Times"
+    },
     {
       "titolo": "Manovra 2027: 2,865 miliardi alla sanità. Il nodo delle assunzioni",
       "link": "https://nursetimes.org/manovra-2027-sanita-2865-miliardi-assunzioni",
@@ -65,20 +79,6 @@
       "link": "https://nursetimes.org/maradona-la-sentenza-e-gli-infermieri-condannati-quando-unistruzione-non-cancella-il-dovere-di-vigilanza",
       "data": "2026-12-23T18:00:00.000Z",
       "sommario": "Il 22 dicembre il tribunale di San Isidro ha condannato sei dei sette imputati per la morte di Diego Armando Maradona. Tra loro il coordinatore degli infermieri e un infermiere, per omicidio colposo. Le motivazioni offrono uno spunto di…",
-      "fonte": "Nurse Times"
-    },
-    {
-      "titolo": "Sanità digitale, target PNRR centrati ma l’accesso per i cittadini resta diseguale",
-      "link": "https://nursetimes.org/sanita-digitale-target-pnrr-centrati-ma-laccesso-per-i-cittadini-resta-diseguale",
-      "data": "2026-12-23T17:26:04.000Z",
-      "sommario": "Analisi di fine anno del Digital Health Equity Lab: FSE consultato dall’1,2% in Basilicata e dal 64,1% in Veneto La sanità digitale ha centrato i principali obiettivi del PNRR. È aumentata la maturità digitale di 281 dipartimenti di…",
-      "fonte": "Nurse Times"
-    },
-    {
-      "titolo": "Scudo penale: se un infermiere sbaglia, è irresponsabile. E se sbaglia chi governa?",
-      "link": "https://nursetimes.org/scudo-penale-se-un-infermiere-sbaglia-e-irresponsabile-e-se-sbaglia-chi-governa",
-      "data": "2026-12-23T17:00:00.000Z",
-      "sommario": "La sanità italiana ha un santo patrono: San Silvestro. Ogni dicembre, mentre nelle case si mettono in fresco le bottiglie, la politica tira fuori dal cassetto il Milleproroghe, il decreto che sposta in avanti ciò che non ha avuto il…",
       "fonte": "Nurse Times"
     }
   ]
