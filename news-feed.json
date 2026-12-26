@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-26T01:16:49.350Z",
+  "aggiornato": "2026-12-26T10:13:34.013Z",
   "fonti": [
     {
       "nome": "Nurse Times",
@@ -11,6 +11,20 @@
     }
   ],
   "voci": [
+    {
+      "titolo": "Screening cervicale, nuove linee guida: test HPV anche dai 25 anni",
+      "link": "https://nursetimes.org/screening-cervicale-test-hpv-25-anni-linee-guida",
+      "data": "2026-12-26T09:34:00.000Z",
+      "sommario": "Il documento pubblicato nel SNLG distingue le indicazioni per età e vaccinazione e raccomanda il passaggio dalla citologia al test HPV. Il test HPV diventa l’esame raccomandato anche per lo screening cervicale delle donne non vaccinate…",
+      "fonte": "Nurse Times"
+    },
+    {
+      "titolo": "Medicazioni alla clorexidina nei bambini: cosa dice il nuovo trial",
+      "link": "https://nursetimes.org/medicazioni-clorexidina-bambini-trial",
+      "data": "2026-12-26T08:20:00.000Z",
+      "sommario": "In oncologia pediatrica osservati meno episodi infettivi, ma il campione ridotto impone cautela e non cambia le raccomandazioni. Le medicazioni alla clorexidina mostrano un segnale favorevole nella prevenzione delle infezioni associate al…",
+      "fonte": "Nurse Times"
+    },
     {
       "titolo": "Manovra al Senato, le voci scritte per gli infermieri. Pronto soccorso, precari e buoni pasto ci sono, il piano di assunzioni no",
       "link": "https://nursetimes.org/manovra-al-senato-le-voci-scritte-per-gli-infermieri-pronto-soccorso-precari-e-buoni-pasto-ci-sono-il-piano-di-assunzioni-no",
@@ -65,20 +79,6 @@
       "link": "https://nursetimes.org/legge-caregiver-familiari-tutele-lavorative-2026",
       "data": "2026-12-24T11:05:25.000Z",
       "sommario": "Il Senato approva il provvedimento che introduce riconoscimento INPS, agevolazioni lavorative e sostegno economico. Il Senato ha approvato definitivamente, il 23 dicembre 2026, il disegno di legge n. 2063 sul riconoscimento e la tutela…",
-      "fonte": "Nurse Times"
-    },
-    {
-      "titolo": "Ferite croniche e biofilm: studio su 236 lesioni trattate con idrofibra",
-      "link": "https://nursetimes.org/biofilm-ferite-croniche-medicazioni-idrofibra-argento",
-      "data": "2026-12-24T09:00:00.000Z",
-      "sommario": "Una coorte latinoamericana valuta un percorso integrato di wound care con medicazione all’argento: chiusura nel 66,5% delle ferite. Un protocollo integrato di wound care comprendente detersione, debridement, gestione dei margini e…",
-      "fonte": "Nurse Times"
-    },
-    {
-      "titolo": "Febbre di Lassa in Nigeria: oltre 1.200 casi e sanitari contagiati",
-      "link": "https://nursetimes.org/febbre-lassa-nigeria-contagi-sanitari-2026",
-      "data": "2026-12-23T19:00:00.000Z",
-      "sommario": "Il rapporto ESCMID del 22 dicembre segnala 283 decessi e la chiusura temporanea di un ospedale per sospetti casi di infezione. La febbre di Lassa continua a rappresentare un’emergenza sanitaria in Nigeria. L’aggiornamento epidemiologico…",
       "fonte": "Nurse Times"
     }
   ]
