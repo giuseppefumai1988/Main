@@ -170,7 +170,12 @@
      legali del N. 2 e DOI che vanno a capo; Book of Abstracts con titoli, segnalibri e testo alternativo.
    · Tolta dalla sitemap la vecchia informativa (documenti/Informativa_Privacy_ANIQRC.pdf). */
 
-var VERSION = 'aniqrc-v59';
+/* v60 (27 dicembre 2026)
+   · VIGIL: carattere definitivo della copertina (vigil-display.woff2) per marchio, sottotitolo e titoli grandi, in
+     vigiljournal.html e nei riquadri della home; Hind resta per il testo. Marchio senza punto rosso.
+     Aggiornati logo-vigil.svg, logo-vigil-512.png, og-journal.png. */
+
+var VERSION = 'aniqrc-v60';
 var CORE = [
   './', 'index.html',
   'osservatorio.html', 'toolkit.html', 'nso.html', 'ricerca.html', 'eventi.html',
@@ -186,7 +191,7 @@ var CORE = [
   'visione.html', 'visione-n2-copertina.jpg', 'visione-n1-copertina.jpg',
   'inter-latin-400-normal.woff2', 'inter-latin-600-normal.woff2',
   'bricolage-grotesque-latin-700-normal.woff2', 'bricolage-grotesque-latin-800-normal.woff2',
-  'vigil-font.css', 'hind-latin-400-normal.woff2', 'hind-latin-500-normal.woff2',
+  'vigil-font.css', 'vigil-display.woff2', 'hind-latin-400-normal.woff2', 'hind-latin-500-normal.woff2',
   'hind-latin-600-normal.woff2', 'hind-latin-700-normal.woff2'
 ];
 /* altri domini che si possono tenere in cache: contenuti che non cambiano */
