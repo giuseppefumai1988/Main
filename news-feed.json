@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-26T17:43:24.225Z",
+  "aggiornato": "2026-12-27T13:31:26.525Z",
   "fonti": [
     {
       "nome": "Nurse Times",
@@ -11,6 +11,34 @@
     }
   ],
   "voci": [
+    {
+      "titolo": "Virus respiratori, 835mila casi in una settimana e 5,5 milioni da inizio stagione: per i reparti il picco è davanti",
+      "link": "https://nursetimes.org/virus-respiratori-835mila-casi-in-una-settimana-e-55-milioni-da-inizio-stagione-per-i-reparti-il-picco-e-davanti",
+      "data": "2026-12-27T09:36:00.000Z",
+      "sommario": "Il bollettino RespiVirNet dell’Istituto superiore di sanità segnala un’incidenza di 14,68 casi ogni mille assistiti. L’influenza da H1N1 domina, il vaccino protegge in modo parziale. I numeri della settimana 14-20 dicembre Nella settimana…",
+      "fonte": "Nurse Times"
+    },
+    {
+      "titolo": "Ustioni infette, uno spray a base di peptidi migliora la guarigione",
+      "link": "https://nursetimes.org/ustioni-infette-spray-peptidi-antimicrobici-pl5",
+      "data": "2026-12-27T09:25:00.000Z",
+      "sommario": "Il trial randomizzato di fase IIIb condotto in 23 centri cinesi ha valutato il trattamento sperimentale PL-5 in 348 adulti. Uno spray topico sperimentale a base di peptidi antimicrobici, denominato PL-5, ha ottenuto risultati favorevoli…",
+      "fonte": "Nurse Times"
+    },
+    {
+      "titolo": "PICC neonatali e infezioni: il lavoro di squadra sotto esame",
+      "link": "https://nursetimes.org/picc-neonatali-infezioni-lavoro-squadra",
+      "data": "2026-12-27T08:27:00.000Z",
+      "sommario": "Un progetto su 120 neonati suggerisce benefici organizzativi, ma le incongruenze nei risultati richiedono una lettura prudente. Un programma multidisciplinare per la gestione dei PICC neonatali è stato associato a meno infezioni ematiche…",
+      "fonte": "Nurse Times"
+    },
+    {
+      "titolo": "Inghilterra, gli infermieri votano fino a metà gennaio sull’offerta per le fasce. E l’RCN entra nella consultazione sul contratto dei medici di famiglia",
+      "link": "https://nursetimes.org/inghilterra-gli-infermieri-votano-fino-a-meta-gennaio-sullofferta-per-le-fasce-e-lrcn-entra-nella-consultazione-sul-contratto-dei-medici-di-famiglia",
+      "data": "2026-12-27T07:38:00.000Z",
+      "sommario": "Il Royal College of Nursing consulta gli iscritti sull’offerta finale per la riforma delle bande retributive del NHS. Per la prima volta è anche interlocutore sul contratto della medicina generale. La consultazione sull’offerta L’8…",
+      "fonte": "Nurse Times"
+    },
     {
       "titolo": "Ferite infette, microaghi intelligenti per contrastare il biofilm batterico",
       "link": "https://nursetimes.org/ferite-infette-microaghi-intelligenti-per-contrastare-il-biofilm-batterico",
@@ -51,34 +79,6 @@
       "link": "https://nursetimes.org/wound-care-checklist-infermieristica-ospedale-adi",
       "data": "2026-12-26T11:22:26.000Z",
       "sommario": "Misurazioni, documentazione, medicazione, educazione e rivalutazione: i passaggi chiave per garantire continuità assistenziale. Una checklist assistenziale può favorire la continuità nelle cure delle ferite, soprattutto quando il paziente…",
-      "fonte": "Nurse Times"
-    },
-    {
-      "titolo": "Alzheimer e rette RSA, appello a Mattarella sulla Manovra 2027",
-      "link": "https://nursetimes.org/alzheimer-rette-rsa-manovra-2027-mattarella",
-      "data": "2026-12-26T11:14:07.000Z",
-      "sommario": "La disposizione approvata dalla Camera conferma la copertura del 50% per la lungoassistenza. Le associazioni contestano la retroattività. L’Unione per la promozione sociale ha scritto al presidente della Repubblica Sergio Mattarella per…",
-      "fonte": "Nurse Times"
-    },
-    {
-      "titolo": "Screening cervicale, nuove linee guida: test HPV anche dai 25 anni",
-      "link": "https://nursetimes.org/screening-cervicale-test-hpv-25-anni-linee-guida",
-      "data": "2026-12-26T09:34:00.000Z",
-      "sommario": "Il documento pubblicato nel SNLG distingue le indicazioni per età e vaccinazione e raccomanda il passaggio dalla citologia al test HPV. Il test HPV diventa l’esame raccomandato anche per lo screening cervicale delle donne non vaccinate…",
-      "fonte": "Nurse Times"
-    },
-    {
-      "titolo": "Medicazioni alla clorexidina nei bambini: cosa dice il nuovo trial",
-      "link": "https://nursetimes.org/medicazioni-clorexidina-bambini-trial",
-      "data": "2026-12-26T08:20:00.000Z",
-      "sommario": "In oncologia pediatrica osservati meno episodi infettivi, ma il campione ridotto impone cautela e non cambia le raccomandazioni. Le medicazioni alla clorexidina mostrano un segnale favorevole nella prevenzione delle infezioni associate al…",
-      "fonte": "Nurse Times"
-    },
-    {
-      "titolo": "Manovra al Senato, le voci scritte per gli infermieri. Pronto soccorso, precari e buoni pasto ci sono, il piano di assunzioni no",
-      "link": "https://nursetimes.org/manovra-al-senato-le-voci-scritte-per-gli-infermieri-pronto-soccorso-precari-e-buoni-pasto-ci-sono-il-piano-di-assunzioni-no",
-      "data": "2026-12-25T19:40:00.000Z",
-      "sommario": "La Camera ha approvato la legge di Bilancio 2027 con 210 voti favorevoli e 139 contrari e il testo passa al Senato per il via libera definitivo entro fine anno. Per il personale sanitario ci sono stanziamenti precisi, ma non un piano…",
       "fonte": "Nurse Times"
     }
   ]
