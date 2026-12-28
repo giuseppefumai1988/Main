@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-28T11:46:07.592Z",
+  "aggiornato": "2026-12-28T22:37:04.618Z",
   "fonti": [
     {
       "nome": "Nurse Times",
@@ -12,6 +12,62 @@
   ],
   "voci": [
     {
+      "titolo": "De Palma (Nursing Up) racconta la morte della madre: «La solitudine imposta agli anziani»",
+      "link": "https://nursetimes.org/de-palma-nursing-up-racconta-la-morte-della-madre-la-solitudine-imposta-agli-anziani",
+      "data": "2026-12-28T20:51:58.000Z",
+      "sommario": "«Il diritto di stare accanto a mia madre era scritto su una porta. Ma è rimasto lì». Il toccante racconto di Antonio De Palma, Presidente nazionale Nursing Up. L’appello di De Palma alle istituzioni, alla comunità scientifica e ai media…",
+      "fonte": "Nurse Times"
+    },
+    {
+      "titolo": "Autismo, Consiglio di Stato: “Le terapie ABA sono un diritto. Le Asl devono garantirle”",
+      "link": "https://nursetimes.org/autismo-consiglio-di-stato-le-terapie-aba-sono-un-diritto-le-asl-devono-garantirle",
+      "data": "2026-12-28T18:30:00.000Z",
+      "sommario": "La sentenza n. 9320/2026 ribadisce che gli obblighi dell’Asl sorgono dalla presa in carico del paziente, non dalla diffida di un avvocato. Gli interventi ABA, quando appropriati ai bisogni individuali, devono essere concretamente…",
+      "fonte": "Nurse Times"
+    },
+    {
+      "titolo": "Violenza in sanità: possiamo anticipare il rischio prima che diventi aggressione?",
+      "link": "https://nursetimes.org/violenza-in-sanita-possiamo-anticipare-il-rischio-prima-che-diventi-aggressione",
+      "data": "2026-12-28T17:30:00.000Z",
+      "sommario": "Dalla facilitazione relazionale all’integrazione delle competenze criminologiche nella governance sanitaria. Le recenti aggressioni ai danni del personale sanitario e sociosanitario del Pronto soccorso dell’ospedale del Valdarno…",
+      "fonte": "Nurse Times"
+    },
+    {
+      "titolo": "Sangue intero in elisoccorso: quale vantaggio nel trauma emorragico?",
+      "link": "https://nursetimes.org/sangue-intero-in-elisoccorso-quale-vantaggio-nel-trauma-emorragico",
+      "data": "2026-12-28T16:30:00.000Z",
+      "sommario": "In Italia solo alcune basi di elisoccorso dispongono di emocomponenti a bordo.1,2 Nei servizi che già trasfondono sul territorio, la base e il servizio trasfusionale concordano quali unità imbarcare. Per un paziente con emorragia…",
+      "fonte": "Nurse Times"
+    },
+    {
+      "titolo": "Delirium, i programmi guidati dagli infermieri riducono i casi di oltre un terzo. La meta-analisi su 21 studi",
+      "link": "https://nursetimes.org/delirium-i-programmi-guidati-dagli-infermieri-riducono-i-casi-di-oltre-un-terzo-la-meta-analisi-su-21-studi",
+      "data": "2026-12-28T15:30:00.000Z",
+      "sommario": "Una meta-analisi pubblicata sul Journal of Advanced Nursing mette insieme 21 studi e 6.354 anziani ricoverati. Gli interventi multicomponente coordinati dagli infermieri riducono l’incidenza di delirium, le cadute e la degenza, con…",
+      "fonte": "Nurse Times"
+    },
+    {
+      "titolo": "Il merito di chi può permetterselo",
+      "link": "https://nursetimes.org/il-merito-di-chi-puo-permetterselo",
+      "data": "2026-12-28T14:30:00.000Z",
+      "sommario": "Davide ha trentacinque anni, due figli, un mutuo e una calcolatrice sul tavolo della cucina. È sera, i bambini dormono e lui fa i conti sulla propria carriera. In una colonna scrive quello che vorrebbe diventare: coordinatore, un giorno…",
+      "fonte": "Nurse Times"
+    },
+    {
+      "titolo": "Chi decide il turno di Marco ha mai fatto il turno di Marco?",
+      "link": "https://nursetimes.org/chi-decide-il-turno-di-marco-ha-mai-fatto-il-turno-di-marco",
+      "data": "2026-12-28T13:30:00.000Z",
+      "sommario": "Marco ha ventisei anni di reparto e una schiena che annuncia la pioggia meglio del meteo. Una mattina, a fine turno, trova in bacheca un foglio: da lunedì cambia l’organizzazione delle dimissioni. Nuovi orari, nuovo percorso, nuova scheda…",
+      "fonte": "Nurse Times"
+    },
+    {
+      "titolo": "Infermieri specialisti: sì, ma di cosa?",
+      "link": "https://nursetimes.org/infermieri-specialisti-si-ma-di-cosa",
+      "data": "2026-12-28T12:30:00.000Z",
+      "sommario": "Elena ha trentaquattro anni, lavora in una rianimazione pugliese ed è quella che i colleghi nuovi cercano quando il ventilatore suona e nessuno capisce perché. Quest’autunno ha deciso di mettere un titolo sotto quello che fa da dieci anni…",
+      "fonte": "Nurse Times"
+    },
+    {
       "titolo": "Opi Milano, Lodi, Monza e Brianza: Rosario Caruso e la sfida di una nuova governance ordinistica",
       "link": "https://nursetimes.org/opi-milano-lodi-monza-e-brianza-rosario-caruso-e-la-sfida-di-una-nuova-governance-ordinistica",
       "data": "2026-12-28T11:30:00.000Z",
@@ -23,62 +79,6 @@
       "link": "https://nursetimes.org/trentino-via-libera-al-sostegno-di-2-000-euro-per-chi-si-forma-come-oss",
       "data": "2026-12-28T10:00:00.000Z",
       "sommario": "Fissati i criteri per l’accesso agli incentivi. Stanziati 2,67 milioni di euro. Un sostegno concreto di 2.000 euro per chi sceglie di formarsi come operatore socio-sanitario (oss) in Trentino, con l’obiettivo di rafforzare la presenza di…",
-      "fonte": "Nurse Times"
-    },
-    {
-      "titolo": "Intelligenza artificiale, in California si chiude senza accordo lo sciopero degli infermieri di Kaiser Permanente. Ora la disputa è sul rientro",
-      "link": "https://nursetimes.org/intelligenza-artificiale-in-california-si-chiude-senza-accordo-lo-sciopero-degli-infermieri-di-kaiser-permanente-ora-la-disputa-e-sul-rientro",
-      "data": "2026-12-28T08:30:00.000Z",
-      "sommario": "Mercoledì 23 dicembre circa 25mila infermieri e nurse practitioner di Kaiser Permanente, in California, hanno concluso, senza un’intesa sul contratto, le 48 ore di sciopero. Il sindacato organizzatore chiede il diritto di rifiutare…",
-      "fonte": "Nurse Times"
-    },
-    {
-      "titolo": "Manovra, il Senato chiude entro il 31 dicembre. Per gli infermieri la partita si sposta a gennaio",
-      "link": "https://nursetimes.org/manovra-il-senato-chiude-entro-il-31-dicembre-per-gli-infermieri-la-partita-si-sposta-a-gennaio",
-      "data": "2026-12-28T07:30:00.000Z",
-      "sommario": "La Legge di Bilancio 2027 arriva al Senato con un calendario serrato: voto finale atteso il 29 dicembre, seduta di riserva il 30. Nel testo non ci sono quote vincolate per l’indennità di specificità degli infermieri. Le date che incidono…",
-      "fonte": "Nurse Times"
-    },
-    {
-      "titolo": "Virus respiratori, 835mila casi in una settimana e 5,5 milioni da inizio stagione: per i reparti il picco è davanti",
-      "link": "https://nursetimes.org/virus-respiratori-835mila-casi-in-una-settimana-e-55-milioni-da-inizio-stagione-per-i-reparti-il-picco-e-davanti",
-      "data": "2026-12-27T09:36:00.000Z",
-      "sommario": "Il bollettino RespiVirNet dell’Istituto superiore di sanità segnala un’incidenza di 14,68 casi ogni mille assistiti. L’influenza da H1N1 domina, il vaccino protegge in modo parziale. I numeri della settimana 14-20 dicembre Nella settimana…",
-      "fonte": "Nurse Times"
-    },
-    {
-      "titolo": "Ustioni infette, uno spray a base di peptidi migliora la guarigione",
-      "link": "https://nursetimes.org/ustioni-infette-spray-peptidi-antimicrobici-pl5",
-      "data": "2026-12-27T09:25:00.000Z",
-      "sommario": "Il trial randomizzato di fase IIIb condotto in 23 centri cinesi ha valutato il trattamento sperimentale PL-5 in 348 adulti. Uno spray topico sperimentale a base di peptidi antimicrobici, denominato PL-5, ha ottenuto risultati favorevoli…",
-      "fonte": "Nurse Times"
-    },
-    {
-      "titolo": "PICC neonatali e infezioni: il lavoro di squadra sotto esame",
-      "link": "https://nursetimes.org/picc-neonatali-infezioni-lavoro-squadra",
-      "data": "2026-12-27T08:27:00.000Z",
-      "sommario": "Un progetto su 120 neonati suggerisce benefici organizzativi, ma le incongruenze nei risultati richiedono una lettura prudente. Un programma multidisciplinare per la gestione dei PICC neonatali è stato associato a meno infezioni ematiche…",
-      "fonte": "Nurse Times"
-    },
-    {
-      "titolo": "Inghilterra, gli infermieri votano fino a metà gennaio sull’offerta per le fasce. E l’RCN entra nella consultazione sul contratto dei medici di famiglia",
-      "link": "https://nursetimes.org/inghilterra-gli-infermieri-votano-fino-a-meta-gennaio-sullofferta-per-le-fasce-e-lrcn-entra-nella-consultazione-sul-contratto-dei-medici-di-famiglia",
-      "data": "2026-12-27T07:38:00.000Z",
-      "sommario": "Il Royal College of Nursing consulta gli iscritti sull’offerta finale per la riforma delle bande retributive del NHS. Per la prima volta è anche interlocutore sul contratto della medicina generale. La consultazione sull’offerta L’8…",
-      "fonte": "Nurse Times"
-    },
-    {
-      "titolo": "Ferite infette, microaghi intelligenti per contrastare il biofilm batterico",
-      "link": "https://nursetimes.org/ferite-infette-microaghi-intelligenti-per-contrastare-il-biofilm-batterico",
-      "data": "2026-12-26T17:26:00.000Z",
-      "sommario": "Uno studio preclinico australiano valuta un dispositivo dissolvibile che segnala variazioni del pH e rilascia argento. Una medicazione sperimentale con microaghi dissolvibili potrebbe offrire un nuovo approccio al trattamento delle ferite…",
-      "fonte": "Nurse Times"
-    },
-    {
-      "titolo": "Giappone, gli infermieri chiedono più risorse per aumentare gli stipendi",
-      "link": "https://nursetimes.org/giappone-stipendi-infermieri-aumenti-risorse",
-      "data": "2026-12-26T16:00:00.000Z",
-      "sommario": "Le associazioni sollecitano Salute e Finanze: retribuzioni insufficienti e difficoltà di reclutamento nell’assistenza domiciliare. La Japanese Nursing Association (JNA) e la Japanese Nursing Federation chiedono al Governo giapponese…",
       "fonte": "Nurse Times"
     }
   ]
