@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-27T13:31:26.525Z",
+  "aggiornato": "2026-12-28T11:46:07.592Z",
   "fonti": [
     {
       "nome": "Nurse Times",
@@ -11,6 +11,34 @@
     }
   ],
   "voci": [
+    {
+      "titolo": "Opi Milano, Lodi, Monza e Brianza: Rosario Caruso e la sfida di una nuova governance ordinistica",
+      "link": "https://nursetimes.org/opi-milano-lodi-monza-e-brianza-rosario-caruso-e-la-sfida-di-una-nuova-governance-ordinistica",
+      "data": "2026-12-28T11:30:00.000Z",
+      "sommario": "Intervista al nuovo presidente dell’Ordine, eletto con la lista VALORE. Con la vittoria della lista VALORE e l’elezione del professor Rosario Caruso alla poresidenza di Opi Milano, Lodi, Monza e Brianza si apre un nuovo capitolo nella…",
+      "fonte": "Nurse Times"
+    },
+    {
+      "titolo": "Trentino, via libera al sostegno di 2.000 euro per chi si forma come oss",
+      "link": "https://nursetimes.org/trentino-via-libera-al-sostegno-di-2-000-euro-per-chi-si-forma-come-oss",
+      "data": "2026-12-28T10:00:00.000Z",
+      "sommario": "Fissati i criteri per l’accesso agli incentivi. Stanziati 2,67 milioni di euro. Un sostegno concreto di 2.000 euro per chi sceglie di formarsi come operatore socio-sanitario (oss) in Trentino, con l’obiettivo di rafforzare la presenza di…",
+      "fonte": "Nurse Times"
+    },
+    {
+      "titolo": "Intelligenza artificiale, in California si chiude senza accordo lo sciopero degli infermieri di Kaiser Permanente. Ora la disputa è sul rientro",
+      "link": "https://nursetimes.org/intelligenza-artificiale-in-california-si-chiude-senza-accordo-lo-sciopero-degli-infermieri-di-kaiser-permanente-ora-la-disputa-e-sul-rientro",
+      "data": "2026-12-28T08:30:00.000Z",
+      "sommario": "Mercoledì 23 dicembre circa 25mila infermieri e nurse practitioner di Kaiser Permanente, in California, hanno concluso, senza un’intesa sul contratto, le 48 ore di sciopero. Il sindacato organizzatore chiede il diritto di rifiutare…",
+      "fonte": "Nurse Times"
+    },
+    {
+      "titolo": "Manovra, il Senato chiude entro il 31 dicembre. Per gli infermieri la partita si sposta a gennaio",
+      "link": "https://nursetimes.org/manovra-il-senato-chiude-entro-il-31-dicembre-per-gli-infermieri-la-partita-si-sposta-a-gennaio",
+      "data": "2026-12-28T07:30:00.000Z",
+      "sommario": "La Legge di Bilancio 2027 arriva al Senato con un calendario serrato: voto finale atteso il 29 dicembre, seduta di riserva il 30. Nel testo non ci sono quote vincolate per l’indennità di specificità degli infermieri. Le date che incidono…",
+      "fonte": "Nurse Times"
+    },
     {
       "titolo": "Virus respiratori, 835mila casi in una settimana e 5,5 milioni da inizio stagione: per i reparti il picco è davanti",
       "link": "https://nursetimes.org/virus-respiratori-835mila-casi-in-una-settimana-e-55-milioni-da-inizio-stagione-per-i-reparti-il-picco-e-davanti",
@@ -51,34 +79,6 @@
       "link": "https://nursetimes.org/giappone-stipendi-infermieri-aumenti-risorse",
       "data": "2026-12-26T16:00:00.000Z",
       "sommario": "Le associazioni sollecitano Salute e Finanze: retribuzioni insufficienti e difficoltà di reclutamento nell’assistenza domiciliare. La Japanese Nursing Association (JNA) e la Japanese Nursing Federation chiedono al Governo giapponese…",
-      "fonte": "Nurse Times"
-    },
-    {
-      "titolo": "Fondo sanitario 2026, via libera al riparto: 143 miliardi alle Regioni e 1,1 miliardi per aggiornare le tariffe",
-      "link": "https://nursetimes.org/fondo-sanitario-2026-via-libera-al-riparto-143-miliardi-alle-regioni-e-11-miliardi-per-aggiornare-le-tariffe",
-      "data": "2026-12-26T13:35:00.000Z",
-      "sommario": "Il Cipess sblocca la ripartizione del Fondo sanitario nazionale 2026. Le risorse vincolate alle tariffe sono chiare, quelle per il personale restano affidate alla manovra in discussione al Senato. Che cosa è stato sbloccato Il riparto del…",
-      "fonte": "Nurse Times"
-    },
-    {
-      "titolo": "Natale in ospedale, sette reparti di Medicina interna su dieci con più lavoro. E l’influenza non ha ancora toccato il picco",
-      "link": "https://nursetimes.org/natale-in-ospedale-sette-reparti-di-medicina-interna-su-dieci-con-piu-lavoro-e-linfluenza-non-ha-ancora-toccato-il-picco",
-      "data": "2026-12-26T11:58:28.000Z",
-      "sommario": "Un’indagine della Fadoi su oltre 400 unità operative di 19 Regioni descrive reparti sotto pressione tra il 20 dicembre e il 6 gennaio. Il campione è composto da medici internisti, ma ricoveri complessi, riposi e vaccinazioni riguardano…",
-      "fonte": "Nurse Times"
-    },
-    {
-      "titolo": "Infermieri nel FSE: il digitale deve restituire tempo alla cura",
-      "link": "https://nursetimes.org/infermieri-fse-digitale-tempo-cura",
-      "data": "2026-12-26T11:28:35.000Z",
-      "sommario": "L’impegno sullo standard nazionale apre una possibilità: rendere visibile l’assistenza, ridurre duplicazioni e riconoscere competenze. Editoriale del 26 dicembre 2026 Il 24 dicembre la FNOPI ha annunciato l’accoglimento, alla Camera…",
-      "fonte": "Nurse Times"
-    },
-    {
-      "titolo": "Wound Care, checklist infermieristica per ferite in ospedale e in ADI",
-      "link": "https://nursetimes.org/wound-care-checklist-infermieristica-ospedale-adi",
-      "data": "2026-12-26T11:22:26.000Z",
-      "sommario": "Misurazioni, documentazione, medicazione, educazione e rivalutazione: i passaggi chiave per garantire continuità assistenziale. Una checklist assistenziale può favorire la continuità nelle cure delle ferite, soprattutto quando il paziente…",
       "fonte": "Nurse Times"
     }
   ]
