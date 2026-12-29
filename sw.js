@@ -175,7 +175,10 @@
      vigiljournal.html e nei riquadri della home; Hind resta per il testo. Marchio senza punto rosso.
      Aggiornati logo-vigil.svg, logo-vigil-512.png, og-journal.png. */
 
-var VERSION = 'aniqrc-v60';
+/* v62 (29 dicembre 2026)
+   · VIGIL: più spazio tra lettere e parole nel sottotitolo e nei titoli della pagina del Journal (vigil-font.css). */
+
+var VERSION = 'aniqrc-v62';
 var CORE = [
   './', 'index.html',
   'osservatorio.html', 'toolkit.html', 'nso.html', 'ricerca.html', 'eventi.html',
