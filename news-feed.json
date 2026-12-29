@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-29T17:22:07.041Z",
+  "aggiornato": "2026-12-29T23:44:51.976Z",
   "fonti": [
     {
       "nome": "Nurse Times",
@@ -11,6 +11,20 @@
     }
   ],
   "voci": [
+    {
+      "titolo": "Alzheimer: diagnosi precisa al 93% con nuovo test del sangue",
+      "link": "https://nursetimes.org/alzheimer-diagnosi-precisa-al-93-con-nuovo-test-del-sangue",
+      "data": "2026-12-29T18:00:00.000Z",
+      "sommario": "Scoprire l’Alzheimer da una goccia di sangue. È la promessa di PrecivityAD2, test sviluppato dalla C2N Diagnostics, società di St. Louis, spin-off della Washington University (WashU). Il test, approvato in agosto dalla Food and Drug…",
+      "fonte": "Nurse Times"
+    },
+    {
+      "titolo": "Firenze, muore dopo una rissa: indagate un medico e un’infermiera",
+      "link": "https://nursetimes.org/firenze-morte-pelagatti-medico-infermiera-indagate",
+      "data": "2026-12-29T17:23:33.000Z",
+      "sommario": "L’inchiesta sulla morte del 36enne Massimiliano Pelagatti si concentra sui farmaci somministrati durante i soccorsi. La Procura di Firenze ha iscritto un medico e un’infermiera nel registro degli indagati per la morte di Massimiliano…",
+      "fonte": "Nurse Times"
+    },
     {
       "titolo": "Corso Ecm (7 crediti) Fad gratuito per infermieri: “Infiammazione cronica di basso grado ed endotossiemia metabolica”",
       "link": "https://nursetimes.org/corso-ecm-7-crediti-fad-gratuito-per-infermieri-infiammazione-cronica-di-basso-grado-ed-endotossiemia-metabolica",
@@ -65,20 +79,6 @@
       "link": "https://nursetimes.org/manovra-2027-quasi-29-miliardi-alla-sanita-le-misure-per-gli-infermieri",
       "data": "2026-12-29T07:30:00.000Z",
       "sommario": "Indennità di pronto soccorso, prestazioni aggiuntive e buoni pasto: ecco gli stanziamenti previsti dal testo all’esame del Senato. La Manovra 2027 entra nella fase conclusiva dell’iter parlamentare con un incremento del finanziamento…",
-      "fonte": "Nurse Times"
-    },
-    {
-      "titolo": "De Palma (Nursing Up) racconta la morte della madre: «La solitudine imposta agli anziani»",
-      "link": "https://nursetimes.org/de-palma-nursing-up-racconta-la-morte-della-madre-la-solitudine-imposta-agli-anziani",
-      "data": "2026-12-28T20:51:58.000Z",
-      "sommario": "«Il diritto di stare accanto a mia madre era scritto su una porta. Ma è rimasto lì». Il toccante racconto di Antonio De Palma, Presidente nazionale Nursing Up. L’appello di De Palma alle istituzioni, alla comunità scientifica e ai media…",
-      "fonte": "Nurse Times"
-    },
-    {
-      "titolo": "Autismo, Consiglio di Stato: “Le terapie ABA sono un diritto. Le Asl devono garantirle”",
-      "link": "https://nursetimes.org/autismo-consiglio-di-stato-le-terapie-aba-sono-un-diritto-le-asl-devono-garantirle",
-      "data": "2026-12-28T18:30:00.000Z",
-      "sommario": "La sentenza n. 9320/2026 ribadisce che gli obblighi dell’Asl sorgono dalla presa in carico del paziente, non dalla diffida di un avvocato. Gli interventi ABA, quando appropriati ai bisogni individuali, devono essere concretamente…",
       "fonte": "Nurse Times"
     }
   ]
