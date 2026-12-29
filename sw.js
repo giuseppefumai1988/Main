@@ -178,7 +178,12 @@
 /* v62 (29 dicembre 2026)
    · VIGIL: più spazio tra lettere e parole nel sottotitolo e nei titoli della pagina del Journal (vigil-font.css). */
 
-var VERSION = 'aniqrc-v62';
+/* v63 (29 dicembre 2026)
+   · VIGIL: sottotitolo e titoli grandi della pagina del Journal in Instrument Serif (vigil-font.css, instrument-serif-*.woff2);
+     il marchio VIGIL resta nel carattere della copertina. Stesso carattere nel titolo del journal in home;
+     og-journal.png aggiornata. */
+
+var VERSION = 'aniqrc-v63';
 var CORE = [
   './', 'index.html',
   'osservatorio.html', 'toolkit.html', 'nso.html', 'ricerca.html', 'eventi.html',
@@ -194,7 +199,7 @@ var CORE = [
   'visione.html', 'visione-n2-copertina.jpg', 'visione-n1-copertina.jpg',
   'inter-latin-400-normal.woff2', 'inter-latin-600-normal.woff2',
   'bricolage-grotesque-latin-700-normal.woff2', 'bricolage-grotesque-latin-800-normal.woff2',
-  'vigil-font.css', 'vigil-display.woff2', 'hind-latin-400-normal.woff2', 'hind-latin-500-normal.woff2',
+  'vigil-font.css', 'vigil-display.woff2', 'instrument-serif-latin-400-normal.woff2', 'instrument-serif-latin-ext-400-normal.woff2', 'hind-latin-400-normal.woff2', 'hind-latin-500-normal.woff2',
   'hind-latin-600-normal.woff2', 'hind-latin-700-normal.woff2'
 ];
 /* altri domini che si possono tenere in cache: contenuti che non cambiano */
