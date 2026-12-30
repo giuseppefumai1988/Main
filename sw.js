@@ -183,7 +183,10 @@
      il marchio VIGIL resta nel carattere della copertina. Stesso carattere nel titolo del journal in home;
      og-journal.png aggiornata. */
 
-var VERSION = 'aniqrc-v63';
+/* v64 (30 dicembre 2026)
+   · VIGIL: Camila Cristina Rodrigues tra gli Associate Editors (vigiljournal.html). */
+
+var VERSION = 'aniqrc-v64';
 var CORE = [
   './', 'index.html',
   'osservatorio.html', 'toolkit.html', 'nso.html', 'ricerca.html', 'eventi.html',
