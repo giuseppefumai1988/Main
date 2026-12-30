@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-30T17:06:18.315Z",
+  "aggiornato": "2026-12-30T23:42:58.065Z",
   "fonti": [
     {
       "nome": "Nurse Times",
@@ -11,6 +11,20 @@
     }
   ],
   "voci": [
+    {
+      "titolo": "Botti di Capodanno, UNICEF e OPI Napoli: proteggiamo i bambini",
+      "link": "https://nursetimes.org/botti-capodanno-bambini-unicef-opi-napoli",
+      "data": "2026-12-30T20:00:00.000Z",
+      "sommario": "La campagna di prevenzione richiama l’attenzione sui rischi di ustioni, lesioni permanenti e complicanze respiratorie nei minori. UNICEF Campania e l’Ordine delle Professioni Infermieristiche (OPI) di Napoli lanciano la campagna «Senza i…",
+      "fonte": "Nurse Times"
+    },
+    {
+      "titolo": "Il cuore si protegge anche ai fornelli: più piatti cucinati e meno cibi pronti riducono il rischio cardiovascolare del 39% in 10 anni",
+      "link": "https://nursetimes.org/il-cuore-si-protegge-anche-ai-fornelli-piu-piatti-cucinati-e-meno-cibi-pronti-riducono-il-rischio-cardiovascolare-del-39-in-10-anni",
+      "data": "2026-12-30T18:00:00.000Z",
+      "sommario": "La prevenzione cardiovascolare può cominciare anche in cucina, proprio durante le feste. Non solo scegliendo cosa mangiare, ma recuperando la possibilità di preparare direttamente i propri pasti, decidendo ingredienti, condimenti…",
+      "fonte": "Nurse Times"
+    },
     {
       "titolo": "Rischio cardiovascolare: le ricerche da tenere d’occhio nel 2027",
       "link": "https://nursetimes.org/rischio-cardiovascolare-le-ricerche-da-tenere-docchio-nel-2027",
@@ -65,20 +79,6 @@
       "link": "https://nursetimes.org/polistena-reggio-calabria-aggredi-infermiere-in-pronto-soccorso-cassazione-difetto-di-imputabilita-per-sofferenza-acuta",
       "data": "2026-12-30T09:00:00.000Z",
       "sommario": "La Corte di Cassazione ha annullato senza rinvio la decisione del gup di Palmi (Reggio Calabria) che dichiarava la non punibilità per particolare tenuità del fatto nei confronti di un operaio di Taurianova, accusato di avere aggredito un…",
-      "fonte": "Nurse Times"
-    },
-    {
-      "titolo": "Sardegna, gli oss piantano le tende sotto la Regione per chiedere la stabilizzazione. USB: “Pronti anche a incatenarci”",
-      "link": "https://nursetimes.org/sardegna-gli-oss-piantano-le-tende-sotto-la-regione-per-chiedere-la-stabilizzazione-usb-pronti-anche-a-incatenarci",
-      "data": "2026-12-30T08:00:00.000Z",
-      "sommario": "Pronti a trascorrere il Capodanno al freddo, nelle tende, sotto il Consiglio regionale della Sardegna. Gli operatori socio-sanitari (oss) sono tornati a protestare a Cagliari per chiedere la stabilizzazione, dando vita a un presidio a…",
-      "fonte": "Nurse Times"
-    },
-    {
-      "titolo": "Manovra 2027: sfumano i 500 milioni per gli stipendi di infermieri, medici e oss",
-      "link": "https://nursetimes.org/manovra-2027-sfumano-i-500-milioni-per-gli-stipendi-di-infermieri-medici-e-oss",
-      "data": "2026-12-30T07:00:00.000Z",
-      "sommario": "Precluso al Senato l’emendamento Lombardo, che proponeva un fondo strutturale per medici, infermieri, assistenti infermieri e oss. La Manovra 2027 non recepisce la proposta di istituire un fondo strutturale da 500 milioni di euro annui…",
       "fonte": "Nurse Times"
     }
   ]
