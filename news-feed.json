@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2027-01-01T17:33:05.831Z",
+  "aggiornato": "2027-01-02T16:23:02.304Z",
   "fonti": [
     {
       "nome": "Nurse Times",
@@ -11,6 +11,55 @@
     }
   ],
   "voci": [
+    {
+      "titolo": "Morbillo negli Stati Uniti, 2.068 casi e 476 ricoveri in Pennsylvania",
+      "link": "https://nursetimes.org/morbillo-stati-uniti-pennsylvania-casi-ricoveri",
+      "data": "2027-01-02T14:00:00.000Z",
+      "sommario": "Il Dipartimento della Salute conferma 11 decessi e rafforza le campagne vaccinali nelle comunità interessate dall’epidemia. Sono 2.068 i casi confermati di morbillo registrati in Pennsylvania nel 2026, distribuiti in 47 contee. Il…",
+      "fonte": "Nurse Times"
+    },
+    {
+      "titolo": "Ottawa, infermiera uccisa sul lavoro in un centro di salute mentale: il Canada torna a discutere di sicurezza",
+      "link": "https://nursetimes.org/ottawa-infermiera-uccisa-in-un-centro-di-salute-mentale",
+      "data": "2027-01-02T12:50:11.000Z",
+      "sommario": "Martedì 29 dicembre, al Royal Ottawa Mental Health Centre, una infermiera di 42 anni è stata accoltellata ed è morta. Un paziente di 45 anni è stato accusato di omicidio di secondo grado. L’ONA ricorda di aver chiesto da tempo misure più…",
+      "fonte": "Nurse Times"
+    },
+    {
+      "titolo": "Manovra 2027: meno attese, senza consumare il lavoro degli infermieri",
+      "link": "https://nursetimes.org/manovra-2027-meno-attese-senza-consumare-il-lavoro-degli-infermieri",
+      "data": "2027-01-02T12:45:00.000Z",
+      "sommario": "Le risorse per le prestazioni aggiuntive possono aiutare i pazienti. Servono però organici adeguati, riposi e stipendi dignitosi. La manovra 2027 è legge: il provvedimento del 30 dicembre 2026, n. 242, pubblicato in Gazzetta Ufficiale, è…",
+      "fonte": "Nurse Times"
+    },
+    {
+      "titolo": "Infezioni respiratorie, 832mila casi in sette giorni: aumentano i ricoveri",
+      "link": "https://nursetimes.org/infezioni-respiratorie-832mila-casi-ricoveri-italia",
+      "data": "2027-01-02T12:12:46.000Z",
+      "sommario": "Il monitoraggio dell’ISS registra una lieve flessione dei contagi, mentre cresce la pressione sui servizi ospedalieri. Circa 832mila nuovi casi di infezioni respiratorie acute in Italia nella settimana dal 21 al 27 dicembre 2026, per un…",
+      "fonte": "Nurse Times"
+    },
+    {
+      "titolo": "Mensa e buoni pasto in sanità: la legge di bilancio è in Gazzetta e la decisione passa alle aziende",
+      "link": "https://nursetimes.org/mensa-e-buoni-pasto-in-sanita-la-legge-di-bilancio-e-in-gazzetta-e-la-decisione-passa-alle-aziende",
+      "data": "2027-01-02T11:46:37.000Z",
+      "sommario": "La Legge 242/2026 è stata pubblicata il 30 dicembre e dal 1° gennaio 2027 è in vigore. Sulla mensa del personale sanitario le norme riportate dalla stampa specializzata stabiliscono regole nazionali minime e rimandano agli atti di ogni…",
+      "fonte": "Nurse Times"
+    },
+    {
+      "titolo": "Sanità, svolta nel Milleproroghe: il SSN potrà richiamare anche i pensionati",
+      "link": "https://nursetimes.org/milleproroghe-2027-infermieri-medici-oss",
+      "data": "2027-01-02T11:30:32.000Z",
+      "sommario": "Incarichi autonomi anche ai pensionati fino al 2029, scudo penale e nuove deroghe per il personale delle aziende sanitarie. Le aziende sanitarie potranno conferire incarichi di lavoro autonomo anche a infermieri, medici, OSS e altri…",
+      "fonte": "Nurse Times"
+    },
+    {
+      "titolo": "Valutazione delle ferite: priorità per lesioni da pressione e ulcere",
+      "link": "https://nursetimes.org/valutazione-ferite-lesioni-pressione-piede-diabetico-ulcere",
+      "data": "2027-01-02T09:23:00.000Z",
+      "sommario": "Dalla perfusione allo scarico pressorio, le linee guida indicano interventi differenti secondo l’origine della lesione e il rischio clinico. Una valutazione efficace delle ferite richiede l’identificazione della causa della lesione, non…",
+      "fonte": "Nurse Times"
+    },
     {
       "titolo": "Primo gennaio 2027: cosa è già scritto in legge per gli infermieri e cosa si decide lunedì all’Aran",
       "link": "https://nursetimes.org/primo-gennaio-2027-cosa-e-gia-scritto-in-legge-per-gli-infermieri-e-cosa-si-decide-lunedi-allaran",
@@ -30,55 +79,6 @@
       "link": "https://nursetimes.org/torino-tre-aggressioni-in-tre-giorni-i-sindacati-chiedono-vigilanza-h24-e-una-nuova-valutazione-del-rischio",
       "data": "2027-01-01T12:18:44.000Z",
       "sommario": "Tra il 28 e il 29 dicembre sono stati colpiti due infermieri e un operatore in tre reparti torinesi. Nursing Up chiede all’Asl Città di Torino un incontro urgente. Il nodo resta sempre lo stesso: prevenire costa meno che medicare. L’anno…",
-      "fonte": "Nurse Times"
-    },
-    {
-      "titolo": "Ferite complesse, matrice biodegradabile dopo la pressione negativa",
-      "link": "https://nursetimes.org/ferite-complesse-matrice-biodegradabile-pressione-negativa",
-      "data": "2027-01-01T09:24:00.000Z",
-      "sommario": "Una serie di casi su 20 pazienti esplora una strategia ricostruttiva per lesioni che non hanno risposto adeguatamente alla NPWT. Una matrice sintetica biodegradabile temporanea potrebbe rappresentare un’opzione ricostruttiva per alcune…",
-      "fonte": "Nurse Times"
-    },
-    {
-      "titolo": "Manovra 2027, vaccino HPV gratuito per donne e uomini prima dei 30 anni",
-      "link": "https://nursetimes.org/manovra-2027-vaccino-hpv-gratuito-per-donne-e-uomini-prima-dei-30-anni",
-      "data": "2026-12-31T15:22:00.000Z",
-      "sommario": "L’offerta attiva del SSN viene estesa a chi non ha completato il ciclo vaccinale, secondo il Piano nazionale di prevenzione. La Manovra 2027 estende l’offerta attiva e gratuita della vaccinazione contro il papillomavirus umano (HPV) alle…",
-      "fonte": "Nurse Times"
-    },
-    {
-      "titolo": "Stabilizzazione precari SSN 2027: requisiti per infermieri, OSS e medici",
-      "link": "https://nursetimes.org/stabilizzazione-precari-ssn-2027-requisiti-infermieri-oss",
-      "data": "2026-12-31T09:37:00.000Z",
-      "sommario": "La Manovra proroga fino al 31 dicembre 2027 il percorso speciale: necessari almeno 18 mesi di servizio e specifiche condizioni. Un altro anno per stabilizzare il personale precario del Servizio sanitario nazionale. La legge di Bilancio…",
-      "fonte": "Nurse Times"
-    },
-    {
-      "titolo": "Ferite infette, riconoscere i segni e distinguere la colonizzazione",
-      "link": "https://nursetimes.org/ferite-infette-riconoscimento-colonizzazione-infezione",
-      "data": "2026-12-31T09:25:00.000Z",
-      "sommario": "Il continuum dell’infezione aiuta i professionisti a interpretare i sintomi locali, documentare i cambiamenti e attivare il percorso. Una ferita colonizzata da batteri non è necessariamente infetta. Distinguere le due condizioni…",
-      "fonte": "Nurse Times"
-    },
-    {
-      "titolo": "Manovra 2027, i 500 milioni ci sono ma non sono vincolati agli stipendi",
-      "link": "https://nursetimes.org/manovra-2027-stipendi-infermieri-regioni",
-      "data": "2026-12-31T07:43:00.000Z",
-      "sommario": "Il testo definitivo assegna nuove risorse alle Regioni, senza prevedere uno stanziamento specifico per la specificità infermieristica. La Manovra 2027, approvata definitivamente dal Senato il 29 dicembre, conferma lo stanziamento di 500…",
-      "fonte": "Nurse Times"
-    },
-    {
-      "titolo": "Botti di Capodanno, UNICEF e OPI Napoli: proteggiamo i bambini",
-      "link": "https://nursetimes.org/botti-capodanno-bambini-unicef-opi-napoli",
-      "data": "2026-12-30T20:00:00.000Z",
-      "sommario": "La campagna di prevenzione richiama l’attenzione sui rischi di ustioni, lesioni permanenti e complicanze respiratorie nei minori. UNICEF Campania e l’Ordine delle Professioni Infermieristiche (OPI) di Napoli lanciano la campagna «Senza i…",
-      "fonte": "Nurse Times"
-    },
-    {
-      "titolo": "Il cuore si protegge anche ai fornelli: più piatti cucinati e meno cibi pronti riducono il rischio cardiovascolare del 39% in 10 anni",
-      "link": "https://nursetimes.org/il-cuore-si-protegge-anche-ai-fornelli-piu-piatti-cucinati-e-meno-cibi-pronti-riducono-il-rischio-cardiovascolare-del-39-in-10-anni",
-      "data": "2026-12-30T18:00:00.000Z",
-      "sommario": "La prevenzione cardiovascolare può cominciare anche in cucina, proprio durante le feste. Non solo scegliendo cosa mangiare, ma recuperando la possibilità di preparare direttamente i propri pasti, decidendo ingredienti, condimenti…",
       "fonte": "Nurse Times"
     }
   ]
